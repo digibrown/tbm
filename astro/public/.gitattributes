@@ -1,0 +1,2 @@
+# Preserve the historical export byte-for-byte, including original line endings.
+archive/** -text
