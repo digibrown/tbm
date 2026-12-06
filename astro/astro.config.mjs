@@ -37,7 +37,7 @@ export default defineConfig({
   integrations: [previewPaths(base)],
   trailingSlash: "always",
   server: { host: "0.0.0.0", port: 4321 },
-  redirects: { "/author/tbm/": "/blog/" },
+  redirects: { "/author/tbm/": withBase("/blog/", base) },
   vite: {
     plugins: [
       {
