@@ -9,6 +9,7 @@ const schema = z.object({
     .regex(/^\/.+\/$|^\/$/, "Use a leading and trailing slash"),
   legacyId: z.string().optional(),
   image: z.string().optional(),
+  thumbnail: z.string().optional(),
   description: z.string().optional(),
   category: z.string().optional(),
   draft: z.boolean().default(false),

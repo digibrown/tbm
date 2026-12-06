@@ -3,6 +3,7 @@ title: "Soireé Sevdah at Woodford"
 permalink: "/2017/12/19/soiree-sevdah-at-woodford/"
 legacyId: "115"
 date: "2017-12-19"
+thumbnail: "/media/soiree-sevdah-video-thumbnail.jpg"
 ---
 
 Very excited to take this new project to Woodford folk festival.

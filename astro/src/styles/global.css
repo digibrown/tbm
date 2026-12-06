@@ -635,11 +635,11 @@ img {
 .prose h3 {
   margin-block: 2rem 1rem;
 }
-.prose a {
+.prose a:not(.button) {
   color: var(--color-heading);
   text-decoration-color: var(--color-muted);
 }
-.prose a:hover {
+.prose a:not(.button):hover {
   text-decoration-color: var(--color-heading);
 }
 .prose ul,
@@ -1218,4 +1218,8 @@ img {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
+}
+
+.entry-list--news-cards {
+  padding-bottom: var(--space-section);
 }

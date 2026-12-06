@@ -12,7 +12,7 @@ interface Props {
   entries: Entry[];
   heading?: string;
   exclude?: string[];
-  variant?: "projects" | "news";
+  variant?: "projects" | "news" | "news-cards";
   standalone?: boolean;
 }
 const {
@@ -25,6 +25,13 @@ const {
 const visible = entries.filter(
   (entry) => !entry.data.draft && !exclude.includes(entry.data.permalink),
 );
+
+const newsImage = (entry: Entry) =>
+  entry.data.thumbnail ||
+  entry.data.image ||
+  entry.body?.match(/<img\b[^>]*\bsrc=["']([^"']+)["']/i)?.[1] ||
+  entry.body?.match(/!\[[^\]]*\]\(([^\s)]+)(?:\s+[^)]*)?\)/)?.[1];
+
 const formatDate = (date: string) =>
   new Date(date + "T12:00:00Z").toLocaleDateString("en-AU", {
     day: "numeric",
@@ -65,7 +72,15 @@ const formatDate = (date: string) =>
   ) : (
     <div class="project-grid">
       {visible.map((entry, index) => (
-        <article class="project-card" data-category={projectCategory(entry)}>
+        <article
+          class:list={[
+            "project-card",
+            { "news-card": variant === "news-cards" },
+          ]}
+          data-category={
+            variant === "projects" ? projectCategory(entry) : undefined
+          }
+        >
           <a
             class="project-artwork"
             href={entry.data.permalink}
@@ -73,15 +88,29 @@ const formatDate = (date: string) =>
             aria-hidden="true"
           >
             <ProjectArtwork
-              image={projectImage(entry)}
-              category={projectCategory(entry)}
+              image={
+                variant === "news-cards"
+                  ? newsImage(entry)
+                  : projectImage(entry)
+              }
+              category={
+                variant === "news-cards" ? "News" : projectCategory(entry)
+              }
               title={entry.data.title}
             />
             <BrandMark class="project-open" />
           </a>
           <div class="project-meta">
-            <span>{projectCategory(entry)}</span>
-            <span>{String(index + 1).padStart(2, "0")}</span>
+            {variant === "news-cards" ? (
+              <time datetime={entry.data.date}>
+                {formatDate(entry.data.date || "")}
+              </time>
+            ) : (
+              <>
+                <span>{projectCategory(entry)}</span>
+                <span>{String(index + 1).padStart(2, "0")}</span>
+              </>
+            )}
           </div>
           <h3>
             <a href={entry.data.permalink}>{entry.data.title}</a>
