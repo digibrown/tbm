@@ -11,7 +11,7 @@ if (!bio) throw new Error("Missing biography");
 const { Content } = await render(bio);
 ---
 
-<SiteLayout title="About Trevor">
+<SiteLayout title="About Trevor" image={site.portrait}>
   <PageHeading
     title="About Trevor"
     label="Music & sound"

@@ -5,6 +5,7 @@ import SiteLayout from "../layouts/SiteLayout.astro";
 import ContentSection from "../components/ContentSection.astro";
 import PageHeading from "../components/PageHeading.astro";
 import ProjectDirectory from "../components/ProjectDirectory.astro";
+import { projectImage } from "../data/site";
 import ContactDetails from "../components/ContactDetails.astro";
 
 export async function getStaticPaths() {
@@ -45,6 +46,9 @@ const label =
 <SiteLayout
   title={directory ? "Work" : entry.data.title}
   description={entry.data.description}
+  image={projectImage(entry) || entry.data.thumbnail ||
+    entry.body?.match(/<img\b[^>]*\bsrc=["']([^"']+)["']/i)?.[1] ||
+    entry.body?.match(/!\[[^\]]*\]\(([^\s)]+)(?:\s+[^)]*)?\)/)?.[1]}
 >
   <PageHeading
     title={directory ? "Work" : entry.data.title}

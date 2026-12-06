@@ -8,12 +8,17 @@ interface Props {
   title?: string;
   description?: string;
   home?: boolean;
+  image?: string;
 }
 const {
   title = site.name,
   description = site.tagline,
   home = false,
+  image = "/media/tbm-social-preview.png",
 } = Astro.props;
+const pageTitle = home ? site.title : `${title} — ${site.name}`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const imageUrl = new URL(image, Astro.site);
 ---
 
 <!doctype html>
@@ -22,7 +27,18 @@ const {
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
-    <title>{home ? site.title : `${title} — ${site.name}`}</title>
+    <title>{pageTitle}</title>
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={imageUrl} />
+    <meta property="og:image:alt" content={home ? "Trevor Brown Music — round tbm logo" : title} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={imageUrl} />
     <link
       rel="alternate"
       type="application/rss+xml"
@@ -30,7 +46,7 @@ const {
       href="/feed/index.html"
     />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <link rel="canonical" href={canonical} />
   </head>
   <body id="top" class:list={[{ "is-home": home }]}>
     <a class="skip-link" href="#content">
