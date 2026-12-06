@@ -1,4 +1,4 @@
-test Trevor Brown is an Australian musician, composer, improviser, sound designer, lecturer and radio presenter whose diverse career has spanned from symphony orchestra to outback circus to festival director.
+Trevor Brown is an Australian musician, composer, improviser, sound designer, lecturer and radio presenter whose diverse career has spanned from symphony orchestra to outback circus to festival director.
 
 His work crosses  between classical, jazz, improvised, new music, sound design and electronic music with deep roots in and reseatrch in traditional musics from around the world.
 
