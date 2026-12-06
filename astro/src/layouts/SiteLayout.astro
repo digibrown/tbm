@@ -29,7 +29,8 @@ const {
       title="Trevor Brown news"
       href="/feed/index.html"
     />
-    <meta name="robots" content="noindex, nofollow" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
   </head>
   <body id="top" class:list={[{ "is-home": home }]}>
     <a class="skip-link" href="#content">

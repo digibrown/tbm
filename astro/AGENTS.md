@@ -1,6 +1,6 @@
 # Trevor Brown Music — Astro
 
-Trevor and David use Codex to edit content AND design. This is the clean local Astro version. Work in this folder. Do not modify sibling `tbm` or `tbm-editable-preview` checkouts. The main site remains the old `main:/docs` export in `digibrown/tbm`. The user authorised a public Astro preview at `/new/` on 6 December 2026; source is tracked in `astro/` and output only in `docs/new/`. Do not push, publish, add a deployment workflow, claim the production domain, or change Pages, DNS or repository access unless explicitly requested.
+Trevor and David use Codex to edit content AND design. This is the clean Astro source. Do not modify sibling `tbm` or `tbm-editable-preview` checkouts. The user authorised replacing the main site with Astro and moving the WordPress export to `/archive/` on 6 December 2026. GitHub Pages still serves `main:/docs` in `digibrown/tbm`; Astro source is tracked in `astro/`, production output is at the docs root, the immutable WordPress archive is in `docs/archive/`, and `docs/new/` contains compatibility redirects and assets. Publishing requires an explicit user request. Do not change Pages, DNS or repository access unless specifically requested.
 
 ## Work autonomously on local changes
 
@@ -28,10 +28,10 @@ Keep iframe URLs, query parameters, permissions and meaningful player heights in
 
 Run `npm ci` on first setup, `npm run check` and `npm test`. Use `npm run preview` (Astro dev server, live rebuild) and report the actual URL printed in Terminal. Review desktop and mobile for design changes. `npm run test:import` is an archival verification of the initial import and deliberately checks original wording; it is not the everyday test after intentional content changes.
 
-Explain changed files, verification and remaining limitations. The public preview is at `https://trevorbrownmusic.com/new/`. Further publishing requires an explicit user request. The six image references documented in `migration/README.md` were already absent from the source export and returned 404 remotely; do not fabricate replacements.
+Explain changed files, verification and remaining limitations. The production site is at `https://trevorbrownmusic.com/`, and the historical site is at `/archive/`. Further publishing requires an explicit user request. The six image references documented in `migration/README.md` were already absent from the source export and returned 404 remotely; do not fabricate replacements.
 
 ## Modern UX baseline
 
 David explicitly requested a modern refresh without preserving the old WordPress presentation. Keep the compact navigation, responsive project cards, filters and clean content layouts unless the requested design changes them. `/biography/` renders the original bio; `/projects/` is the main directory. `featuredProjects` in site.ts controls the homepage selection. Use `category` in project frontmatter to override imported grouping. Keep all original named routes and encoded aliases working, but do not reintroduce WordPress menus, template placeholders or repeated homepage panels.
 
-For an authorised preview update, use a separate clean checkout, build and test the Astro source, and change only `astro/**` and `docs/new/**`. Preserve every existing main-site file and Pages/DNS setting. Content, CSS and local preview edits remain local unless publishing is requested. The Astro base is `/new/`; never remove path-isolation checks to silence a failure.
+For an authorised production update, use a separate clean checkout, build and test the source, and sync the build into `docs/` while preserving `docs/CNAME`, `docs/archive/` and `docs/new/`. Never run an unfiltered deletion sync against `docs/`. Do not regenerate or edit the historical archive during ordinary updates. The original pre-cutover Git state is tagged `wordpress-before-astro-2026-12-06`. The Astro base is `/`; retain the prefix helper tests for compatibility and inspect the full diff before pushing. Content, CSS and local previews stay local unless publishing is requested.

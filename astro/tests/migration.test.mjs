@@ -24,7 +24,7 @@ test("all original media and CV bytes are unchanged", async () => {
 test("all legacy export aliases lead to a built canonical page", async () => {
   for (const [alias, target] of Object.entries(inventory.aliases)) {
     const html = await readFile(resolve("dist", alias.slice(1)), "utf8");
-    assert.ok(html.includes(`url=/new${target}`), alias);
+    assert.ok(html.includes(`url=${target}`), alias);
     await htmlFor(target);
   }
 });
@@ -46,7 +46,7 @@ test("all internal content links and images resolve or are recorded missing in t
       const raw = $(el).attr("href") || $(el).attr("src");
       if (!raw?.startsWith("/") || raw.startsWith("//")) continue;
       const url = new URL(raw, "http://local");
-      const path = decodeURIComponent(url.pathname).replace(/^\/new(?=\/)/, "");
+      const path = decodeURIComponent(url.pathname);
       if (missing.has(path)) continue;
       const dest = path.endsWith("/") ? path + "index.html" : path;
       await assert.doesNotReject(

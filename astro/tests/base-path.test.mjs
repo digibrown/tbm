@@ -23,34 +23,24 @@ test("preview rewriting preserves embeds and is idempotent", () => {
   assert.ok(rewritten.includes('content="0;url=/new/dronescapes/"'));
 });
 
-test("all generated page links, images and scripts stay under /new/", async () => {
+test("production pages use root URLs, canonical metadata and indexable content", async () => {
   const files = await readdir("dist", { recursive: true });
   for (const file of files.filter((file) => file.endsWith(".html"))) {
     const html = await readFile("dist/" + file, "utf8");
-    if (!/<!doctype html|<html[\s>]/i.test(html)) continue;
+    if (!/^\s*<!doctype html|^\s*<html[\s>]/i.test(html)) continue;
     const $ = load(html);
     for (const element of $("[href], [src], [poster], [srcset]").toArray()) {
-      for (const attribute of ["href", "src", "poster"]) {
-        const value = $(element).attr(attribute);
-        if (value?.startsWith("/") && !value.startsWith("//"))
-          assert.ok(
-            value.startsWith("/new/"),
-            file + " " + attribute + " " + value,
-          );
-      }
-      for (const source of ($(element).attr("srcset") || "").split(",")) {
-        const url = source.trim().split(/\s+/)[0];
-        if (url.startsWith("/") && !url.startsWith("//"))
-          assert.ok(url.startsWith("/new/"), file + " srcset " + url);
+      for (const attribute of ["href", "src", "poster", "srcset"]) {
+        const value = $(element).attr(attribute) || "";
+        assert.doesNotMatch(value, /(?:^|,\s*)\/new\//, file + " " + attribute);
       }
     }
   }
   const home = load(await readFile("dist/index.html", "utf8"));
+  assert.equal(home('meta[name="robots"]').attr("content"), "index, follow");
   assert.equal(
-    home('meta[name="robots"]').attr("content"),
-    "noindex, nofollow",
+    home('link[rel="canonical"]').attr("href"),
+    "https://trevorbrownmusic.com/",
   );
-  assert.ok(
-    home('link[rel="stylesheet"]').attr("href").startsWith("/new/assets/"),
-  );
+  assert.ok(home('link[rel="stylesheet"]').attr("href").startsWith("/assets/"));
 });

@@ -12,9 +12,9 @@ npm ci
 npm run preview
 ```
 
-Open the URL printed in Terminal, normally http://localhost:4321/new/. `npm ci` is only needed on initial setup or after dependency changes. `npm run preview` starts Astro's development server and rebuilds when content, components or CSS change. Control-C stops it. For another device on the same network, use this Mac's current IP and the printed port. The local preview runs on your network; the public preview is at https://trevorbrownmusic.com/new/.
+Open the URL printed in Terminal, normally http://localhost:4321/. `npm ci` is only needed on initial setup or after dependency changes. `npm run preview` starts Astro's development server and rebuilds when content, components or CSS change. Control-C stops it. For another device on the same network, use this Mac's current IP and the printed port. The local preview runs on your network; the production site is at https://trevorbrownmusic.com/.
 
-`npm run build` creates `dist/`. `npm run preview:build` serves that static build for final checks. The static build is copied into `docs/new/` in `digibrown/tbm`; Pages still serves the existing `main:/docs` source. No Pages or DNS settings are changed. Preview pages have `noindex` metadata.
+`npm run build` creates `dist/`. `npm run preview:build` serves that static build for final checks. The static build is copied into `docs/` in `digibrown/tbm`; Pages still serves `main:/docs`. The historical export is preserved at `docs/archive/`. No Pages or DNS settings are changed. Production pages have canonical URLs and allow indexing; archived and redirect pages discourage indexing.
 
 ## Work with Codex
 
@@ -29,7 +29,7 @@ Open this folder as the Codex project. Ask it to read `AGENTS.md` and `DESIGN.md
 - `public/wp-content/uploads/`: original local media, retained at existing URLs.
 - `migration/`: import evidence and known gaps, outside the served site.
 
-See DESIGN.md for example requests and a detailed file map. Trevor will need his own Codex access and, once GitHub collaboration is set up, his own GitHub account. GitHub access for Trevor is a separate decision. The public `/new/` preview is deployed without replacing the main site.
+See DESIGN.md for example requests and a detailed file map. Trevor will need his own Codex access and, once GitHub collaboration is set up, his own GitHub account. GitHub access for Trevor is a separate decision. The Astro version is now the main site, and `/new/` links redirect to the corresponding main-site pages.
 
 ## Add content
 
@@ -58,18 +58,24 @@ Review `/`, `/blog/`, `/a-homepage-section/`, `/dronescapes/`, `/listen/`, `/con
 
 Six old image references were missing from the export and returned HTTP 404 at the original domain. They are inventoried in migration/README.md; no replacements were invented. External music/video playback still depends on the providers. The refreshed footer uses the existing `electricbrown@gmail.com` contact address; the old WordPress template placeholder has been removed.
 
-The old comments are retained as read-only content, with no new comment submission service. The public preview is available under `/new/`. GitHub access for Trevor and replacing the main site remain separate decisions.
+The old comments are retained as read-only content, with no new comment submission service. The production site is at `/`, with the WordPress export at `/archive/`. GitHub access for Trevor remains a separate decision.
 
 ## Refreshed UX
 
 The local design now uses a dark green/lime hero, warm neutral content areas, a compact five-link menu, selected-work cards, a filterable project directory, a dedicated biography page, an editorial news list and a useful contact footer. The old template layout has been replaced, while content, downloads, players and legacy links are retained. There are 8 imported general pages, 14 projects and 3 news posts. Project categories and homepage featured selection can be changed in `src/data/site.ts` or project frontmatter.
 
-## Publish the /new/ preview
+## Publish production updates
 
-The user authorised publishing this preview at `https://trevorbrownmusic.com/new/` on 6 December 2026. The tracked Astro source lives in `astro/` in `digibrown/tbm`, and generated files live only in `docs/new/`. The standalone local development folder remains `/Users/davidbrown/dev/tbm-astro`.
+On 6 December 2026, David authorised replacing the main site with Astro and moving the WordPress export to `https://trevorbrownmusic.com/archive/`. The tracked source is `astro/` in `digibrown/tbm`. The standalone local development folder is `/Users/davidbrown/dev/tbm-astro`.
 
-Build with `npm ci`, `npm run check`, and `npm run test:import` in the Astro source folder. Copy `dist/` into `docs/new/` in a separate clean repository checkout. Review the commit: only `astro/**` and `docs/new/**` may change. Never copy into the root `docs/`, change `docs/CNAME`, or change Pages/DNS settings. Commit and push only when the user asks to publish. A normal push must reject concurrent remote changes; do not force push.
+Build and test the Astro source with `npm ci` on first setup, `npm run check`, and `npm run test:import`. In a separate clean repository checkout, sync `dist/` into `docs/` while excluding and preserving `CNAME`, `archive/` and `new/`. Never use an unrestricted `--delete` against the published docs directory. Review all changed files and push only when the user asks to publish. Do not force push or alter Pages/DNS settings.
 
-`base: '/new/'` and the shared response/build transformer prefix navigation, Markdown links, images, srcset and legacy redirects. Content permalinks remain portable. `build.assets: 'assets'` deliberately avoids Jekyll's underscore-directory exclusion. The preview retains `noindex, nofollow`; this discourages search indexing but does not make the public URL private. Historical copied feeds are archival and still require a generated replacement for future subscriptions.
+`base: '/'` is the production base, and `site` supplies the production canonical domain. `build.assets: 'assets'` avoids Jekyll's underscore-directory exclusion. All named content pages and old exported aliases remain available. The old `/new/` pages now redirect to the corresponding main-site URLs; old preview assets are retained for compatibility.
 
-Local routes now start with `/new/`, for example http://localhost:4321/new/projects/ and http://localhost:4321/new/dronescapes/.
+The historical archive has a visible banner, local links rewritten under `/archive/`, disabled forms and noindex metadata. Its original tracked files are preserved in Git history and tag `wordpress-before-astro-2026-12-06`. The manifest in `migration/wordpress-archive-manifest.json` records every archived file and its hashes. `scripts/archive-wordpress.mjs` is a one-time migration utility and refuses to overwrite an existing archive.
+
+The nine original gaps in the archive are the six previously missing images and three obsolete WordPress service endpoints. Existing external embeds depend on their providers. The original production settings remain `main:/docs` and the same custom domain.
+
+To check a staged cutover or archived deployment, run `node scripts/check-cutover.mjs /absolute/path/to/checkout/docs`. This checks archive integrity, preview redirects, root links and preserved domain metadata. Historical copied feeds remain archival resources; a fresh generated feed is a separate improvement.
+
+The Instagram content ideas are an editorial proposal, not part of this production cutover.

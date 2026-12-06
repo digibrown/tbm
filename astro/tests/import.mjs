@@ -39,11 +39,7 @@ test("every imported entry keeps its route, wording, image references and player
     assert.deepEqual(
       body
         .find("iframe")
-        .map((_, el) =>
-          $(el)
-            .attr("src")
-            ?.replace(/^\/new(?=\/)/, ""),
-        )
+        .map((_, el) => $(el).attr("src"))
         .get(),
       entry.embeds,
       "Players changed: " + entry.route,
@@ -54,11 +50,7 @@ test("every imported entry keeps its route, wording, image references and player
     assert.deepEqual(
       body
         .find("img")
-        .map((_, el) =>
-          $(el)
-            .attr("src")
-            ?.replace(/^\/new(?=\/)/, ""),
-        )
+        .map((_, el) => $(el).attr("src"))
         .get(),
       expectedImages,
       "Images changed: " + entry.route,
@@ -67,12 +59,7 @@ test("every imported entry keeps its route, wording, image references and player
       const iframe = body
         .find("iframe")
         .toArray()
-        .find(
-          (el) =>
-            $(el)
-              .attr("src")
-              ?.replace(/^\/new(?=\/)/, "") === expected(old).attr("src"),
-        );
+        .find((el) => $(el).attr("src") === expected(old).attr("src"));
       for (const attr of [
         "allow",
         "allowfullscreen",
