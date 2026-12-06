@@ -1,0 +1,34 @@
+---
+import posts from "../data/instagram.json";
+import ArrowIcon from "./ArrowIcon.astro";
+---
+<section class="instagram-section section-space" aria-labelledby="instagram-heading">
+  <div class="section-top container">
+    <div>
+      <p class="eyebrow">From Instagram</p>
+      <h2 id="instagram-heading">In the moment<span class="accent">.</span></h2>
+    </div>
+    <a class="text-link" href="https://www.instagram.com/trevorbrownmusic/" target="_blank" rel="noopener noreferrer">
+      @trevorbrownmusic <ArrowIcon />
+    </a>
+  </div>
+  <div class="instagram-mosaic container">
+    {posts.map((post) => (
+      <a href={post.url} target="_blank" rel="noopener noreferrer" aria-label={`${post.alt} — view on Instagram (opens a new tab)`}>
+        <img src={post.image} alt={post.alt} loading="lazy" width="720" height="720" />
+        <span class="instagram-tile-caption">View on Instagram <ArrowIcon /></span>
+      </a>
+    ))}
+  </div>
+</section>
+<style>
+  .instagram-section { background: var(--color-surface); }
+  .instagram-mosaic { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+  .instagram-mosaic a { position: relative; overflow: hidden; aspect-ratio: 1; background: var(--color-dark); border-radius: var(--image-radius); }
+  .instagram-mosaic img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease; }
+  .instagram-tile-caption { position: absolute; inset: auto 0 0; display: flex; align-items: center; justify-content: space-between; gap: .5rem; padding: 2.5rem 1rem 1rem; color: #fff; background: linear-gradient(transparent, #000b); font-size: .8rem; }
+  .instagram-mosaic a:hover img { transform: scale(1.035); }
+  .instagram-mosaic a:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 4px; }
+  @media (max-width: 600px) { .instagram-mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; } .instagram-tile-caption { font-size: .65rem; padding: 2rem .6rem .6rem; } }
+  @media (prefers-reduced-motion: reduce) { .instagram-mosaic img { transition: none; } }
+</style>

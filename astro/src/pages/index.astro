@@ -1,4 +1,5 @@
 ---
+import InstagramMosaic from "../components/InstagramMosaic.astro";
 import ArrowIcon from "../components/ArrowIcon.astro";
 import { getCollection, render } from "astro:content";
 import SiteLayout from "../layouts/SiteLayout.astro";
@@ -122,4 +123,5 @@ const { Content: Bio } = await render(bio);
     </div>
     <EntryList entries={news.slice(0, 3)} heading="News" variant="news" />
   </section>
+  <InstagramMosaic />
 </SiteLayout>

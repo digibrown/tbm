@@ -79,3 +79,7 @@ The nine original gaps in the archive are the six previously missing images and 
 To check a staged cutover or archived deployment, run `node scripts/check-cutover.mjs /absolute/path/to/checkout/docs`. This checks archive integrity, preview redirects, root links and preserved domain metadata. Historical copied feeds remain archival resources; a fresh generated feed is a separate improvement.
 
 The Instagram content ideas are an editorial proposal, not part of this production cutover.
+
+## Homepage Instagram mosaic
+
+`src/data/instagram.json` curates six real Instagram posts with locally stored cover images in `public/media/instagram/`. `InstagramMosaic.astro` renders the selection below the news section. Change the JSON and corresponding local image to replace a tile. This is a manual selection, not a live feed; it requires no Instagram credentials or third-party widget. Keep each image paired with its original post URL and descriptive alt text.
