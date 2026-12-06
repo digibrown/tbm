@@ -1,0 +1,35 @@
+---
+interface Props {
+  image?: string;
+  category: string;
+  title: string;
+}
+const { image, category, title } = Astro.props;
+---
+
+{image ? (
+  <img src={image} alt="" loading="lazy" />
+) : (
+  <div
+    class:list={[
+      "project-graphic",
+      {
+        "project-graphic--installation": category === "Installations",
+        "project-graphic--composition": category === "Composition & sound",
+      },
+    ]}
+    aria-hidden="true"
+  >
+    <span class="graphic-label">{category}</span>
+    <svg viewBox="0 0 400 300" fill="none" aria-hidden="true">
+      <circle cx="250" cy="155" r="120" />
+      <circle cx="250" cy="155" r="93" />
+      <circle cx="250" cy="155" r="66" />
+      <circle cx="250" cy="155" r="39" />
+      <path d="M-10 185 Q60 85 130 185 T270 185 T410 185" />
+      <path d="M-10 205 Q60 105 130 205 T270 205 T410 205" />
+      <path d="M-10 225 Q60 125 130 225 T270 225 T410 225" />
+    </svg>
+    <span class="graphic-title">{title}</span>
+  </div>
+)}

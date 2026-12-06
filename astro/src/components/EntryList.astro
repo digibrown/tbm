@@ -1,0 +1,94 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { projectCategory, projectImage } from "../data/site";
+import ProjectArtwork from "./ProjectArtwork.astro";
+type Entry =
+  | CollectionEntry<"pages">
+  | CollectionEntry<"projects">
+  | CollectionEntry<"news">;
+interface Props {
+  entries: Entry[];
+  heading?: string;
+  exclude?: string[];
+  variant?: "projects" | "news";
+  standalone?: boolean;
+}
+const {
+  entries,
+  heading = "Selected work",
+  exclude = [],
+  variant = "projects",
+  standalone = false,
+} = Astro.props;
+const visible = entries.filter(
+  (entry) => !entry.data.draft && !exclude.includes(entry.data.permalink),
+);
+const formatDate = (date: string) =>
+  new Date(date + "T12:00:00Z").toLocaleDateString("en-AU", {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+---
+
+<section
+  class:list={[
+    "entry-list",
+    { container: !standalone },
+    `entry-list--${variant}`,
+  ]}
+  aria-label={heading}
+>
+  {variant === "news" ? (
+    <div class="news-list">
+      {visible.map((entry) => (
+        <article class="news-row">
+          <time datetime={entry.data.date}>
+            {formatDate(entry.data.date || "")}
+          </time>
+          <h3>
+            <a href={entry.data.permalink}>{entry.data.title}</a>
+          </h3>
+          <a
+            class="circle-link"
+            href={entry.data.permalink}
+            aria-label={`Read ${entry.data.title}`}
+          >
+            <span aria-hidden="true">↗</span>
+          </a>
+        </article>
+      ))}
+    </div>
+  ) : (
+    <div class="project-grid">
+      {visible.map((entry, index) => (
+        <article class="project-card" data-category={projectCategory(entry)}>
+          <a
+            class="project-artwork"
+            href={entry.data.permalink}
+            tabindex="-1"
+            aria-hidden="true"
+          >
+            <ProjectArtwork
+              image={projectImage(entry)}
+              category={projectCategory(entry)}
+              title={entry.data.title}
+            />
+            <span class="project-open" aria-hidden="true">
+              ↗
+            </span>
+          </a>
+          <div class="project-meta">
+            <span>{projectCategory(entry)}</span>
+            <span>{String(index + 1).padStart(2, "0")}</span>
+          </div>
+          <h3>
+            <a href={entry.data.permalink}>{entry.data.title}</a>
+          </h3>
+          {entry.data.description && <p>{entry.data.description}</p>}
+        </article>
+      ))}
+    </div>
+  )}
+</section>

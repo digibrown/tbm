@@ -1,0 +1,44 @@
+---
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import { site } from "../data/site";
+import "../styles/theme.css";
+import "../styles/global.css";
+interface Props {
+  title?: string;
+  description?: string;
+  home?: boolean;
+}
+const {
+  title = site.name,
+  description = site.tagline,
+  home = false,
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <title>{home ? site.title : `${title} — ${site.name}`}</title>
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Trevor Brown news"
+      href="/feed/index.html"
+    />
+    <meta name="robots" content="noindex, nofollow" />
+  </head>
+  <body id="top" class:list={[{ "is-home": home }]}>
+    <a class="skip-link" href="#content">
+      Skip to content
+    </a>
+    <Header home={home} />
+    <main id="content">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

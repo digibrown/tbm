@@ -1,0 +1,756 @@
+{
+  "source": "tbm-editable-preview/docs (read only)",
+  "importedAt": "2026-12-06T06:32:29.585Z",
+  "entries": [
+    {
+      "file": "index.html",
+      "route": "/",
+      "id": "10",
+      "title": "Home",
+      "collection": "pages",
+      "contentPath": "src/content/pages/home.md",
+      "embeds": [],
+      "baselineHtml": "<div data-pilot-bio=\"\"></div>",
+      "text": ""
+    },
+    {
+      "file": "waiting-for-guinness/index.html",
+      "route": "/waiting-for-guinness/",
+      "id": "149",
+      "title": "Waiting for Guinness",
+      "collection": "projects",
+      "contentPath": "src/content/projects/waiting-for-guinness.md",
+      "embeds": [
+        "https://www.youtube.com/embed/mLGP-3-8v20?feature=oembed"
+      ],
+      "baselineHtml": "\n\t\t<p>The darlings or the bastards of Sydney subversive culture, masters of dancefloor mayhem. and troubadours of our troubled times. From the Opera House to a street corner near you, Waiting for Guinness, a rhapsodic renegade a rambunctious hand grenade..</p>\n<p><a href=\"/wp-content/uploads/2014/02/wfg-operahouse.jpg\"><img src=\"/wp-content/uploads/2014/02/wfg-operahouse-300x199.jpg\" alt=\"wfg operahouse\" width=\"300\" height=\"199\"></a></p>\n<p>Since their busking beginnings in Sydney, their self-titled debut album (2003), and follow-up releases “The Show” (2004), and “Friend or Foe” (2007),&nbsp;<b>Waiting for Guinness</b>&nbsp;have grown in size and popularity, gaining a reputation for truly anarchic live performances.</p>\n<p>&nbsp;</p>\n<p>They have played at major festivals across Australia including St Kilda (VIC), Port Fairy (VIC), repeat appearances at Woodford Folk Festival (QLD), the National Folk Festival, Cockatoo Island, Peats Ridge, Adelaide Fringe Festival, Newtown Festival, Fairbridge Festival (WA), Mullumbimby Festival, and have been invited to the Edinburgh Fringe Festival, Montreux Jazz Festival 2005 and Switzerland’s International Buskers Festival 2005.</p>\n<p>&nbsp;</p>\n<p>WFG have produced sell-out theatrical/vaudeville shows at the Sydney Opera House Studio, and toured nationally with the dance production “Night Café” with Dance North in .</p>\n<p>&nbsp;</p>\n<p>With its wealth of remarkable musicians and an explosive live show,&nbsp;<b>Waiting for Guinness</b>&nbsp;continues to delight audiences around the country with its sumptuous and diverse music.</p>\n<p>&nbsp;</p>\n<p><i>“Serving up their idiosyncratic blend of tortured jazz, gypsy blues, gallows humour and Balkans boogie, Waiting for Guinness are not simply excellent theatrical musicians, singers and songwriters, they are pure Entertainers!” &nbsp;</i></p>\n<p><i>(Stephen Davenport, The Program, 2006).</i></p>\n<p><iframe width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/mLGP-3-8v20?feature=oembed\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen=\"\" title=\"Waiting for Guinness — embedded media\"></iframe></p>\n<p><a href=\"/wp-content/uploads/2014/02/wfg-operahouse.jpg\">&nbsp;</a></p>\n\t",
+      "text": "The darlings or the bastards of Sydney subversive culture, masters of dancefloor mayhem. and troubadours of our troubled times. From the Opera House to a street corner near you, Waiting for Guinness, a rhapsodic renegade a rambunctious hand grenade.. Since their busking beginnings in Sydney, their self-titled debut album (2003), and follow-up releases “The Show” (2004), and “Friend or Foe” (2007), Waiting for Guinness have grown in size and popularity, gaining a reputation for truly anarchic live performances. They have played at major festivals across Australia including St Kilda (VIC), Port Fairy (VIC), repeat appearances at Woodford Folk Festival (QLD), the National Folk Festival, Cockatoo Island, Peats Ridge, Adelaide Fringe Festival, Newtown Festival, Fairbridge Festival (WA), Mullumbimby Festival, and have been invited to the Edinburgh Fringe Festival, Montreux Jazz Festival 2005 and Switzerland’s International Buskers Festival 2005. WFG have produced sell-out theatrical/vaudeville shows at the Sydney Opera House Studio, and toured nationally with the dance production “Night Café” with Dance North in . With its wealth of remarkable musicians and an explosive live show, Waiting for Guinness continues to delight audiences around the country with its sumptuous and diverse music. “Serving up their idiosyncratic blend of tortured jazz, gypsy blues, gallows humour and Balkans boogie, Waiting for Guinness are not simply excellent theatrical musicians, singers and songwriters, they are pure Entertainers!” (Stephen Davenport, The Program, 2006)."
+    },
+    {
+      "file": "video-works/index.html",
+      "route": "/video-works/",
+      "id": "378",
+      "title": "Video Works",
+      "collection": "projects",
+      "contentPath": "src/content/projects/video-works.md",
+      "embeds": [
+        "https://www.youtube.com/embed/VBLd6_K4pwM?feature=oembed",
+        "https://www.youtube.com/embed/hsFt-C6n08A?feature=oembed",
+        "https://www.youtube.com/embed/SnoG8-QJf_w?feature=oembed",
+        "https://www.youtube.com/embed/KxsO8wIEb4k?feature=oembed",
+        "https://www.youtube.com/embed/VXRY8Q_IAuQ?feature=oembed",
+        "https://www.youtube.com/embed/34ks5sxJSrk?feature=oembed"
+      ],
+      "baselineHtml": "\n\t\t\n<figure><div>\n<iframe title=\"Columns and Chambers VII\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/VBLd6_K4pwM?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe>\n</div></figure>\n\n\n\n<figure><div>\n<iframe title=\"cricket macrosound with water reflections\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/hsFt-C6n08A?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe>\n</div></figure>\n\n\n\n<figure><div>\n<iframe title=\"Viride Via (Greenway)\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/SnoG8-QJf_w?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe>\n</div></figure>\n\n\n\n<figure><div>\n<iframe title=\"Shrimp quartet\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/KxsO8wIEb4k?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe>\n</div></figure>\n\n\n\n<div><div>\n<figure><div>\n<iframe title=\"Chambers and Columns III\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/VXRY8Q_IAuQ?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe>\n</div></figure>\n</div></div>\n\n\n\n<figure><div>\n<iframe title=\"Columns and Chambers IV\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/34ks5sxJSrk?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe>\n</div></figure>\n\n\n\n<p></p>\n\t",
+      "text": ""
+    },
+    {
+      "file": "the-gypsy-dub-sound-system/index.html",
+      "route": "/the-gypsy-dub-sound-system/",
+      "id": "129",
+      "title": "The Gypsy Dub Sound System",
+      "collection": "projects",
+      "contentPath": "src/content/projects/the-gypsy-dub-sound-system.md",
+      "embeds": [
+        "https://www.youtube.com/embed/H-R4xGeocq4?feature=oembed",
+        "https://www.youtube.com/embed/NVTXXiAYoHg?feature=oembed",
+        "https://www.youtube.com/embed/ihNlNVv8s5w?feature=oembed",
+        "https://www.youtube.com/embed/yWy75PflTUU?feature=oembed",
+        "https://www.youtube.com/embed/JF85c16mK8E?feature=oembed",
+        "https://www.youtube.com/embed/fAEIg7KFtV4?feature=oembed"
+      ],
+      "baselineHtml": "\n\t\t<p><a href=\"/wp-content/uploads/2014/01/GDSStango21.jpg\"><img src=\"/wp-content/uploads/2014/01/GDSStango21-300x199.jpg\" alt=\"\" width=\"300\" height=\"199\"></a></p>\n<p>Extreme instrumentalism meets cutting edge electronic manipulation. The Gypsy Dub Sound System (GDSS) is filled with funky dubby and juicey beats featuring Trevor Brown on sax/electronic/bouzouki; Veren Grigorov on violin; and Dirk Kruithof on Guitar.</p>\n<p>From the streets of Barcelona and Paris to warehouse parties in Sydney and Melbourne, to residencies at The Famous Spiegeltent, to headlining at festivals, such as the Sydney Festival and Woodford to the Sydney Opera House, the members of GDSS play with passion and humour, bending genres to breaking point then snapping into rip-snorting renditions of classic and surprising tunes played with virtuosic precision.GDSS has played at many festivals including, Sydney Festival, Womad (Closing Party), Corinbank Festival, Festival Of the Winds, and Aroma Coffee Festival at the Rocks, Sydney.</p>\n<p><iframe width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/H-R4xGeocq4?feature=oembed\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen=\"\" title=\"The Gypsy Dub Sound System — embedded media\"></iframe></p>\n<p><iframe width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/NVTXXiAYoHg?feature=oembed\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen=\"\" title=\"The Gypsy Dub Sound System — embedded media\"></iframe></p>\n<p><iframe width=\"525\" height=\"394\" src=\"https://www.youtube.com/embed/ihNlNVv8s5w?feature=oembed\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen=\"\" title=\"The Gypsy Dub Sound System — embedded media\"></iframe></p>\n<p><iframe width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/yWy75PflTUU?feature=oembed\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen=\"\" title=\"The Gypsy Dub Sound System — embedded media\"></iframe></p>\n<p><iframe width=\"525\" height=\"394\" src=\"https://www.youtube.com/embed/JF85c16mK8E?feature=oembed\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen=\"\" title=\"The Gypsy Dub Sound System — embedded media\"></iframe></p>\n<p>Veren Grigorov – Solo at Tedx at the Sydney Opera House</p>\n<p><iframe width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/fAEIg7KFtV4?feature=oembed\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen=\"\" title=\"The Gypsy Dub Sound System — embedded media\"></iframe></p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n\t",
+      "text": "Extreme instrumentalism meets cutting edge electronic manipulation. The Gypsy Dub Sound System (GDSS) is filled with funky dubby and juicey beats featuring Trevor Brown on sax/electronic/bouzouki; Veren Grigorov on violin; and Dirk Kruithof on Guitar. From the streets of Barcelona and Paris to warehouse parties in Sydney and Melbourne, to residencies at The Famous Spiegeltent, to headlining at festivals, such as the Sydney Festival and Woodford to the Sydney Opera House, the members of GDSS play with passion and humour, bending genres to breaking point then snapping into rip-snorting renditions of classic and surprising tunes played with virtuosic precision.GDSS has played at many festivals including, Sydney Festival, Womad (Closing Party), Corinbank Festival, Festival Of the Winds, and Aroma Coffee Festival at the Rocks, Sydney. Veren Grigorov – Solo at Tedx at the Sydney Opera House"
+    },
+    {
+      "file": "sydney-improvisers-composers-kollektiv-orchestra/index.html",
+      "route": "/sydney-improvisers-composers-kollektiv-orchestra/",
+      "id": "326",
+      "title": "Sydney Improvisers Composers Kollektiv Orchestra",
+      "collection": "projects",
+      "contentPath": "src/content/projects/sydney-improvisers-composers-kollektiv-orchestra.md",
+      "embeds": [
+        "https://www.youtube.com/embed/9JqPe8tsmBs?start=2582&feature=oembed",
+        "https://www.youtube.com/embed/I1gMpw8ieB8?feature=oembed",
+        "https://www.youtube.com/embed/uX4wZVEQ6sU?feature=oembed",
+        "https://www.youtube.com/embed/-Hd-bJrBrzU?feature=oembed",
+        "https://www.youtube.com/embed/FhFBRalzWDg?start=284&feature=oembed",
+        "https://www.youtube.com/embed/9JqPe8tsmBs?feature=oembed",
+        "https://www.youtube.com/embed/I1gMpw8ieB8?feature=oembed"
+      ],
+      "baselineHtml": "\n\t\t\n<div><figure><img src=\"/wp-content/uploads/2021/10/sickorchestra-carriageworks-2b-.jpg\" alt=\"\" width=\"738\" height=\"415\"></figure></div>\n\n\n<p style=\"padding-left: 30px; text-align: center;\">\n</p><p>10-15 Piece ensemble focusing on conduction (conducted improvisation) and open form improvisation.</p>\n<p>Lead by Trevor Brown, the ensemble draws from Sydney’s finest improvisers from across all spectra of music, classical, jazz, electronic, traditional and exploratory.</p>\n<p>Trevor has worked conducted and performed with London Improvisers Orchestra, Vienna Improvisers Orchestra, Apu Postmodern Ensemble and Markus Stockhausen’s Intuitive Music Orchestra of Cologne.</p>\n<p>He was the conductor for the Australian premier of John Zorn’s Cobra, the first time the concept was performed outside of Zorn’s own ensemble.</p>\n<p>He presents workshops and masterclasses on the topic of conduction in Australia and Europe.</p>\n<p><img src=\"/wp-content/uploads/2019/12/sickorchestra.jpg\" alt=\"\" width=\"960\" height=\"540\"></p>\n<p>This is the only ensemble of its type in Australia.</p>\n<p><em style=\"font-size: inherit;\">“A vocabulary of ideographic signs and gestures activated to modify or construct a real time musical arrangement of any notation or composition. Each sign and gesture transmits generative information and provides instantaneous possibilities for altering or initiating harmony, melody, rhythm, articulation, phrasing, or form” – Butch Morris</em></p>\n<h4><em>“A dynamic and entertaining show, we were riding on the edge of their seats watching the music take shape”</em></h4>\n<p><iframe title=\"SICKOrchestra - @ Johnston Street Jazz, Sydney May 2018\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/9JqPe8tsmBs?start=2582&amp;feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"Sydney Improvisers Composers Kollektiv Orchestra at The Slyfox Hotel Sunday 29/7/18\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/I1gMpw8ieB8?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"Sydney Improvisers Composers Kollektiv Orchestra Darling Quarterxxx Theatre\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/uX4wZVEQ6sU?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"Carriageworks SICKO\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/-Hd-bJrBrzU?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"Sicko In Quarantine April 2020\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/FhFBRalzWDg?start=284&amp;feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"SICKOrchestra - @ Johnston Street Jazz, Sydney May 2018\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/9JqPe8tsmBs?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"Sydney Improvisers Composers Kollektiv Orchestra at The Slyfox Hotel Sunday 29/7/18\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/I1gMpw8ieB8?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<div><span style=\"text-decoration: underline;\">Strings</span></div>\n<div>Violin – Susie Bishop</div>\n<div>Viola – Veren Grigorov</div>\n<div>Cello – Mary Rapp</div>\n<div>&nbsp;</div>\n<div><span style=\"text-decoration: underline;\">Brass</span></div>\n<div>Trumpet – Ellen Kirkwood</div>\n<div>Trumpet – Lee McIvor</div>\n<div>&nbsp;</div>\n<div><span style=\"text-decoration: underline;\">Woodwinds</span></div>\n<div>Clarinet/ Bass Clarinet – Jason Noble</div>\n<div>Flute/Alto Flute – Trevor Brown</div>\n<div>Alto Saxophone – Phillip Johnston</div>\n<div>Bariton Saxophone – Ian Pieterse</div>\n<div>&nbsp;</div>\n<div><span style=\"text-decoration: underline;\">Percussion</span></div>\n<div>Vibraphone – Niki Johnston</div>\n<div>Marimba – Adam Jeffery</div>\n<div>Drumset – Ivan Jordan</div>\n<div>&nbsp;</div>\n<div>Piano – Danial Pliner</div>\n<div>Accordion – Emily-Rose Sarkova</div>\n<div>Guitar – Julian Curwin</div>\n<div>Electric Bass- Josh Ahearn</div>\n<p><img src=\"/wp-content/uploads/2019/06/sickorchestra-may--300x212.jpg\" alt=\"\" width=\"734\" height=\"519\" srcset=\"/wp-content/uploads/2019/06/sickorchestra-may--300x212.jpg 300w, /wp-content/uploads/2019/06/sickorchestra-may--768x542.jpg 768w, /wp-content/uploads/2019/06/sickorchestra-may-.jpg 960w\" sizes=\"(max-width: 734px) 100vw, 734px\"> <img src=\"/wp-content/uploads/2019/06/sickorchestra-rehearsal-300x225.jpg\" alt=\"\" width=\"583\" height=\"437\" srcset=\"/wp-content/uploads/2019/06/sickorchestra-rehearsal-300x225.jpg 300w, /wp-content/uploads/2019/06/sickorchestra-rehearsal-768x576.jpg 768w, /wp-content/uploads/2019/06/sickorchestra-rehearsal.jpg 960w\" sizes=\"(max-width: 583px) 100vw, 583px\"></p>\n\n\n<div><figure><img src=\"/wp-content/uploads/2019/06/sickorchestra.png\" alt=\"\" width=\"1230\" height=\"516\" srcset=\"/wp-content/uploads/2019/06/sickorchestra.png 1230w, /wp-content/uploads/2019/06/sickorchestra-300x126.png 300w, /wp-content/uploads/2019/06/sickorchestra-768x322.png 768w, /wp-content/uploads/2019/06/sickorchestra-1024x430.png 1024w\" sizes=\"(max-width: 767px) 89vw, (max-width: 1000px) 54vw, (max-width: 1071px) 543px, 580px\"></figure></div>\n\n\n<hr><hr><hr><hr><hr><hr><hr><hr>\n<p>We are excited to announce that CreateNSW have generously awarded us some funding to play and record at the famous and historic ARTHOUSE in Pitt St! Stay tuned for the program each week.</p>\n<h5>Featuring the SICKO NU-GROOVE SEXTET</h5>\n<h6>Arne Hanna – Guitar</h6>\n<p>&nbsp;</p>\n<p>Josh Ahearn – Bass</p>\n<p>Trevor Brown – Saxes</p>\n<p>Ivan Jordan – Drums</p>\n<p>Daniel Pliner – Keys</p>\n<p>Adam Burrel – Trumpet</p>\n\n\n<figure><img src=\"/wp-content/uploads/2022/08/arthousehotel-sicko-sml.jpg\" alt=\"\"></figure>\n\t",
+      "text": "10-15 Piece ensemble focusing on conduction (conducted improvisation) and open form improvisation. Lead by Trevor Brown, the ensemble draws from Sydney’s finest improvisers from across all spectra of music, classical, jazz, electronic, traditional and exploratory. Trevor has worked conducted and performed with London Improvisers Orchestra, Vienna Improvisers Orchestra, Apu Postmodern Ensemble and Markus Stockhausen’s Intuitive Music Orchestra of Cologne. He was the conductor for the Australian premier of John Zorn’s Cobra, the first time the concept was performed outside of Zorn’s own ensemble. He presents workshops and masterclasses on the topic of conduction in Australia and Europe. This is the only ensemble of its type in Australia. “A vocabulary of ideographic signs and gestures activated to modify or construct a real time musical arrangement of any notation or composition. Each sign and gesture transmits generative information and provides instantaneous possibilities for altering or initiating harmony, melody, rhythm, articulation, phrasing, or form” – Butch Morris “A dynamic and entertaining show, we were riding on the edge of their seats watching the music take shape” Strings Violin – Susie Bishop Viola – Veren Grigorov Cello – Mary Rapp Brass Trumpet – Ellen Kirkwood Trumpet – Lee McIvor Woodwinds Clarinet/ Bass Clarinet – Jason Noble Flute/Alto Flute – Trevor Brown Alto Saxophone – Phillip Johnston Bariton Saxophone – Ian Pieterse Percussion Vibraphone – Niki Johnston Marimba – Adam Jeffery Drumset – Ivan Jordan Piano – Danial Pliner Accordion – Emily-Rose Sarkova Guitar – Julian Curwin Electric Bass- Josh Ahearn We are excited to announce that CreateNSW have generously awarded us some funding to play and record at the famous and historic ARTHOUSE in Pitt St! Stay tuned for the program each week. Featuring the SICKO NU-GROOVE SEXTET Arne Hanna – Guitar Josh Ahearn – Bass Trevor Brown – Saxes Ivan Jordan – Drums Daniel Pliner – Keys Adam Burrel – Trumpet"
+    },
+    {
+      "file": "societas-raffaello-sanzio-jack-and-the-beanstalk/index.html",
+      "route": "/societas-raffaello-sanzio-jack-and-the-beanstalk/",
+      "id": "260",
+      "title": "Societas Raffaello Sanzio – Jack and the Beanstalk",
+      "collection": "projects",
+      "contentPath": "src/content/projects/societas-raffaello-sanzio-jack-and-the-beanstalk.md",
+      "embeds": [],
+      "baselineHtml": "\n\t\t<p><img src=\"/wp-content/uploads/2018/07/jack-cover-187x300.png\" alt=\"\" width=\"668\" height=\"1072\" srcset=\"/wp-content/uploads/2018/07/jack-cover-187x300.png 187w, /wp-content/uploads/2018/07/jack-cover.png 424w\" sizes=\"(max-width: 668px) 100vw, 668px\"></p>\n<p><strong>DIRECTOR</strong> <strong>AND</strong> <strong>WRITER</strong> Chiara Guidi <strong>FACILITATOR</strong><strong> AND CREATIVE PRODUCER </strong>Jeff Stein</p>\n<p><strong>ARTISTIC</strong><strong> ASSOCIATE </strong>Scott Wright <strong>PERFORMERS </strong>Skye Gellmann, Katia Molino, Drew Fairley, Christa Hughes, Scott Wright <strong>ASSISTANT TO THE DIRECTOR, TRANSLATOR AND PERFORMER</strong></p>\n<p>Nadia Cusimano <strong>CO-COMPOSER/ARRANGER AND MUSICIANS </strong>Trevor Brown (Flute, Saxophone, Bass Clarinet, Percussion), Veren Grigorov (Violin)</p>\n<p><strong>SOUND</strong> <strong>DESIGN</strong> Max Lyandvert <strong>SET DESIGN AND CONSTRUCTION </strong>Erth Visual and Physical</p>\n<p>(Scott Wright and Steve Howarth) <strong>LIGHTING DESIGNER AND PRODUCTION MANAGER </strong>Mark Haslam</p>\n<p><strong>TECHNICAL</strong> <strong>ASSOCIATE</strong> <strong>AND</strong> <strong>STAGE</strong> <strong>MANAGER</strong> Niccolo Gallio</p>\n<p>&nbsp;</p>\n<p><strong>ERTH</strong><strong> STUDIO TEAM </strong>Aesha Henderson, Alice McKaig, Aron Dosiak, Brett Wilbe, Celia Curtis,</p>\n<p>Chloe Flockhart, Ella McInnes, Emily McKaig, Samantha Hickey, Katrina Lynch, Matina Moutzouris, Max Meyer, Michael Cullen, Patrick Coy, Phil Downing, Renata Pari-Lewis</p>\n<p>&nbsp;</p>\n<h4>EXECUTIVE PRODUCER</h4>\n<p>Lee Cumberlidge and Jason Cross, Insite Arts</p>\n<p>&nbsp;</p>\n<p><strong>THE</strong> <strong>PRODUCTION</strong> <strong>WOULD</strong> <strong>LIKE</strong> <strong>TO</strong> <strong>THANK</strong> <em>Malcolm Hill, David Fox, Performance Space, Sydney Theatre Company, David Sefton – Adelaide Festival, Anna Young – Erth Visual and Physical, Patch Theatre</em></p>\n<h4>A NOTE FROM CHIARA GUIDI <u style=\"font-size: 1rem;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</u></h4>\n<p>The tree in different cultures symbolizes wisdom. Jack climbs along a tree going from the earth to the sky, and from the sky back to the</p>\n<p>earth. He goes up and down many times. He goes beyond the sky, away from the earth – then he returns home.</p>\n<p>While moving from place to place, Jack is connecting what is down with what is up, giving the narrative a metaphorical function. The action of going up and down, ascending and descending, are the magical verbs for transformation!</p>\n<p>Jack invites us to climb up to extend our vision towards frontiers nourished by our imagination which ‘fairytale’ makes possible and concrete, because they are part of reality itself.</p>\n<p>&nbsp;</p>\n<h4>A NOTE FROM JEFF STEIN <u> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </u></h4>\n<p>Since the first Bean was planted, some 15 years ago, when I first saw the work of Raffaello Sanzio, till today when the stalk of this project has finally grown, it has been a hard but rewarding journey.</p>\n<p>Firstly there was the incredible inspiration of Chiara Guidi and Raffaello Sanzio, secondly the Australia Council fellowship that allowed me to research, then Campbelltown Arts Centre to give us a context to explore and develop, Erth to realise the vision and finally Insite Arts and Adelaide Festival to move this project to its finality and reality.</p>\n<p>At times I have had to be Jack and scramble to climb with reckless abandon, at other times the Ogre and be brutal and stomp my way through.</p>\n<p>&nbsp;</p>\n<p>I’d really like to thank one and all who at various times participated in this journey and helped make it possible, especially Chiara for her unrelenting passion for theatre and to my son Harpo, who I hope will one day dream, imagine, climb, plunder and pilage, all in the name of art.</p>\n<p><img src=\"/wp-content/uploads/2018/07/jack-2-300x183.jpg\" alt=\"\" width=\"300\" height=\"183\" srcset=\"/wp-content/uploads/2018/07/jack-2-300x183.jpg 300w, /wp-content/uploads/2018/07/jack-2.jpg 424w\" sizes=\"(max-width: 300px) 100vw, 300px\"></p>\n<h4>CHIARA GUIDI <u> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </u></h4>\n<p>Chiara Guidi founded Socìetas Raffaello Sanzio in 1981 with Romeo and Claudia Castellucci: she was the soul of dramatic rhythm and vocal composition for the company’s productions, performed all over the world at the major international festivals and theatres. Since the 1990s she has also created an intense artistic experience with children as part of her research and analysis of the relationship between voice and childhood, with works such as Hänsel and Gretel and Buchettino. In 1998 she won the Ubu</p>\n<p>Special Prize for La Scuola Sperimentale di Teatro Infantile, Children’s Experimental Theatre School, whose name reflects the derivation of the word</p>\n<p>in-fans: meaning ‘unable to speak’, an aesthetic experience encompassing all the senses and not yet filtered by words. In 20 years the play Buchettino has encountered children from all continents and today versions of the play are being produced by local theatre companies in Korea, Japan, Taiwan, Chile, Denmark and Spain.</p>\n<p>Since 2008 in Cesena, Italy, Chiara Guidi has been artistic director of ‘Màntica’, a program of theatre and music, and in 2011 she inaugurates ‘Puerilia’ for younger audiences. For both festivals in 2013 she received the prestigious UBU award in Italy.</p>\n\t",
+      "text": "DIRECTOR AND WRITER Chiara Guidi FACILITATOR AND CREATIVE PRODUCER Jeff Stein ARTISTIC ASSOCIATE Scott Wright PERFORMERS Skye Gellmann, Katia Molino, Drew Fairley, Christa Hughes, Scott Wright ASSISTANT TO THE DIRECTOR, TRANSLATOR AND PERFORMER Nadia Cusimano CO-COMPOSER/ARRANGER AND MUSICIANS Trevor Brown (Flute, Saxophone, Bass Clarinet, Percussion), Veren Grigorov (Violin) SOUND DESIGN Max Lyandvert SET DESIGN AND CONSTRUCTION Erth Visual and Physical (Scott Wright and Steve Howarth) LIGHTING DESIGNER AND PRODUCTION MANAGER Mark Haslam TECHNICAL ASSOCIATE AND STAGE MANAGER Niccolo Gallio ERTH STUDIO TEAM Aesha Henderson, Alice McKaig, Aron Dosiak, Brett Wilbe, Celia Curtis, Chloe Flockhart, Ella McInnes, Emily McKaig, Samantha Hickey, Katrina Lynch, Matina Moutzouris, Max Meyer, Michael Cullen, Patrick Coy, Phil Downing, Renata Pari-Lewis EXECUTIVE PRODUCER Lee Cumberlidge and Jason Cross, Insite Arts THE PRODUCTION WOULD LIKE TO THANK Malcolm Hill, David Fox, Performance Space, Sydney Theatre Company, David Sefton – Adelaide Festival, Anna Young – Erth Visual and Physical, Patch Theatre A NOTE FROM CHIARA GUIDI The tree in different cultures symbolizes wisdom. Jack climbs along a tree going from the earth to the sky, and from the sky back to the earth. He goes up and down many times. He goes beyond the sky, away from the earth – then he returns home. While moving from place to place, Jack is connecting what is down with what is up, giving the narrative a metaphorical function. The action of going up and down, ascending and descending, are the magical verbs for transformation! Jack invites us to climb up to extend our vision towards frontiers nourished by our imagination which ‘fairytale’ makes possible and concrete, because they are part of reality itself. A NOTE FROM JEFF STEIN Since the first Bean was planted, some 15 years ago, when I first saw the work of Raffaello Sanzio, till today when the stalk of this project has finally grown, it has been a hard but rewarding journey. Firstly there was the incredible inspiration of Chiara Guidi and Raffaello Sanzio, secondly the Australia Council fellowship that allowed me to research, then Campbelltown Arts Centre to give us a context to explore and develop, Erth to realise the vision and finally Insite Arts and Adelaide Festival to move this project to its finality and reality. At times I have had to be Jack and scramble to climb with reckless abandon, at other times the Ogre and be brutal and stomp my way through. I’d really like to thank one and all who at various times participated in this journey and helped make it possible, especially Chiara for her unrelenting passion for theatre and to my son Harpo, who I hope will one day dream, imagine, climb, plunder and pilage, all in the name of art. CHIARA GUIDI Chiara Guidi founded Socìetas Raffaello Sanzio in 1981 with Romeo and Claudia Castellucci: she was the soul of dramatic rhythm and vocal composition for the company’s productions, performed all over the world at the major international festivals and theatres. Since the 1990s she has also created an intense artistic experience with children as part of her research and analysis of the relationship between voice and childhood, with works such as Hänsel and Gretel and Buchettino. In 1998 she won the Ubu Special Prize for La Scuola Sperimentale di Teatro Infantile, Children’s Experimental Theatre School, whose name reflects the derivation of the word in-fans: meaning ‘unable to speak’, an aesthetic experience encompassing all the senses and not yet filtered by words. In 20 years the play Buchettino has encountered children from all continents and today versions of the play are being produced by local theatre companies in Korea, Japan, Taiwan, Chile, Denmark and Spain. Since 2008 in Cesena, Italy, Chiara Guidi has been artistic director of ‘Màntica’, a program of theatre and music, and in 2011 she inaugurates ‘Puerilia’ for younger audiences. For both festivals in 2013 she received the prestigious UBU award in Italy."
+    },
+    {
+      "file": "quator-de-la-fin-du-sens/index.html",
+      "route": "/quator-de-la-fin-du-sens/",
+      "id": "160",
+      "title": "Quator de la fin du Sens",
+      "collection": "projects",
+      "contentPath": "src/content/projects/quator-de-la-fin-du-sens.md",
+      "embeds": [
+        "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Fplaylists%2F488026668&show_artwork=true&maxwidth=525&maxheight=788&dnt=1"
+      ],
+      "baselineHtml": "\n\t\t<p><iframe width=\"525\" height=\"450\" scrolling=\"no\" frameborder=\"no\" src=\"https://w.soundcloud.com/player/?visual=true&amp;url=https%3A%2F%2Fapi.soundcloud.com%2Fplaylists%2F488026668&amp;show_artwork=true&amp;maxwidth=525&amp;maxheight=788&amp;dnt=1\" title=\"Quator de la fin du Sens — embedded media\"></iframe></p>\n<p>Trevor Brown – Saxes/flutes/clarinets<br>\nStu Hunter – Piano<br>\nVeren Grigorov – Violin<br>\nMary Rapp – Cello/Double Bass</p>\n<p>Inspired by the sonorities and structures of Quatuor Pour La Fin Du Temps, Die Kunst der Fuge and free ranging stylistic improvisation, given a rhythmical injection, this ensemble of heavy-hitters will bring something super fresh to this historic room with a fantastic acoustic.</p>\n<p>Trevor Brown, composer, multi-instrumentalist and sound designer, has just returned form an Arts Council funded tour of Europe, performing and musically directing in Italy, Croatia, Slovenia, Austria, Serbia and Germany, including solo performances at Ars Electronica , Venice Biennale , Sedam Dana Stvranja and Berlin’s Spektrum.</p>\n<p>Stu Hunter – Multi award winning Australian composer, producer and pianist He is a genre defying musician who has worked with a huge cross section of the music community and has appeared on over 120 music releases worldwide.</p>\n<p>Veren Grigorov – Considered to be one of the finest improvising violinists in Australia, the Bulgarian born, award-winning violinist/composer immigrated to Australia in 1980. His colourful musical journey has provided rich experiences in orchestral and ensemble, theatre, opera, circus and solo work.</p>\n<p>Mary Rapp – cellist/double bassist/vocalist, Mary Rapp, is a multidisciplinary musician who has gained wide acclaim for her distinctive approach, which integrates jazz, experimental, classical, and regional music traditions. Mary’s work as both performer and composer is regularly featured in a range of ensemble settings such as Ensemble Offspring and the Australian Art Orchestra.</p>\n<p>Trevor Brown – Saxes/flutes/clarinets<br>\nStu Hunter – Piano<br>\nVeren Grigorov – Violin<br>\nMary Rapp – Cello/Double Bass</p>\n\t",
+      "text": "Trevor Brown – Saxes/flutes/clarinets Stu Hunter – Piano Veren Grigorov – Violin Mary Rapp – Cello/Double Bass Inspired by the sonorities and structures of Quatuor Pour La Fin Du Temps, Die Kunst der Fuge and free ranging stylistic improvisation, given a rhythmical injection, this ensemble of heavy-hitters will bring something super fresh to this historic room with a fantastic acoustic. Trevor Brown, composer, multi-instrumentalist and sound designer, has just returned form an Arts Council funded tour of Europe, performing and musically directing in Italy, Croatia, Slovenia, Austria, Serbia and Germany, including solo performances at Ars Electronica , Venice Biennale , Sedam Dana Stvranja and Berlin’s Spektrum. Stu Hunter – Multi award winning Australian composer, producer and pianist He is a genre defying musician who has worked with a huge cross section of the music community and has appeared on over 120 music releases worldwide. Veren Grigorov – Considered to be one of the finest improvising violinists in Australia, the Bulgarian born, award-winning violinist/composer immigrated to Australia in 1980. His colourful musical journey has provided rich experiences in orchestral and ensemble, theatre, opera, circus and solo work. Mary Rapp – cellist/double bassist/vocalist, Mary Rapp, is a multidisciplinary musician who has gained wide acclaim for her distinctive approach, which integrates jazz, experimental, classical, and regional music traditions. Mary’s work as both performer and composer is regularly featured in a range of ensemble settings such as Ensemble Offspring and the Australian Art Orchestra. Trevor Brown – Saxes/flutes/clarinets Stu Hunter – Piano Veren Grigorov – Violin Mary Rapp – Cello/Double Bass"
+    },
+    {
+      "file": "moving-natural-history-museums/index.html",
+      "route": "/moving-natural-history-museums/",
+      "id": "244",
+      "title": "Moving Natural History Museums",
+      "collection": "projects",
+      "contentPath": "src/content/projects/moving-natural-history-museums.md",
+      "embeds": [
+        "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Fplaylists%2F562030572&show_artwork=true&maxwidth=525&maxheight=788&dnt=1&secret_token=s-2WeBJ"
+      ],
+      "baselineHtml": "\n\t\t<p>A one hour Binaural sound tour of the Australian Museum, commisioned by Cultural Anthropology and European Ethnology at Freiburg University, Germany.</p>\n<p>LISTEN to all five chapters here</p>\n<p><iframe width=\"525\" height=\"450\" scrolling=\"no\" frameborder=\"no\" src=\"https://w.soundcloud.com/player/?visual=true&amp;url=https%3A%2F%2Fapi.soundcloud.com%2Fplaylists%2F562030572&amp;show_artwork=true&amp;maxwidth=525&amp;maxheight=788&amp;dnt=1&amp;secret_token=s-2WeBJ\" title=\"Moving Natural History Museums — embedded media\"></iframe></p>\n<p>&nbsp;</p>\n<p>more info here</p>\n<p>http://www.movingnaturalhistorymuseums.com/</p>\n\t",
+      "text": "A one hour Binaural sound tour of the Australian Museum, commisioned by Cultural Anthropology and European Ethnology at Freiburg University, Germany. LISTEN to all five chapters here more info here http://www.movingnaturalhistorymuseums.com/"
+    },
+    {
+      "file": "monas-trees/index.html",
+      "route": "/monas-trees/",
+      "id": "232",
+      "title": "MONA’s Trees",
+      "collection": "projects",
+      "contentPath": "src/content/projects/monas-trees.md",
+      "embeds": [
+        "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F415470753&show_artwork=true&maxwidth=525&maxheight=788&dnt=1"
+      ],
+      "baselineHtml": "\n\t\t<p>Mona’s Trees</p>\n<p><img src=\"/wp-content/uploads/2018/03/dark-mofo-feast-300x225.jpg\" alt=\"\" width=\"487\" height=\"365\"></p>\n<p>A work commissioned by the Dark Mofo Feast as part of 2015 Festival. Played in surround sound during the festival. Based on ongoing work exploring psychogeophysicial responses to decades of collected field recordings of Australian soundscapes.</p>\n<p><iframe width=\"525\" height=\"400\" scrolling=\"no\" frameborder=\"no\" src=\"https://w.soundcloud.com/player/?visual=true&amp;url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F415470753&amp;show_artwork=true&amp;maxwidth=525&amp;maxheight=788&amp;dnt=1\" title=\"MONA’s Trees — embedded media\"></iframe></p>\n<p>&nbsp;</p>\n\t",
+      "text": "Mona’s Trees A work commissioned by the Dark Mofo Feast as part of 2015 Festival. Played in surround sound during the festival. Based on ongoing work exploring psychogeophysicial responses to decades of collected field recordings of Australian soundscapes."
+    },
+    {
+      "file": "marta-ferracin-installations/index.html",
+      "route": "/marta-ferracin-installations/",
+      "id": "221",
+      "title": "Marta Ferracin Installations",
+      "collection": "projects",
+      "contentPath": "src/content/projects/marta-ferracin-installations.md",
+      "embeds": [
+        "https://www.youtube.com/embed/JZ02IZtYXB0?feature=oembed",
+        "https://www.youtube.com/embed/ZhT_wrFupkI?feature=oembed",
+        "https://www.youtube.com/embed/g0UbUJ5Ky_M?feature=oembed",
+        "https://www.youtube.com/embed/ltj31Q2TSQg?feature=oembed"
+      ],
+      "baselineHtml": "\n\t\t<p><strong>Echosonar</strong></p>\n<p>2019</p>\n<p>WINNER: SITE SPECIFIC AWARD<br>\nAustralian Catholic University (ACU)<br>\nNorth Sydney Art Prize<br>\nThe Coal Loader – Centre for Sustainability</p>\n<p>acoustic site-specific installation<br>\nmetal original Slinkys, magnets, 21 bass speaker cones, laptop computer, 8 channels audio interface,<br>\n2 channels analogue sound converter, 3 parametric speakers, soundscape, amplifiers and led lights<br>\ndimension: 270(height)x 240(width) x 400(lenght)cm<br>\nduration sound: 00:30mins<br>\nsoundscape: Trevor Brown<br>\nactivation design: Chris Daniel</p>\n<p>credits:<br>\n<i>Mystacina</i>&nbsp;microbats bioacoustics recording courtesy of Professor Stuart Parsons<br>\nSchool of Earth,Environmental and Biological Sciences, Queensland University of Technology<br>\n<i>echosonar</i>&nbsp;audio recording in situ: Gary Warner</p>\n<p><iframe width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/JZ02IZtYXB0?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\" title=\"Marta Ferracin Installations — embedded media\"></iframe></p>\n<p>&nbsp;</p>\n<p><strong>sentient I</strong></p>\n<p>2018</p>\n<p>site – specific installation</p>\n<p>transparent acrylic disc, UV print, light microscopy single channel video, soundscape (bass drum, reed organ, bass clarinet, bucket of water, digital processing), mp3 audio player and stereo speakersÂ</p>\n<p>duration video: 10:00 minutes (loop)Â</p>\n<p>duration sound 30:00 minutes (loop)</p>\n<p>soundscape – Trevor Brown</p>\n<p>Original composition for feedback bass drum, reed organ, bass clarinet and bucket of water with subsequent digital processing. The instrumentation reflects the nature and processes of the video subject, valves, pumps, liquid under pressure and chance operations.</p>\n<p>Light microscopist – Neftali Flores Rodriguez (ACMM and SMM – The University of Sydney)</p>\n<p>Physarum policephalum culture – courtesy of Jules Smith – Ferguson (School of Life and Environmental Science – The University of Sydney)</p>\n<p><iframe width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/ZhT_wrFupkI?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\" title=\"Marta Ferracin Installations — embedded media\"></iframe></p>\n<p>&nbsp;</p>\n<p><strong>organic chemistry&nbsp;</strong>by&nbsp;Marta Ferracin</p>\n<p>http://www.martaferracin.com/</p>\n<p>2017</p>\n<p>luminescence site specific multimedia installation<br>\nmixed media, transfer pipettes, test tubes, flower water vials, luminescent pigment, synthetic resin, rare earth minerals, outdoor lights, timer, stereo speakers and mp3 micro player<br>\ndimensions variable<br>\nsound – trevor brown<br>\nelemental sounds of raw electricity convolved with air activated water(bubbles)&nbsp; dominant frequencies are captured and directed ,via chance operations, through random atomisations and intermixed with native fly field recording that were slowed down by 400%.</p>\n<p><iframe width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/g0UbUJ5Ky_M?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\" title=\"Marta Ferracin Installations — embedded media\"></iframe></p>\n<p>http://www.martaferracin.com/2017/chemistry/chem.html</p>\n<p><i>organic chemistry</i>&nbsp;is kindly supported by&nbsp;<i>The University of Sydney-The School of Chemistry.</i></p>\n<p>&nbsp;</p>\n<p><strong>sentient</strong>&nbsp;by&nbsp;Marta Ferracin</p>\n<p>2017</p>\n<p>multi-sensory Physarum polycephalum installation<br>\n<i>Physarum polycephalum</i>, oat, agar, transparent domed acrylic, PVC pipes, petri dishes, Arduino controlled LED lighting, synthetised odour, pocket projectors, mp3 micro player and stereo speakers<br>\ndimensions variable<br>\nduration video: 03:30 minutes (loop)<br>\nduration sound: 60:00 minutes (loop)</p>\n<p>sound – Trevor Brown<br>\nsynthetised odour – Dr Robert Baker<br>\nlighting design – Nathan Moore</p>\n<p><iframe width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/ltj31Q2TSQg?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\" title=\"Marta Ferracin Installations — embedded media\"></iframe></p>\n<p>video&nbsp;<i>Sentient</i>, 2017 – SCA galleries – 7 – 9 December 2017 –</p>\n<p>sound: Trevor Brown – video: Corey Rankin</p>\n<p>&nbsp;</p>\n\t",
+      "text": "Echosonar 2019 WINNER: SITE SPECIFIC AWARD Australian Catholic University (ACU) North Sydney Art Prize The Coal Loader – Centre for Sustainability acoustic site-specific installation metal original Slinkys, magnets, 21 bass speaker cones, laptop computer, 8 channels audio interface, 2 channels analogue sound converter, 3 parametric speakers, soundscape, amplifiers and led lights dimension: 270(height)x 240(width) x 400(lenght)cm duration sound: 00:30mins soundscape: Trevor Brown activation design: Chris Daniel credits: Mystacina microbats bioacoustics recording courtesy of Professor Stuart Parsons School of Earth,Environmental and Biological Sciences, Queensland University of Technology echosonar audio recording in situ: Gary Warner sentient I 2018 site – specific installation transparent acrylic disc, UV print, light microscopy single channel video, soundscape (bass drum, reed organ, bass clarinet, bucket of water, digital processing), mp3 audio player and stereo speakersÂ duration video: 10:00 minutes (loop)Â duration sound 30:00 minutes (loop) soundscape – Trevor Brown Original composition for feedback bass drum, reed organ, bass clarinet and bucket of water with subsequent digital processing. The instrumentation reflects the nature and processes of the video subject, valves, pumps, liquid under pressure and chance operations. Light microscopist – Neftali Flores Rodriguez (ACMM and SMM – The University of Sydney) Physarum policephalum culture – courtesy of Jules Smith – Ferguson (School of Life and Environmental Science – The University of Sydney) organic chemistry by Marta Ferracin http://www.martaferracin.com/ 2017 luminescence site specific multimedia installation mixed media, transfer pipettes, test tubes, flower water vials, luminescent pigment, synthetic resin, rare earth minerals, outdoor lights, timer, stereo speakers and mp3 micro player dimensions variable sound – trevor brown elemental sounds of raw electricity convolved with air activated water(bubbles) dominant frequencies are captured and directed ,via chance operations, through random atomisations and intermixed with native fly field recording that were slowed down by 400%. http://www.martaferracin.com/2017/chemistry/chem.html organic chemistry is kindly supported by The University of Sydney-The School of Chemistry. sentient by Marta Ferracin 2017 multi-sensory Physarum polycephalum installation Physarum polycephalum, oat, agar, transparent domed acrylic, PVC pipes, petri dishes, Arduino controlled LED lighting, synthetised odour, pocket projectors, mp3 micro player and stereo speakers dimensions variable duration video: 03:30 minutes (loop) duration sound: 60:00 minutes (loop) sound – Trevor Brown synthetised odour – Dr Robert Baker lighting design – Nathan Moore video Sentient, 2017 – SCA galleries – 7 – 9 December 2017 – sound: Trevor Brown – video: Corey Rankin"
+    },
+    {
+      "file": "listen/index.html",
+      "route": "/listen/",
+      "id": "63",
+      "title": "Sound/Video",
+      "collection": "pages",
+      "contentPath": "src/content/pages/listen.md",
+      "embeds": [
+        "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Fusers%2F2210552&show_artwork=true&maxheight=788&maxwidth=525",
+        "https://player.vimeo.com/video/323826530?#t=30m49s\nh=c8ec3ba9e8&autoplay=1",
+        "https://www.youtube.com/embed/KgbDmwdsimk?feature=oembed",
+        "https://www.youtube.com/embed/CNeywu6C2sI?feature=oembed",
+        "https://www.youtube.com/embed/nQ0QqRn6N2U?feature=oembed",
+        "https://www.youtube.com/embed/t1-tWt0JOvU?start=221&feature=oembed",
+        "https://www.youtube.com/embed/PcJkEIT5ess?feature=oembed",
+        "https://www.youtube.com/embed/8VrS-poYzMU?start=1543&feature=oembed",
+        "https://www.youtube.com/embed/comvnEe4p8U?feature=oembed",
+        "https://www.youtube.com/embed/08rHqSyDHzQ?feature=oembed",
+        "https://www.youtube.com/embed/cWIZ1HRITM0?feature=oembed",
+        "https://www.youtube.com/embed/mLGP-3-8v20?feature=oembed",
+        "https://www.youtube.com/embed/wn31pn1Q4Is?feature=oembed"
+      ],
+      "baselineHtml": "\n\t\t<p><iframe title=\"Trevor Brown Music\" width=\"525\" height=\"450\" scrolling=\"no\" frameborder=\"no\" src=\"https://w.soundcloud.com/player/?visual=true&amp;url=https%3A%2F%2Fapi.soundcloud.com%2Fusers%2F2210552&amp;show_artwork=true&amp;maxheight=788&amp;maxwidth=525\"></iframe></p>\n<div style=\"padding:56.25% 0 0 0;position:relative;\"><iframe src=\"https://player.vimeo.com/video/323826530?#t=30m49s\nh=c8ec3ba9e8&amp;autoplay=1\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen=\"\" title=\"Sound/Video — embedded media\"></iframe></div>\n<p><script src=\"https://player.vimeo.com/api/player.js\"></script><a href=\"https://vimeo.com/323826530\">Improcon – Heartful of Music | a film by Tea Grahek</a> from <a href=\"https://vimeo.com/friforma\">FriForma</a> on <a href=\"https://vimeo.com\">Vimeo</a>.</p>\n<p><iframe title=\"Trevor Brown - SIMA 30/6/18\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/KgbDmwdsimk?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p>https://youtu.be/6aDjgaKN308</p>\n<p><iframe title=\"Abrahams/Ahearn/Brown/Curwin/Thomas\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/CNeywu6C2sI?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe><br>\n<iframe title=\"Louis Burdett / Trevor Brown live at SICKO\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/nQ0QqRn6N2U?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"Dusha Connection feat. Trevor Brown 20.07. Porgy and Bess Vienna\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/t1-tWt0JOvU?start=221&amp;feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe><br>\n<iframe title=\"DRONESCAPE @ Porec Street Art Festival 2017 [4 minute edit]\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/PcJkEIT5ess?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"I am phytoplakton -\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/8VrS-poYzMU?start=1543&amp;feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"DRONESCAPE - Trevor Brown @ Now Now Festival 2017\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/comvnEe4p8U?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"trevor brown triggered baritone sax sound unsound #12\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/08rHqSyDHzQ?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p>https://youtu.be/S5xrU8Plx8M</p>\n<p><iframe title=\"Soireé Sevdah at the Forge\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/cWIZ1HRITM0?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"Waiting for Guinness -Highlights - National Folk Festival 2015\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/mLGP-3-8v20?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"Tango - Aerial\" width=\"525\" height=\"394\" src=\"https://www.youtube.com/embed/wn31pn1Q4Is?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n\t",
+      "text": "Improcon – Heartful of Music | a film by Tea Grahek from FriForma on Vimeo. https://youtu.be/6aDjgaKN308 https://youtu.be/S5xrU8Plx8M"
+    },
+    {
+      "file": "installations/index.html",
+      "route": "/installations/",
+      "id": "226",
+      "title": "Installations",
+      "collection": "pages",
+      "contentPath": "src/content/pages/installations.md",
+      "embeds": [
+        "/i-am-phytoplankton/embed/index.html#?secret=zmPRQDmCWC",
+        "/marta-ferracin-installations/embed/index.html#?secret=EEKefXVcI5",
+        "/moving-natural-history-museums/embed/index.html#?secret=oGsnETGuGL",
+        "/monas-trees/embed/index.html#?secret=FaWY7uRw1T"
+      ],
+      "baselineHtml": "\n\t\t<blockquote data-secret=\"zmPRQDmCWC\"><p><a href=\"/i-am-phytoplankton/\">I am Phytoplankton</a></p></blockquote>\n<p><iframe sandbox=\"allow-scripts\" security=\"restricted\" style=\"position: absolute; clip: rect(1px, 1px, 1px, 1px);\" src=\"/i-am-phytoplankton/embed/index.html#?secret=zmPRQDmCWC\" data-secret=\"zmPRQDmCWC\" width=\"525\" height=\"296\" title=\"“I am Phytoplankton” — trevorbrownmusic.com\" frameborder=\"0\" marginwidth=\"0\" marginheight=\"0\" scrolling=\"no\"></iframe></p>\n<blockquote data-secret=\"EEKefXVcI5\"><p><a href=\"/marta-ferracin-installations/\">Marta Ferracin Installations</a></p></blockquote>\n<p><iframe sandbox=\"allow-scripts\" security=\"restricted\" style=\"position: absolute; clip: rect(1px, 1px, 1px, 1px);\" src=\"/marta-ferracin-installations/embed/index.html#?secret=EEKefXVcI5\" data-secret=\"EEKefXVcI5\" width=\"525\" height=\"296\" title=\"“Marta Ferracin Installations” — trevorbrownmusic.com\" frameborder=\"0\" marginwidth=\"0\" marginheight=\"0\" scrolling=\"no\"></iframe></p>\n<blockquote data-secret=\"oGsnETGuGL\"><p><a href=\"/moving-natural-history-museums/\">Moving Natural History Museums</a></p></blockquote>\n<p><iframe sandbox=\"allow-scripts\" security=\"restricted\" style=\"position: absolute; clip: rect(1px, 1px, 1px, 1px);\" src=\"/moving-natural-history-museums/embed/index.html#?secret=oGsnETGuGL\" data-secret=\"oGsnETGuGL\" width=\"525\" height=\"296\" title=\"“Moving Natural History Museums” — trevorbrownmusic.com\" frameborder=\"0\" marginwidth=\"0\" marginheight=\"0\" scrolling=\"no\"></iframe></p>\n<blockquote data-secret=\"FaWY7uRw1T\"><p><a href=\"/monas-trees/\">MONA’s Trees</a></p></blockquote>\n<p><iframe sandbox=\"allow-scripts\" security=\"restricted\" style=\"position: absolute; clip: rect(1px, 1px, 1px, 1px);\" src=\"/monas-trees/embed/index.html#?secret=FaWY7uRw1T\" data-secret=\"FaWY7uRw1T\" width=\"525\" height=\"296\" title=\"“MONA’s Trees” — trevorbrownmusic.com\" frameborder=\"0\" marginwidth=\"0\" marginheight=\"0\" scrolling=\"no\"></iframe></p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n\t",
+      "text": "I am Phytoplankton Marta Ferracin Installations Moving Natural History Museums MONA’s Trees"
+    },
+    {
+      "file": "i-sognaturi/index.html",
+      "route": "/i-sognaturi/",
+      "id": "151",
+      "title": "I Sognaturi",
+      "collection": "projects",
+      "contentPath": "src/content/projects/i-sognaturi.md",
+      "embeds": [
+        "http://www.youtube.com/embed/moBh2YK8_0I",
+        "http://www.youtube.com/embed/DurEdFyyYs8?rel=0&controls=0&showinfo=0",
+        "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/148789476&auto_play=false&hide_related=false&visual=true",
+        "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/148789481&auto_play=false&hide_related=false&visual=true",
+        "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/148789475&auto_play=false&hide_related=false&visual=true"
+      ],
+      "baselineHtml": "\n\t\t<p>I Sognaturi have just completed a European tour in 2014, playing&nbsp;in Sicily, Napoli, Venezia, Arezzo, and then were featured artists at the<span style=\"text-decoration: underline;\">&nbsp;<a style=\"color: #3b5998; text-decoration: underline;\" href=\"https://www.facebook.com/sedamdanastvaranja?fref=photo\" data-ft=\"{&quot;tn&quot;:&quot;k&quot;}\" data-hovercard=\"/ajax/hovercard/page.php?id=62554909652\">sedam dana stvaranja</a></span>&nbsp;in Croatia and then were resident artists at the Patyolat Theatre in the heart of Budapest.</p>\n<p>They are currently&nbsp;in Australia in January and February in 2015, starting at the famous Cygnet Folk Festival in Tasmania.</p>\n<p><a href=\"/wp-content/uploads/2014/05/vero-pic-.jpg\"><br>\n</a>We invite you to join us, singer/accordionist/Folklorist Veronica Canale and Multi-instumentalist Trevor Brown, in to the serenely beautiful and strangely quirky world of Venezia and Beyond. Be inchanted by songs of intoxicated ghosts at the Venice Carnivale and mesmeric Sardinian lullabies, collected by Veronica in her travels and complemented by Trevor’s weird and wonderful arrangements.</p>\n<p>A delightfully sumptuous collaboration between Italian singer, accordionist, folklorist and teacher, Veronica Canale, and Australian composer, performer , multi-instrumentalist Trevor Brown. Veronica specializes in collecting and performing the exquisitely quirky music of her home city, Venice , is also a virtuosic accordionist, researcher of Italian traditional songs and lullabies. She has also performed and collaborated with many international circus and theatre acts, as well as creating work for the Venice Biennale. Trevor, a virtuosic multi-instrumentalist and is a prolific composer and masterful improviser, lending his talents to an array of diverse projects around the country and the World, from circuses to symphonies , from Darwin to Dakar. His ability to blend classical /folk /electronic to experimental compliments the sometimes serene, other times strident or humorous music of Veronica.</p>\n<p>Vero and Trevor shared a warehouse in in the grotty streets of Chippendale in Sydney 10 years ago and started playing together then, and they’ve furthered the project when Trevor has traveled to Italy, to play with her in some quintessentially crazy Italian festivals, in Venice, Lido and Abruzzo. In 2013 they toured to Istria in Croatia and in 2014 , are invited to Budapest to perform with some luminaries of the Hungarian folk and world music scene as well as touring Italy, Croatia, and France. 2014-15 will be Veronica’s first return to Australia since leaving in 2005 and whilst in Europe this year, they will tour and record a new album.</p>\n<p><a href=\"/wp-content/uploads/2014/05/I-sog-vero-solosml.jpg\"><img src=\"/wp-content/uploads/2014/05/I-sog-vero-solosml.jpg\" alt=\"\" width=\"632\" height=\"580\"></a></p>\n<p>&nbsp;</p>\n<p>Veronica Maria Canale has studied classical piano at the Music Conservatory of Padova until 1999. She began then to study accordion with Franca Pampaloni and Miranda Cortes focusing on World music, in particular Klezmer, Tango and French traditional music. Since 2006 she has attended several workshops of traditional and contemporary music and in 2008 she attended the “National Course of Music Learning Theory” of E.E. Gordon. She started then to study singing with Letizia Fiorenza, investigating Italian traditional music thanks to several singers as Sandra Mangini and Giuseppina Casarin. She has performed in Lagunaria of Giovanni Dall’olivo and others many ensembles. She has collaborated in several theatre projects ( with Ricardo Bartìs in Biennale Teatro di Venezia 2010, with Kalambur teatro and Pantakin, Venezia)</p>\n<p>At the moment she is teaching music to kids with the Gordon’s approach in different locations. She performs as singer and accordeonist collaborating with diverse artists in theaters and puppet shows, according to her eclectic spirit.</p>\n<p><iframe src=\"http://www.youtube.com/embed/moBh2YK8_0I\" width=\"560\" height=\"315\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\" title=\"I Sognaturi — embedded media\"></iframe></p>\n<p><a href=\"http://iframewidth=640height=360src=//www.youtube.com/embed/DurEdFyyYs8?rel=0&amp;controls=0&amp;showinfo=0frameborder=0allowfullscreen/iframe\"><iframe src=\"http://www.youtube.com/embed/DurEdFyyYs8?rel=0&amp;controls=0&amp;showinfo=0\" width=\"560\" height=\"315\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\" title=\"I Sognaturi — embedded media\"></iframe></a></p>\n<p><iframe src=\"https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/148789476&amp;auto_play=false&amp;hide_related=false&amp;visual=true\" width=\"100%\" height=\"100\" frameborder=\"no\" scrolling=\"no\" title=\"I Sognaturi — embedded media\"></iframe></p>\n<p><iframe src=\"https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/148789481&amp;auto_play=false&amp;hide_related=false&amp;visual=true\" width=\"100%\" height=\"100\" frameborder=\"no\" scrolling=\"no\" title=\"I Sognaturi — embedded media\"></iframe></p>\n<p><iframe src=\"https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/148789475&amp;auto_play=false&amp;hide_related=false&amp;visual=true\" width=\"100%\" height=\"100\" frameborder=\"no\" scrolling=\"no\" title=\"I Sognaturi — embedded media\"></iframe></p>\n\t",
+      "text": "I Sognaturi have just completed a European tour in 2014, playing in Sicily, Napoli, Venezia, Arezzo, and then were featured artists at the sedam dana stvaranja in Croatia and then were resident artists at the Patyolat Theatre in the heart of Budapest. They are currently in Australia in January and February in 2015, starting at the famous Cygnet Folk Festival in Tasmania. We invite you to join us, singer/accordionist/Folklorist Veronica Canale and Multi-instumentalist Trevor Brown, in to the serenely beautiful and strangely quirky world of Venezia and Beyond. Be inchanted by songs of intoxicated ghosts at the Venice Carnivale and mesmeric Sardinian lullabies, collected by Veronica in her travels and complemented by Trevor’s weird and wonderful arrangements. A delightfully sumptuous collaboration between Italian singer, accordionist, folklorist and teacher, Veronica Canale, and Australian composer, performer , multi-instrumentalist Trevor Brown. Veronica specializes in collecting and performing the exquisitely quirky music of her home city, Venice , is also a virtuosic accordionist, researcher of Italian traditional songs and lullabies. She has also performed and collaborated with many international circus and theatre acts, as well as creating work for the Venice Biennale. Trevor, a virtuosic multi-instrumentalist and is a prolific composer and masterful improviser, lending his talents to an array of diverse projects around the country and the World, from circuses to symphonies , from Darwin to Dakar. His ability to blend classical /folk /electronic to experimental compliments the sometimes serene, other times strident or humorous music of Veronica. Vero and Trevor shared a warehouse in in the grotty streets of Chippendale in Sydney 10 years ago and started playing together then, and they’ve furthered the project when Trevor has traveled to Italy, to play with her in some quintessentially crazy Italian festivals, in Venice, Lido and Abruzzo. In 2013 they toured to Istria in Croatia and in 2014 , are invited to Budapest to perform with some luminaries of the Hungarian folk and world music scene as well as touring Italy, Croatia, and France. 2014-15 will be Veronica’s first return to Australia since leaving in 2005 and whilst in Europe this year, they will tour and record a new album. Veronica Maria Canale has studied classical piano at the Music Conservatory of Padova until 1999. She began then to study accordion with Franca Pampaloni and Miranda Cortes focusing on World music, in particular Klezmer, Tango and French traditional music. Since 2006 she has attended several workshops of traditional and contemporary music and in 2008 she attended the “National Course of Music Learning Theory” of E.E. Gordon. She started then to study singing with Letizia Fiorenza, investigating Italian traditional music thanks to several singers as Sandra Mangini and Giuseppina Casarin. She has performed in Lagunaria of Giovanni Dall’olivo and others many ensembles. She has collaborated in several theatre projects ( with Ricardo Bartìs in Biennale Teatro di Venezia 2010, with Kalambur teatro and Pantakin, Venezia) At the moment she is teaching music to kids with the Gordon’s approach in different locations. She performs as singer and accordeonist collaborating with diverse artists in theaters and puppet shows, according to her eclectic spirit."
+    },
+    {
+      "file": "i-am-phytoplankton/index.html",
+      "route": "/i-am-phytoplankton/",
+      "id": "256",
+      "title": "I am Phytoplankton",
+      "collection": "projects",
+      "contentPath": "src/content/projects/i-am-phytoplankton.md",
+      "embeds": [
+        "https://www.youtube.com/embed/8VrS-poYzMU?feature=oembed"
+      ],
+      "baselineHtml": "\n\t\t<p>Soundtrack&nbsp; for <a href=\"http://sass.codenature.info/\">Kassandra Bossel</a>l ‘s I am phytoplankton installation.</p>\n<p>8 different treatments of the recording using a variety of spectral processing techniques to driver the pitch information.</p>\n<p><iframe width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/8VrS-poYzMU?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\" title=\"I am Phytoplankton — embedded media\"></iframe></p>\n\t",
+      "text": "Soundtrack for Kassandra Bossell ‘s I am phytoplankton installation. 8 different treatments of the recording using a variety of spectral processing techniques to driver the pitch information."
+    },
+    {
+      "file": "galas-kitchen-short-compositions/index.html",
+      "route": "/galas-kitchen-short-compositions/",
+      "id": "164",
+      "title": "Short Compositions for Galas Kitchen",
+      "collection": "projects",
+      "contentPath": "src/content/projects/galas-kitchen-short-compositions.md",
+      "embeds": [
+        "https://www.youtube.com/embed/b5a7WyiUL_M?feature=oembed",
+        "https://www.youtube.com/embed/WdldPzUNfvg?feature=oembed",
+        "https://www.youtube.com/embed/k8fD5jWRvnQ?feature=oembed",
+        "https://www.youtube.com/embed/NjdKcZSuoUA?feature=oembed",
+        "https://www.youtube.com/embed/bwo1bPQTZyA?feature=oembed",
+        "https://www.youtube.com/embed/av0gSVznFWE?feature=oembed",
+        "https://www.youtube.com/embed/cdGl6QxgbmQ?start=8&feature=oembed",
+        "https://www.youtube.com/embed/-5sFKy_osEk?feature=oembed",
+        "https://www.youtube.com/embed/-XSdGJBlYGo?start=30&feature=oembed",
+        "https://www.youtube.com/embed/egvUP5eY2Ek?feature=oembed",
+        "https://www.youtube.com/embed/xO6OefjB3Ps?feature=oembed",
+        "https://www.youtube.com/embed/WCT-RLf_jqs?feature=oembed"
+      ],
+      "baselineHtml": "\n\t\t<p>Here’s a series of short compositions, created for the lovely <a href=\"http://www.galasorganickitchen.com/\">Galas Organic Kitchen,</a> as speed composing and producing exercises. They were all created in between 1 and 4 hours of receiving the video, often while I was on tour using random kitchen implements or found instruments.</p>\n<p><iframe title=\"Flax Crackers Italiano!\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/b5a7WyiUL_M?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"Vegan Gluten-Free Cauliflower Fritters!\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/WdldPzUNfvg?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"Green Goddess Tahini Dip. Vegan Gluten-Free!\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/k8fD5jWRvnQ?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"Nearly Raw Vegan Gluten-Free Carob Chocolates Yeah!\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/NjdKcZSuoUA?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"Lemon Poppy Cookies Vegan &amp; Gluten-Free!\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/bwo1bPQTZyA?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"Vegan gluten-free chocolate cookies!\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/av0gSVznFWE?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"Gingerbread People — vegan &amp; gluten-free (men, women, trans)\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/cdGl6QxgbmQ?start=8&amp;feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"Miso Soup Vegan Gluten-Free Delicious!\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/-5sFKy_osEk?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"Sprouted Ancient Grain Bread! Too easy &amp; amazing.\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/-XSdGJBlYGo?start=30&amp;feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"Raw Vanilla White Chocolate Hearts with Hazelnuts. Vegan &amp; Gluten-Free.\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/egvUP5eY2Ek?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"Spiced Sweet Potato Chips. Vegan &amp; Gluten-Free. Yeah.\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/xO6OefjB3Ps?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"Macrobiotic Mung Bean Spinach Soup! Yummy\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/WCT-RLf_jqs?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n\t",
+      "text": "Here’s a series of short compositions, created for the lovely Galas Organic Kitchen, as speed composing and producing exercises. They were all created in between 1 and 4 hours of receiving the video, often while I was on tour using random kitchen implements or found instruments."
+    },
+    {
+      "file": "found-sounds-lost-horizons/index.html",
+      "route": "/found-sounds-lost-horizons/",
+      "id": "169",
+      "title": "Found Sounds Lost Horizons",
+      "collection": "pages",
+      "contentPath": "src/content/pages/found-sounds-lost-horizons.md",
+      "embeds": [],
+      "baselineHtml": "\n\t\t<p>&nbsp;</p>\n<p>Presented by Trevor Brown and Ben Fink since 2008, a weekly specialist music show on Eastside Radio, featuring new music, old music, field recordings, interviews and live concerts.</p>\n<p>It airs weekly in Sydney 12pm-1.30pm, on 89.7fm or on <a href=\"http://eastsidefm.org\">eastsidefm.org</a></p>\n<p>You can listen back to previous shows here.</p>\n<p><a href=\"https://eastsidefm.org/foundsoundslosthorizons/\">https://eastsidefm.org/foundsoundslosthorizons/</a></p>\n<p><img style=\"font-size: 1rem;\" src=\"/wp-content/uploads/2018/04/trev-radio-169x300.jpg\" alt=\"\" width=\"169\" height=\"300\"></p>\n<p>&nbsp;</p>\n\t",
+      "text": "Presented by Trevor Brown and Ben Fink since 2008, a weekly specialist music show on Eastside Radio, featuring new music, old music, field recordings, interviews and live concerts. It airs weekly in Sydney 12pm-1.30pm, on 89.7fm or on eastsidefm.org You can listen back to previous shows here. https://eastsidefm.org/foundsoundslosthorizons/"
+    },
+    {
+      "file": "dronescapes/index.html",
+      "route": "/dronescapes/",
+      "id": "124",
+      "title": "DRONESCAPES",
+      "collection": "projects",
+      "contentPath": "src/content/projects/dronescapes.md",
+      "embeds": [
+        "https://www.youtube.com/embed/CdAX6xxbNL0?feature=oembed",
+        "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/592444905&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true",
+        "https://www.youtube.com/embed/comvnEe4p8U?feature=oembed",
+        "https://www.youtube.com/embed/PcJkEIT5ess?feature=oembed"
+      ],
+      "baselineHtml": "\n\t\t<p><span><br>\nA durational microtonal live drone performance.<br>\n</span>baritone, alto, soprano saxes.<span><br>\nbass, treble clarinets<br>\nalto, treble flutes<br>\nLaptop</span></p>\n<div><span><br>\nInspired by work in Australian Indigenous communities over the last 25 years and European microtonal harmonic systems, such as Istria (whose microtonal scale has been listed in the UNESCO Intangible Cultural Heritage List), as well as explorations in Pythagorean Harmonics and Just Intonation combined with concepts of time and place borrowed from the Indian classical raga system.<br>\nThe slowly evolving work builds on natural harmonies and subtracted or interpolated fundamentals, it flows between sublime and challenging sonorities at an almost imperceptible rate.</span></div>\n<p><span></span><span> DRONESCAPES combines live composition and orchestration with granular and spectral manipulation technologies to create and immersive experience that attempts to challenge concepts of time, harmony and resonance, forcing technical and musical responses from the performer to non-traditional harmonic structures.</span></p>\n<div>\n<p><iframe title=\"Trevor Brown: &quot;Dronescape&quot; @ 7DS, 2017\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/CdAX6xxbNL0?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe src=\"https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/592444905&amp;color=%23ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=true&amp;visual=true\" width=\"100%\" height=\"300\" frameborder=\"no\" scrolling=\"no\" title=\"DRONESCAPES — embedded media\"></iframe></p>\n<p>The work was conceived in December 2016, and has been performed at</p>\n<p>Alpha Waves Series, Sydney.<br>\nNow Now Festival, Sydney<br>\nSedam Dana Stvaranja Festival, Pazin, Croatia.<br>\nPorec Street Art Festival, Porec, Croatia.<br>\nArs Electonica Festival, Große Konzertnacht, Linz, Austria<br>\nAwai Arts, Venice Biennale, Venice, Italy.<br>\nSpektrum, Berlin, Germany.<br>\nFu:bar – Festival, Zagreb, Croatia.<br>\nKiblix 2017, Maribor, Slovenia.<br>\nSICKO, 2019 Sydney.</p>\n<p><iframe title=\"DRONESCAPE - Trevor Brown @ Now Now Festival 2017\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/comvnEe4p8U?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><iframe title=\"DRONESCAPE @ Porec Street Art Festival 2017 [4 minute edit]\" width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/PcJkEIT5ess?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></p>\n<p><a href=\"https://ars.electronica.art/ai/de/dronescape/\">DRONESCAPE at Ars Electronica</a></p>\n<p><a href=\"https://ars.electronica.art/ai/de\"><img src=\"https://ars.electronica.art/ai/files/2017/05/ars2017.gif\" srcset=\"https://ars.electronica.art/ai/files/2017/05/ars2017.gif 1x, https://ars.electronica.art/ai/files/2017/05/ars2017.gif 2x\" alt=\"Artificial Intelligence\"></a></p>\n<p><a href=\"https://ars.electronica.art/ai/de/dronescape/\"><img src=\"/wp-content/uploads/2019/03/dronescape_trevorbrown_web-300x150.jpg\" alt=\"\" width=\"551\" height=\"276\" srcset=\"/wp-content/uploads/2019/03/dronescape_trevorbrown_web-300x150.jpg 300w, /wp-content/uploads/2019/03/dronescape_trevorbrown_web-768x384.jpg 768w, /wp-content/uploads/2019/03/dronescape_trevorbrown_web.jpg 1000w\" sizes=\"(max-width: 551px) 100vw, 551px\"></a></p>\n<blockquote>\n<div style=\"padding-left: 30px;\">“<strong>my impressions about the concert on the bridge are personal. it isn t official review.&nbsp; I was touched because you reach vibrations and sounds of gong or other instruments&nbsp; able to touch emotions, mind, body and soul. I was crying few times.&nbsp;</strong></div>\n<p style=\"padding-left: 30px;\"><strong>After the concert my heart was open and I want to hug people around me. it changed energy in me and in the participants of the festival. your concert was the top of the festival for me. before that my mind where “leading the show”, and after that I was able to connect more with heart.”</strong></p>\n</blockquote>\n</div>\n\t",
+      "text": "Inspired by work in Australian Indigenous communities over the last 25 years and European microtonal harmonic systems, such as Istria (whose microtonal scale has been listed in the UNESCO Intangible Cultural Heritage List), as well as explorations in Pythagorean Harmonics and Just Intonation combined with concepts of time and place borrowed from the Indian classical raga system. The slowly evolving work builds on natural harmonies and subtracted or interpolated fundamentals, it flows between sublime and challenging sonorities at an almost imperceptible rate. DRONESCAPES combines live composition and orchestration with granular and spectral manipulation technologies to create and immersive experience that attempts to challenge concepts of time, harmony and resonance, forcing technical and musical responses from the performer to non-traditional harmonic structures. The work was conceived in December 2016, and has been performed at Alpha Waves Series, Sydney. Now Now Festival, Sydney Sedam Dana Stvaranja Festival, Pazin, Croatia. Porec Street Art Festival, Porec, Croatia. Ars Electonica Festival, Große Konzertnacht, Linz, Austria Awai Arts, Venice Biennale, Venice, Italy. Spektrum, Berlin, Germany. Fu:bar – Festival, Zagreb, Croatia. Kiblix 2017, Maribor, Slovenia. SICKO, 2019 Sydney. DRONESCAPE at Ars Electronica “my impressions about the concert on the bridge are personal. it isn t official review. I was touched because you reach vibrations and sounds of gong or other instruments able to touch emotions, mind, body and soul. I was crying few times. After the concert my heart was open and I want to hug people around me. it changed energy in me and in the participants of the festival. your concert was the top of the festival for me. before that my mind where “leading the show”, and after that I was able to connect more with heart.”"
+    },
+    {
+      "file": "downloadable-media/index.html",
+      "route": "/downloadable-media/",
+      "id": "109",
+      "title": "Downloadable Media",
+      "collection": "pages",
+      "contentPath": "src/content/pages/downloadable-media.md",
+      "embeds": [],
+      "baselineHtml": "\n\t\t\n<figure><a href=\"/wp-content/uploads/2018/03/trevor-brown-500.jpg\"><img src=\"/wp-content/uploads/2018/03/trevor-brown-500.jpg\" alt=\"\" srcset=\"/wp-content/uploads/2018/03/trevor-brown-500.jpg 1667w, /wp-content/uploads/2018/03/trevor-brown-500-271x300.jpg 271w, /wp-content/uploads/2018/03/trevor-brown-500-768x849.jpg 768w, /wp-content/uploads/2018/03/trevor-brown-500-926x1024.jpg 926w\" sizes=\"(max-width: 767px) 89vw, (max-width: 1000px) 54vw, (max-width: 1071px) 543px, 580px\"></a></figure>\n\n\n\n<figure><a href=\"/wp-content/uploads/2018/03/TrevorBrown-Sop-sml.jpg\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/wp-content/uploads/2018/03/TrevorBrown-Sop-sml.jpg\" alt=\"\" srcset=\"/wp-content/uploads/2018/03/TrevorBrown-Sop-sml.jpg 1772w, /wp-content/uploads/2018/03/TrevorBrown-Sop-sml-300x200.jpg 300w, /wp-content/uploads/2018/03/TrevorBrown-Sop-sml-768x512.jpg 768w, /wp-content/uploads/2018/03/TrevorBrown-Sop-sml-1024x683.jpg 1024w\" sizes=\"(max-width: 767px) 89vw, (max-width: 1000px) 54vw, (max-width: 1071px) 543px, 580px\"></a></figure>\n\n\n\n<figure><a href=\"/wp-content/uploads/2018/03/TREV-BEGA.jpg\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/wp-content/uploads/2018/03/TREV-BEGA.jpg\" alt=\"\" srcset=\"/wp-content/uploads/2018/03/TREV-BEGA.jpg 1419w, /wp-content/uploads/2018/03/TREV-BEGA-200x300.jpg 200w, /wp-content/uploads/2018/03/TREV-BEGA-768x1154.jpg 768w, /wp-content/uploads/2018/03/TREV-BEGA-682x1024.jpg 682w\" sizes=\"(max-width: 767px) 89vw, (max-width: 1000px) 54vw, (max-width: 1071px) 543px, 580px\"></a></figure>\n\n\n\n<figure><a href=\"/wp-content/uploads/2018/03/trev-sml-newtown.jpg\"><img src=\"/wp-content/uploads/2018/03/trev-sml-newtown.jpg\" alt=\"\" srcset=\"/wp-content/uploads/2018/03/trev-sml-newtown.jpg 1131w, /wp-content/uploads/2018/03/trev-sml-newtown-199x300.jpg 199w, /wp-content/uploads/2018/03/trev-sml-newtown-768x1156.jpg 768w, /wp-content/uploads/2018/03/trev-sml-newtown-680x1024.jpg 680w\" sizes=\"(max-width: 767px) 89vw, (max-width: 1000px) 54vw, (max-width: 1071px) 543px, 580px\"></a></figure>\n\n\n\n<figure><a href=\"/wp-content/uploads/2018/03/trev-petes-ridge-sax-cartoon.jpg\"><img src=\"/wp-content/uploads/2018/03/trev-petes-ridge-sax-cartoon.jpg\" alt=\"\" srcset=\"/wp-content/uploads/2018/03/trev-petes-ridge-sax-cartoon.jpg 470w, /wp-content/uploads/2018/03/trev-petes-ridge-sax-cartoon-214x300.jpg 214w\" sizes=\"(max-width: 470px) 100vw, 470px\"></a></figure>\n\n\n\n<figure><a href=\"/wp-content/uploads/2018/03/trev-horns4a.jpg\"><img src=\"/wp-content/uploads/2018/03/trev-horns4a.jpg\" alt=\"\" srcset=\"/wp-content/uploads/2018/03/trev-horns4a.jpg 2700w, /wp-content/uploads/2018/03/trev-horns4a-300x225.jpg 300w, /wp-content/uploads/2018/03/trev-horns4a-768x576.jpg 768w, /wp-content/uploads/2018/03/trev-horns4a-1024x768.jpg 1024w\" sizes=\"(max-width: 767px) 89vw, (max-width: 1000px) 54vw, (max-width: 1071px) 543px, 580px\"></a></figure>\n\t",
+      "text": ""
+    },
+    {
+      "file": "dancenorth-night-cafe/index.html",
+      "route": "/dancenorth-night-cafe/",
+      "id": "247",
+      "title": "Dancenorth – Night Cafe",
+      "collection": "projects",
+      "contentPath": "src/content/projects/dancenorth-night-cafe.md",
+      "embeds": [],
+      "baselineHtml": "\n\t\t<div>\n<div>\n<div><span style=\"font-size: 1.125rem;\">dancing with expectations</span></div>\n</div>\n</div>\n<div>\n<div>\n<div>\n<p><a><strong>pauline manley: dancenorth’s night café</strong></a></p>\n</div>\n<div>\n<table width=\"690\" cellspacing=\"0\" cellpadding=\"0\">\n<tbody>\n<tr>\n<td width=\"340\"><img src=\"http://www.realtimearts.net/data/images/art/31/3117_manley_dancenorth_nightcafe.jpg\" alt=\"Sally Blatchford, Luke Hanna, Night Café\" width=\"340\" height=\"227\"></td>\n<td valign=\"middle\">Sally Blatchford, Luke Hanna, Night Café<br>\nphoto Bottlebrush Studios</td>\n</tr>\n</tbody>\n</table>\n<p>WHAM BAM: THE FIRST 10 MINUTES OF DANCENORTH’S NIGHTCAFE IS A FRENZY OF ACTIVITY AND JAZZILY RAPACIOUS TEXT. FINELY TUNED THEATRICAL RHYTHMS CREATE A SWIRLING SEA OF BODIES, PROPS, MUSIC AND WORDS. DOORS, CHAIRS, HATS AND BOTTLES ARE CARRIED ON, PLAYED WITH AND CARRIED OFF IN QUICK SUCCESSION, CREATING VIGNETTES WITH SLICK- TONGUED HUMOUR DELIVERED WITH SLAPSTICK OVERSTATEMENT.</p>\n<p>Establishing speakeasy through noir irony, dancers crawl to a centralising table: a dinner party forms, becoming a multi-focused, mildly orgiastic moving tableau of flinging gaiety. Bottles tumble, drinks are drained, laughter is thrown, laps are sat on and glasses bounce. Drink, movement, sound. Drink, movement, sound. Night Cafe sticks to this rhythm; short pieces of choreography explode then dissolve in a night of tightly organised bedlam. Promoted as a “fun party piece”, Nightcafe is almost vaudeville, almost cirque, almost music theatre and it generates an intense and rolling energy.</p>\n<p>The pre-set loneliness of beautifully strange musical instruments acts as a call to their musicians. Waiting for Guinness provides the live music, and what fine music it is. Hard to name or pin down, it’s sometimes Spanish, Cuban, French, Mexican, but most determinedly moves to the uneven beats of European gypsy fusion. These slightly strange and varied instruments perform themselves, making sound distinctive and furnishing the most authentically cabaret elements of the evening. Horns, piano accordion, wooden boxes and the immensely over-sized Mexican bass, the guitarrón, almost cartoonesque in its proportions, make sound the star in a performance that was really a ‘gig’; one that ends up on the dance floor with audience members in each other arms, smiling, moving.</p>\n<p>Recently famed for their explosive athleticism textured by piquantly abstracted narratives, DanceNorth has developed a reputation that now conjures slavering expectation. Beware the devil expectation. Originally choreographed by Gavin Webber in 2007, Michelle Ryan has re-staged Nightcafe for a six-week regional tour. As it hit the Parramatta stage it had been touring for a month and this showed in the polished throwing skills and the speedily confident scene changes. It seems Dancenorth have decided that a ‘party piece’ was best suited to a regional tour. Maybe.</p>\n<p>But I mourned for the hot athleticism and physically driven poetics of Lawn and Roadkill. I also mourned for relevance and heart. Here dancers are asked to be slapstick actors and the potency of the athletic contemporary body is almost completely squashed. Signature vigour and power are replaced with a strained burlesque. In an ongoing flurry of clichéd facial responses, this burlesque lacks a cellular physical understanding and nuance of delivery that comes only with musical theatre training. Evident is a certain bravado, maybe even condescension to popular entertainment forms. Waiting for Guinness were the most potent element of Nightcafe as these musicians understand and practice cabaret performance.</p>\n<p>Audience participation recurred, and we in the front rows shifted with slight terror as the performers approached. I was pulled up to dance twice and had a mighty good time. Some of us were seated at café tables, close to the dancers, and the heat of the performance soaked and stained us with its undeniable energy. But my ears started to bleed from the proximity of the speakers and after 30 minutes I just wanted the show to finish so I could grab some pain killers for a headache that deserved a Marilyn Manson concert.</p>\n<p>Dancers Luke Hanna, D’Arcy Andrews, Sally Blatchford, Jessica Jefferies, Danah Matthews and Adam Gardiner all get a chance to star. Short solos all too briefly reveal their movement signatures and it is in these moments that the performance gets a chance to breathe. But lovely moments are lopped off in the rush of ongoing slapstick.</p>\n<p>Female dancers must spend the evening on tables in high heels. All cleavage and red lipstick, the women were constantly cast as seductive, lifting their vixenesque dresses to reveal the flesh of the dancerly leg and the arch of a heeled instep. Wolf-whistling men remained surprisingly clothed, dancing in softly comfy leather flats, loose suits and hats. Certainly there was ironic comment on the iconic femme fatal in the “she wore a red dress, no a blue dress” skit, but Nightcafe remained a deeply gendered performance. Dancenorth have, in recent productions, promoted and applauded the physical strength and presence of their female performers. Here they were all bosom and beauty; there was even a slow-mo ‘catfight.’</p>\n<p>Despite the refined focus and consistently hectic energy, despite the lively and unusual music, despite the whimsy and practiced skill, this performance remained only mildly engaging: strangely dull in all its frenzy. Beware the devil expectation.</p>\n<p>\nDancenorth, Nightcafe, choreography Gavin Webber and dancers, tour re-mount and direction Michelle Ryan, dancers D’Arcy Andrews, Sally Blatchford, Jessica Jefferies, Danah Jane Matthews, actor Adam Gardiner, music Waiting for Guinness (Trevor Brown, Tim Bradley, Dave Stephenson, Marko Simec, Natalino Romeo), text Nathan Page; Riverside Theatre, Parramatta, Sydney, Oct 26-28</p>\n<p>RealTime issue #94 Dec-Jan 2009 pg. 37</p>\n<p>© Pauline Manley; for permission to reproduce apply to&nbsp;<a href=\"mailto:realtime@realtimearts.net\">realtime@realtimearts.net</a></p>\n</div>\n</div>\n<div>\n<p><img src=\"http://ads.realtimearts.net/revive/www/delivery/lg.php?bannerid=0&amp;campaignid=0&amp;zoneid=6&amp;loc=http%3A%2F%2Fwww.realtimearts.net%2Farticle%2Fissue94%2F9660&amp;referer=https%3A%2F%2Fwww.google.com.au%2F&amp;cb=96f8b01112\" alt=\"\" width=\"0\" height=\"0\"></p>\n<p>&nbsp;</p>\n<div><img src=\"http://ads.realtimearts.net/revive/www/delivery/lg.php?bannerid=6&amp;campaignid=4&amp;zoneid=6&amp;loc=http%3A%2F%2Fwww.realtimearts.net%2Farticle%2Fissue94%2F9660&amp;referer=https%3A%2F%2Fwww.google.com.au%2F&amp;cb=8c9898fa1a\" alt=\"\" width=\"0\" height=\"0\"></div>\n</div>\n</div>\n<div>\n<div></div>\n</div>\n<p>&nbsp;</p>\n\t",
+      "text": "dancing with expectations pauline manley: dancenorth’s night café Sally Blatchford, Luke Hanna, Night Café photo Bottlebrush Studios WHAM BAM: THE FIRST 10 MINUTES OF DANCENORTH’S NIGHTCAFE IS A FRENZY OF ACTIVITY AND JAZZILY RAPACIOUS TEXT. FINELY TUNED THEATRICAL RHYTHMS CREATE A SWIRLING SEA OF BODIES, PROPS, MUSIC AND WORDS. DOORS, CHAIRS, HATS AND BOTTLES ARE CARRIED ON, PLAYED WITH AND CARRIED OFF IN QUICK SUCCESSION, CREATING VIGNETTES WITH SLICK- TONGUED HUMOUR DELIVERED WITH SLAPSTICK OVERSTATEMENT. Establishing speakeasy through noir irony, dancers crawl to a centralising table: a dinner party forms, becoming a multi-focused, mildly orgiastic moving tableau of flinging gaiety. Bottles tumble, drinks are drained, laughter is thrown, laps are sat on and glasses bounce. Drink, movement, sound. Drink, movement, sound. Night Cafe sticks to this rhythm; short pieces of choreography explode then dissolve in a night of tightly organised bedlam. Promoted as a “fun party piece”, Nightcafe is almost vaudeville, almost cirque, almost music theatre and it generates an intense and rolling energy. The pre-set loneliness of beautifully strange musical instruments acts as a call to their musicians. Waiting for Guinness provides the live music, and what fine music it is. Hard to name or pin down, it’s sometimes Spanish, Cuban, French, Mexican, but most determinedly moves to the uneven beats of European gypsy fusion. These slightly strange and varied instruments perform themselves, making sound distinctive and furnishing the most authentically cabaret elements of the evening. Horns, piano accordion, wooden boxes and the immensely over-sized Mexican bass, the guitarrón, almost cartoonesque in its proportions, make sound the star in a performance that was really a ‘gig’; one that ends up on the dance floor with audience members in each other arms, smiling, moving. Recently famed for their explosive athleticism textured by piquantly abstracted narratives, DanceNorth has developed a reputation that now conjures slavering expectation. Beware the devil expectation. Originally choreographed by Gavin Webber in 2007, Michelle Ryan has re-staged Nightcafe for a six-week regional tour. As it hit the Parramatta stage it had been touring for a month and this showed in the polished throwing skills and the speedily confident scene changes. It seems Dancenorth have decided that a ‘party piece’ was best suited to a regional tour. Maybe. But I mourned for the hot athleticism and physically driven poetics of Lawn and Roadkill. I also mourned for relevance and heart. Here dancers are asked to be slapstick actors and the potency of the athletic contemporary body is almost completely squashed. Signature vigour and power are replaced with a strained burlesque. In an ongoing flurry of clichéd facial responses, this burlesque lacks a cellular physical understanding and nuance of delivery that comes only with musical theatre training. Evident is a certain bravado, maybe even condescension to popular entertainment forms. Waiting for Guinness were the most potent element of Nightcafe as these musicians understand and practice cabaret performance. Audience participation recurred, and we in the front rows shifted with slight terror as the performers approached. I was pulled up to dance twice and had a mighty good time. Some of us were seated at café tables, close to the dancers, and the heat of the performance soaked and stained us with its undeniable energy. But my ears started to bleed from the proximity of the speakers and after 30 minutes I just wanted the show to finish so I could grab some pain killers for a headache that deserved a Marilyn Manson concert. Dancers Luke Hanna, D’Arcy Andrews, Sally Blatchford, Jessica Jefferies, Danah Matthews and Adam Gardiner all get a chance to star. Short solos all too briefly reveal their movement signatures and it is in these moments that the performance gets a chance to breathe. But lovely moments are lopped off in the rush of ongoing slapstick. Female dancers must spend the evening on tables in high heels. All cleavage and red lipstick, the women were constantly cast as seductive, lifting their vixenesque dresses to reveal the flesh of the dancerly leg and the arch of a heeled instep. Wolf-whistling men remained surprisingly clothed, dancing in softly comfy leather flats, loose suits and hats. Certainly there was ironic comment on the iconic femme fatal in the “she wore a red dress, no a blue dress” skit, but Nightcafe remained a deeply gendered performance. Dancenorth have, in recent productions, promoted and applauded the physical strength and presence of their female performers. Here they were all bosom and beauty; there was even a slow-mo ‘catfight.’ Despite the refined focus and consistently hectic energy, despite the lively and unusual music, despite the whimsy and practiced skill, this performance remained only mildly engaging: strangely dull in all its frenzy. Beware the devil expectation. Dancenorth, Nightcafe, choreography Gavin Webber and dancers, tour re-mount and direction Michelle Ryan, dancers D’Arcy Andrews, Sally Blatchford, Jessica Jefferies, Danah Jane Matthews, actor Adam Gardiner, music Waiting for Guinness (Trevor Brown, Tim Bradley, Dave Stephenson, Marko Simec, Natalino Romeo), text Nathan Page; Riverside Theatre, Parramatta, Sydney, Oct 26-28 RealTime issue #94 Dec-Jan 2009 pg. 37 © Pauline Manley; for permission to reproduce apply to realtime@realtimearts.net"
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "id": "12",
+      "title": "Contact",
+      "collection": "pages",
+      "contentPath": "src/content/pages/contact.md",
+      "embeds": [],
+      "baselineHtml": "\n\t\t\n<div><div>\n<p>Trevor Brown – electricbrown@gmail.com</p>\n<p>+61 408 511 899</p>\n<p>Skype – trevorbrowntrevorbrown</p>\n</div></div>\n\n\n\n<p><strong>Trevor Brown CV</strong></p>\n\n\n\n<p style=\"font-size:0\">Trevor Brown is a freelance composer, sound designer, director, producer and radio presenter who works across several artistic and cultural fields and disciplines and has more than thirty years of professional experience in the international arena.</p>\n\n\n\n<p>He studied composition with Andrew Ford, Andrew Shultze and Jonathon Harvery, flute with Prue Page, and later at the Royal College of Music, Lodon.</p>\n\n\n\n<p>He works extensively across Australia and tours annually to Europe with a range of solo and collaborative projects.</p>\n\n\n\n<p>He\nis the Artistic Director of the Sydney Improvisers Composers\nKollektiv Orchestra and is currently lecturing in Improvisation/Composition\n&nbsp;at the Sydney Conservatorium of Music, previously\nlecturing at RMIT where he was also course coordinator of Performance Studies.</p>\n\n\n\n<p>In 2022, Trevor curated the sound art\nprogram for Cementa Festival, the music program for the Greenway Festival, conducting\nregional tours with the Sydney Improvisers Composers Kollektiv Orchestra, and received\ndunding for various musical initiatives across Sydney and NSW.</p>\n\n\n\n<p><strong>Highlights, Grants and Awards.</strong></p>\n\n\n\n<p><strong>2022 </strong></p>\n\n\n\n<p>– European Tour July-August &nbsp;– Tabor Film Fest, London Improvisers Orchestra\n– Featured artist OOOH Festival of Improvisation, Ragusa, Sicily, RaRa Festival,\nImprovisation Workshops – Venice.</p>\n\n\n\n<p>– Winner Centauri Award – Best International\nAudio Book – Ear-Movies for “The Great Mantini”</p>\n\n\n\n<p>– Cementa Festival – Curator for SOUND\nART 2022</p>\n\n\n\n<p>– Inner-West Edge Fest – Lillyfield –\nCurator for Music by the Canal.</p>\n\n\n\n<p>– Eastside Festival – Producer Curator\n– “Cover the Waterfront Festival” – Woolloomooloo </p>\n\n\n\n<p>– Banktown Art Center – Commission for\nSound Sculpture with Kassandra Bossell </p>\n\n\n\n<p>– Artist in Residence at Whites Creek\nCottage in Sydney.</p>\n\n\n\n<p>– Inner-West Council – ROMP (Rotunda\nOutdoor Music Project)</p>\n\n\n\n<p>2021<br>Phoenix Central Park – with Synergy/Taikoz – Mediation Marathon</p>\n\n\n\n<p>– Sydney Improvisers Composers Kollektiv Orchestra – Collaboration with Synergy and Taikoz – Darling Harbour.</p>\n\n\n\n<p>– Grants – City of Sydney &nbsp;– Playing the City </p>\n\n\n\n<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;–\nSydney Improvisers Festival Funding </p>\n\n\n\n<p>– Inner-West Council – Greenway\nEnvironmental Activation Commission and Project Funding – Three week residency\ncollecting field recordings and creating audio visual works.</p>\n\n\n\n<p><strong>2020</strong></p>\n\n\n\n<p>Inner-West Council – Edge Festival –\nSICKOfest </p>\n\n\n\n<p>Eternity Theatre – Programmer Darlinghurst\nNights</p>\n\n\n\n<p>Invited to perform solo work DRONESCAPE\nat Wien Modern (canceled due to Covid)</p>\n\n\n\n<p><strong>2019</strong></p>\n\n\n\n<p>Wien Modern Festival – Austria –\nFeatured artist.</p>\n\n\n\n<p>CreateNSW – Project Funding Sydney\nImprovisers Composers Kollektiv Orchestra(SICKO) -$40,000</p>\n\n\n\n<p>North Sydney Art Prize – Winner –\nSite Specific Category – $7,500</p>\n\n\n\n<p>European Tour – Concerts Markus\nStockhausen, Köln,</p>\n\n\n\n<p>– 50<sup>th</sup>\nAnniversary – The Rencontres de la photographie&nbsp;d’&nbsp;Arles, France – Composition and Performance &nbsp;&nbsp; </p>\n\n\n\n<p>–\nFeatured artist Dv9nt Festival Belgrade.</p>\n\n\n\n<p>–\nLondon Improvisers Orchestra</p>\n\n\n\n<p>–\nSkronk Fest – London.</p>\n\n\n\n<p>– Sculpture by the Sea with dance/architectural constructionist ensemble  KOA Art Collective – Berlin</p>\n\n\n\n<p><strong>2017-18</strong></p>\n\n\n\n<p>Australia Council – European Tour – Featured Artist – WIEN Modern, Awai Cultursl Assoc – &nbsp;Venice Biennale , Ars Electronica (Austria), Kiblix (Slovenia), Dev9nt(Serbia), Porec and Pula Jazz Festivals, Istanbul – Concert/collaboration with Gulsa Erol.</p>\n\n\n\n<p>Consultant for European City of Culture 2020, Rijecka, Croatia</p>\n\n\n\n<p>Dark MOFO – The Gypsy Dub Sound System</p>\n\n\n\n<p>The Now Now Festival – Sydney – Solo Performance of DRONESCAPE</p>\n\n\n\n<p>Commission Australian Museum for Binaural tour in Collaboration with University of Frieburg – “Moving Museums”</p>\n\n\n\n<p><strong>2016</strong></p>\n\n\n\n<p>“Insomnia” with Aerialize – Composer/\nMusical Director “Insomnia” Winner Sydney Fringe Prizes for <strong>Directors Pick</strong>\nand <strong>Best Physical Theatre</strong></p>\n\n\n\n<p>Musical Director – &nbsp;“Sirens”- Darling Harbour</p>\n\n\n\n<p>Sydney Festival – The Gypsy Dub SOUnd\nSystem.</p>\n\n\n\n<p><strong>2015</strong></p>\n\n\n\n<p>DARK MOFO – The Gypsy Dub Sound\nSystem – Resident band for Festival</p>\n\n\n\n<p>MONA FOMA – Commision of multi-channel\naudio work – “MONA’s Trees”</p>\n\n\n\n<p>Canberra National Folk\nFestival with Waiting for Guinness</p>\n\n\n\n<p>Cygnet Festival with Italian duo, I Sognaturi and East Coast tour.</p>\n\n\n\n<p>Musical Director – Sedam Dana Stravanja , Croatia.</p>\n\n\n\n<p>Trevor has decades of experience in all aspects of culture creation,\nfrom designing and producing large budget corporate events to creating artistic\nprojects, tours, events and festivals at &nbsp;the Sydney Opera House Studio, Art Gallery of\nNSW, Seymour Centre, Sea Theatre Festival, Performance Space, Eternity Playhouse and Alpha\nGallery.</p>\n\n\n\n<p>As a performer, composer or musical\ndirector he has played every major festival in Australia.</p>\n\n\n\n<p>He has composed music for\nfilm, dance, circus ,theatre, radio, spoken word and sound installations, including\nSTC, Belvoir St, Bangarra, Dance North, Circus Oz, AGNSW, Australian Museum,\nMONA, DARK MOFO, ABC and JJJ.</p>\n\n\n\n<p>He has worked with several major ensembles\nin Europe including Markus Stockhausen’s Intuitive Music Orchestra\nin Köln, he has performed\nand conducted the London Improvisers Orchestra, and has played with the\nVienna and Berlin Improvising Orchestras.</p>\n\n\n\n<p>Trevor is also a respected after\ncommunity project organizer for more than 25 years, was a team leader for Music\nOutback Foundation, working with remote indigenous communities across NT, SA\nand NSW, as well as community projects working with disadvantaged and special needs\norganizations.</p>\n\n\n\n<p><a href=\"mailto:electricbrown@gmail.com\">electricbrown@gmail.com</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 0408511899</p>\n\n\n\n<p><a href=\"/wp-content/uploads/2021/10/Trevor-Brown-BIO-21.10.21.pdf\">DOWNLOADABLE ONE PAGE BIOGRAPHY</a></p>\n\n\n\n<p><a href=\"/downloadable-media/\">DOWNLOADABLE MEDIA</a></p>\n\t",
+      "text": "Trevor Brown – electricbrown@gmail.com +61 408 511 899 Skype – trevorbrowntrevorbrown Trevor Brown CV Trevor Brown is a freelance composer, sound designer, director, producer and radio presenter who works across several artistic and cultural fields and disciplines and has more than thirty years of professional experience in the international arena. He studied composition with Andrew Ford, Andrew Shultze and Jonathon Harvery, flute with Prue Page, and later at the Royal College of Music, Lodon. He works extensively across Australia and tours annually to Europe with a range of solo and collaborative projects. He is the Artistic Director of the Sydney Improvisers Composers Kollektiv Orchestra and is currently lecturing in Improvisation/Composition at the Sydney Conservatorium of Music, previously lecturing at RMIT where he was also course coordinator of Performance Studies. In 2022, Trevor curated the sound art program for Cementa Festival, the music program for the Greenway Festival, conducting regional tours with the Sydney Improvisers Composers Kollektiv Orchestra, and received dunding for various musical initiatives across Sydney and NSW. Highlights, Grants and Awards. 2022 – European Tour July-August – Tabor Film Fest, London Improvisers Orchestra – Featured artist OOOH Festival of Improvisation, Ragusa, Sicily, RaRa Festival, Improvisation Workshops – Venice. – Winner Centauri Award – Best International Audio Book – Ear-Movies for “The Great Mantini” – Cementa Festival – Curator for SOUND ART 2022 – Inner-West Edge Fest – Lillyfield – Curator for Music by the Canal. – Eastside Festival – Producer Curator – “Cover the Waterfront Festival” – Woolloomooloo – Banktown Art Center – Commission for Sound Sculpture with Kassandra Bossell – Artist in Residence at Whites Creek Cottage in Sydney. – Inner-West Council – ROMP (Rotunda Outdoor Music Project) 2021Phoenix Central Park – with Synergy/Taikoz – Mediation Marathon – Sydney Improvisers Composers Kollektiv Orchestra – Collaboration with Synergy and Taikoz – Darling Harbour. – Grants – City of Sydney – Playing the City – Sydney Improvisers Festival Funding – Inner-West Council – Greenway Environmental Activation Commission and Project Funding – Three week residency collecting field recordings and creating audio visual works. 2020 Inner-West Council – Edge Festival – SICKOfest Eternity Theatre – Programmer Darlinghurst Nights Invited to perform solo work DRONESCAPE at Wien Modern (canceled due to Covid) 2019 Wien Modern Festival – Austria – Featured artist. CreateNSW – Project Funding Sydney Improvisers Composers Kollektiv Orchestra(SICKO) -$40,000 North Sydney Art Prize – Winner – Site Specific Category – $7,500 European Tour – Concerts Markus Stockhausen, Köln, – 50th Anniversary – The Rencontres de la photographie d’ Arles, France – Composition and Performance – Featured artist Dv9nt Festival Belgrade. – London Improvisers Orchestra – Skronk Fest – London. – Sculpture by the Sea with dance/architectural constructionist ensemble KOA Art Collective – Berlin 2017-18 Australia Council – European Tour – Featured Artist – WIEN Modern, Awai Cultursl Assoc – Venice Biennale , Ars Electronica (Austria), Kiblix (Slovenia), Dev9nt(Serbia), Porec and Pula Jazz Festivals, Istanbul – Concert/collaboration with Gulsa Erol. Consultant for European City of Culture 2020, Rijecka, Croatia Dark MOFO – The Gypsy Dub Sound System The Now Now Festival – Sydney – Solo Performance of DRONESCAPE Commission Australian Museum for Binaural tour in Collaboration with University of Frieburg – “Moving Museums” 2016 “Insomnia” with Aerialize – Composer/ Musical Director “Insomnia” Winner Sydney Fringe Prizes for Directors Pick and Best Physical Theatre Musical Director – “Sirens”- Darling Harbour Sydney Festival – The Gypsy Dub SOUnd System. 2015 DARK MOFO – The Gypsy Dub Sound System – Resident band for Festival MONA FOMA – Commision of multi-channel audio work – “MONA’s Trees” Canberra National Folk Festival with Waiting for Guinness Cygnet Festival with Italian duo, I Sognaturi and East Coast tour. Musical Director – Sedam Dana Stravanja , Croatia. Trevor has decades of experience in all aspects of culture creation, from designing and producing large budget corporate events to creating artistic projects, tours, events and festivals at the Sydney Opera House Studio, Art Gallery of NSW, Seymour Centre, Sea Theatre Festival, Performance Space, Eternity Playhouse and Alpha Gallery. As a performer, composer or musical director he has played every major festival in Australia. He has composed music for film, dance, circus ,theatre, radio, spoken word and sound installations, including STC, Belvoir St, Bangarra, Dance North, Circus Oz, AGNSW, Australian Museum, MONA, DARK MOFO, ABC and JJJ. He has worked with several major ensembles in Europe including Markus Stockhausen’s Intuitive Music Orchestra in Köln, he has performed and conducted the London Improvisers Orchestra, and has played with the Vienna and Berlin Improvising Orchestras. Trevor is also a respected after community project organizer for more than 25 years, was a team leader for Music Outback Foundation, working with remote indigenous communities across NT, SA and NSW, as well as community projects working with disadvantaged and special needs organizations. electricbrown@gmail.com 0408511899 DOWNLOADABLE ONE PAGE BIOGRAPHY DOWNLOADABLE MEDIA"
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "id": "11",
+      "title": "Composition/Sound Design",
+      "collection": "pages",
+      "contentPath": "src/content/pages/about.md",
+      "embeds": [
+        "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F415470753&show_artwork=true&maxwidth=525&maxheight=788&dnt=1",
+        "https://www.youtube.com/embed/g0UbUJ5Ky_M?feature=oembed",
+        "https://www.youtube.com/embed/ltj31Q2TSQg?feature=oembed"
+      ],
+      "baselineHtml": "\n\t\t<p>Mona’s Trees</p>\n<p><img style=\"font-size: 1rem;\" src=\"/wp-content/uploads/2018/03/dark-mofo-feast-300x225.jpg\" alt=\"\" width=\"300\" height=\"225\"></p>\n<p>A work commissioned by the Dark Mofo Feast as part of 2015 Festival. Played in surround sound during the festival. Based on ongoing work exploring psychogeophysicial responses to decades of collected field recordings of Australian soundscapes.</p>\n<p><iframe width=\"525\" height=\"400\" scrolling=\"no\" frameborder=\"no\" src=\"https://w.soundcloud.com/player/?visual=true&amp;url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F415470753&amp;show_artwork=true&amp;maxwidth=525&amp;maxheight=788&amp;dnt=1\" title=\"Composition/Sound Design — embedded media\"></iframe></p>\n<p><span></span></p>\n<p><strong>organic chemistry&nbsp;</strong>by&nbsp;Marta Ferracin</p>\n<p>http://www.martaferracin.com/</p>\n<p>2017</p>\n<p>luminescence site specific multimedia installation<br>\nmixed media, transfer pipettes, test tubes, flower water vials, luminescent pigment, synthetic resin, rare earth minerals, outdoor lights, timer, stereo speakers and mp3 micro player<br>\ndimensions variable<br>\nsound – trevor brown<br>\nelemental sounds of raw electricity convolved with air activated water(bubbles)&nbsp; dominant frequencies are captured and directed ,via chance operations, through random atomisations and intermixed with native fly field recording that were slowed down by 400%.</p>\n<p><iframe width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/g0UbUJ5Ky_M?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\" title=\"Composition/Sound Design — embedded media\"></iframe></p>\n<p>http://www.martaferracin.com/2017/chemistry/chem.html</p>\n<p><i>organic chemistry</i>&nbsp;is kindly supported by&nbsp;<i>The University of Sydney-The School of Chemistry.</i></p>\n<p>&nbsp;</p>\n<p><strong>sentient</strong>&nbsp;by&nbsp;Marta Ferracin</p>\n<p>2017</p>\n<p>multi-sensory Physarum polycephalum installation<br>\n<i>Physarum polycephalum</i>, oat, agar, transparent domed acrylic, PVC pipes, petri dishes, Arduino controlled LED lighting, synthetised odour, pocket projectors, mp3 micro player and stereo speakers<br>\ndimensions variable<br>\nduration video: 03:30 minutes (loop)<br>\nduration sound: 60:00 minutes (loop)</p>\n<p>sound – Trevor Brown<br>\nsynthetised odour – Dr Robert Baker<br>\nlighting design – Nathan Moore</p>\n<p><iframe width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/ltj31Q2TSQg?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\" title=\"Composition/Sound Design — embedded media\"></iframe></p>\n<p>video&nbsp;<i>Sentient</i>, 2017 – SCA galleries – 7 – 9 December 2017 –</p>\n<p>sound: Trevor Brown – video: Corey Rankin</p>\n<p>&nbsp;</p>\n<p><strong>Galas Organic Kitchen Short Compositions</strong></p>\n<p>Here’s a series of short compositions, created for the lovely <a href=\"http://www.galasorganickitchen.com/\">Galas Organic Kitchen</a>, as speed composing and producing exercises. They were all created in between 1 and 4 hours of receiving the video, often while I was on tour using random kitchen implements or found instruments.</p>\n<p><a href=\"/galas-kitchen-short-compositions/\"><img src=\"/wp-content/uploads/2018/04/TREV-FLUTE-PAZIN-300x200.jpg\" alt=\"\" width=\"300\" height=\"200\" srcset=\"/wp-content/uploads/2018/04/TREV-FLUTE-PAZIN-300x200.jpg 300w, /wp-content/uploads/2018/04/TREV-FLUTE-PAZIN-768x512.jpg 768w, /wp-content/uploads/2018/04/TREV-FLUTE-PAZIN-1024x683.jpg 1024w, /wp-content/uploads/2018/04/TREV-FLUTE-PAZIN.jpg 2048w\" sizes=\"(max-width: 300px) 100vw, 300px\"></a></p>\n\t",
+      "text": "Mona’s Trees A work commissioned by the Dark Mofo Feast as part of 2015 Festival. Played in surround sound during the festival. Based on ongoing work exploring psychogeophysicial responses to decades of collected field recordings of Australian soundscapes. organic chemistry by Marta Ferracin http://www.martaferracin.com/ 2017 luminescence site specific multimedia installation mixed media, transfer pipettes, test tubes, flower water vials, luminescent pigment, synthetic resin, rare earth minerals, outdoor lights, timer, stereo speakers and mp3 micro player dimensions variable sound – trevor brown elemental sounds of raw electricity convolved with air activated water(bubbles) dominant frequencies are captured and directed ,via chance operations, through random atomisations and intermixed with native fly field recording that were slowed down by 400%. http://www.martaferracin.com/2017/chemistry/chem.html organic chemistry is kindly supported by The University of Sydney-The School of Chemistry. sentient by Marta Ferracin 2017 multi-sensory Physarum polycephalum installation Physarum polycephalum, oat, agar, transparent domed acrylic, PVC pipes, petri dishes, Arduino controlled LED lighting, synthetised odour, pocket projectors, mp3 micro player and stereo speakers dimensions variable duration video: 03:30 minutes (loop) duration sound: 60:00 minutes (loop) sound – Trevor Brown synthetised odour – Dr Robert Baker lighting design – Nathan Moore video Sentient, 2017 – SCA galleries – 7 – 9 December 2017 – sound: Trevor Brown – video: Corey Rankin Galas Organic Kitchen Short Compositions Here’s a series of short compositions, created for the lovely Galas Organic Kitchen, as speed composing and producing exercises. They were all created in between 1 and 4 hours of receiving the video, often while I was on tour using random kitchen implements or found instruments."
+    },
+    {
+      "file": "a-homepage-section/index.html",
+      "route": "/a-homepage-section/",
+      "id": "14",
+      "title": "PROJECTS",
+      "collection": "pages",
+      "contentPath": "src/content/pages/a-homepage-section.md",
+      "embeds": [],
+      "baselineHtml": "\n\t\t<p><a href=\"/sydney-improvisers-composers-kollektiv-orchestra/\"><strong>Sydney Improvisers Composers Kollektiv Orchestra&nbsp;</strong></a></p>\n<p><a href=\"/sydney-improvisers-composers-kollektiv-orchestra/\" rel=\"attachment wp-att-343\"><img src=\"/wp-content/uploads/2019/12/sickorchestra.jpg\" alt=\"\" width=\"304\" height=\"171\"></a></p>\n<p><strong><a href=\"/dronescapes/\">DRONESCAPE</a></strong></p>\n<p><a href=\"/dronescapes/\"><img src=\"/wp-content/uploads/2018/03/DSC_9685-300x200.jpg\" alt=\"\" width=\"300\" height=\"200\" srcset=\"/wp-content/uploads/2018/03/DSC_9685-300x200.jpg 300w, /wp-content/uploads/2018/03/DSC_9685-768x512.jpg 768w, /wp-content/uploads/2018/03/DSC_9685-1024x683.jpg 1024w\" sizes=\"(max-width: 300px) 100vw, 300px\"></a></p>\n<p><a href=\"/video-works/\">Video Works</a></p>\n<p><a href=\"/video-works/\"><img src=\"/wp-content/uploads/2018/03/trev-sax-desert-dbl-crop2-3-300x159.jpg\" alt=\"\" width=\"300\" height=\"159\" srcset=\"/wp-content/uploads/2018/03/trev-sax-desert-dbl-crop2-3-300x159.jpg 300w, /wp-content/uploads/2018/03/trev-sax-desert-dbl-crop2-3-768x408.jpg 768w, /wp-content/uploads/2018/03/trev-sax-desert-dbl-crop2-3-1024x544.jpg 1024w, /wp-content/uploads/2018/03/trev-sax-desert-dbl-crop2-3.jpg 1486w\" sizes=\"(max-width: 300px) 100vw, 300px\"></a></p>\n<p><a href=\"/quator-de-la-fin-du-sens/\"><strong>Quator de la fin du sens</strong></a></p>\n<p><a href=\"/quator-de-la-fin-du-sens/\"><img src=\"/wp-content/uploads/2018/03/quator-300x225.jpg\" alt=\"\" width=\"300\" height=\"225\" srcset=\"/wp-content/uploads/2018/03/quator-300x225.jpg 300w, /wp-content/uploads/2018/03/quator-768x576.jpg 768w, /wp-content/uploads/2018/03/quator.jpg 960w\" sizes=\"(max-width: 300px) 100vw, 300px\"></a></p>\n<p><a href=\"/the-gypsy-dub-sound-system/\"><strong>The Gypsy Dub Sound System</strong></a></p>\n<p><a href=\"/the-gypsy-dub-sound-system/\"><img style=\"font-size: 1rem;\" src=\"/wp-content/uploads/2018/03/GDSS-300x225.jpg\" alt=\"\" width=\"300\" height=\"225\" srcset=\"/wp-content/uploads/2018/03/GDSS-300x225.jpg 300w, /wp-content/uploads/2018/03/GDSS-768x576.jpg 768w, /wp-content/uploads/2018/03/GDSS-1024x768.jpg 1024w, /wp-content/uploads/2018/03/GDSS.jpg 2048w\" sizes=\"(max-width: 300px) 100vw, 300px\"></a></p>\n<p><a style=\"font-size: inherit;\" href=\"/waiting-for-guinness/\"><strong>Waitin<span style=\"font-size: 1rem;\">g for Guinness</span></strong></a></p>\n<p><a href=\"/waiting-for-guinness/\"><img style=\"font-size: 1rem;\" src=\"/wp-content/uploads/2018/03/wfg-backlane-300x198.jpg\" alt=\"\" width=\"300\" height=\"198\" srcset=\"/wp-content/uploads/2018/03/wfg-backlane-300x198.jpg 300w, /wp-content/uploads/2018/03/wfg-backlane-768x507.jpg 768w, /wp-content/uploads/2018/03/wfg-backlane-1024x677.jpg 1024w, /wp-content/uploads/2018/03/wfg-backlane.jpg 2048w\" sizes=\"(max-width: 300px) 100vw, 300px\"></a></p>\n<p>&nbsp;</p>\n<p><a href=\"/i-sognaturi/\"><strong>I Sognaturi</strong></a></p>\n<p><a href=\"/i-sognaturi/\"><img src=\"/wp-content/uploads/2018/03/i-sog-django-2-300x181.jpg\" alt=\"\" width=\"300\" height=\"181\" srcset=\"/wp-content/uploads/2018/03/i-sog-django-2-300x181.jpg 300w, /wp-content/uploads/2018/03/i-sog-django-2-768x464.jpg 768w, /wp-content/uploads/2018/03/i-sog-django-2-1024x619.jpg 1024w, /wp-content/uploads/2018/03/i-sog-django-2.jpg 1362w\" sizes=\"(max-width: 300px) 100vw, 300px\"></a></p>\n<p><span></span></p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n\n\n<div><div></div></div>\n\n\n\n<p></p>\n\t",
+      "text": "Sydney Improvisers Composers Kollektiv Orchestra DRONESCAPE Video Works Quator de la fin du sens The Gypsy Dub Sound System Waiting for Guinness I Sognaturi"
+    },
+    {
+      "file": "2018/11/22/last-sicko-for-2018-18th-nov/index.html",
+      "route": "/2018/11/22/last-sicko-for-2018-18th-nov/",
+      "id": "294",
+      "title": "Last SICKO for 2018 – 18th Nov",
+      "collection": "news",
+      "contentPath": "src/content/news/2018-11-22-last-sicko-for-2018-18th-nov.md",
+      "embeds": [],
+      "baselineHtml": "\n\t\t<pre><strong>Final Concert for the SICKO Series of 2018</strong>\nTom Foster Centre in Newtown.\n\nBen Carey - Modular\nSonya Holowell - Vocals\n\n\n\n\n<strong>Trio Yoyetta</strong>\nAzo Bell Guitar\nMick Dick - Bass\nNick Fisher - Drums\nKellie O/Dempsey - Live Visuals\n\n<strong>Denly/Stewart</strong>\nBonnie Stewart - Drums/percussion\nJim Denly - Flutes, balloons and machines.\n\n\n<strong>SICKOrchestra</strong>\nSonya Holowell - Voice\nEmily-Rose Sarkova - Accordion\nSusie Bishop - Violin\nMary Rapp - Cello\nEllen Kirkwood - Trumpet\nIan Pietersea - Baritone Sax\nArne Hanna - Guitar\nJulian Curwin - Banjo\nJosh Ahearn - Bass\nIvan Jordan – Drums\nTrevor Brown -&nbsp;Conductor\n\n\n\n\n</pre>\n\t",
+      "text": "Final Concert for the SICKO Series of 2018 Tom Foster Centre in Newtown. Ben Carey - Modular Sonya Holowell - Vocals Trio Yoyetta Azo Bell Guitar Mick Dick - Bass Nick Fisher - Drums Kellie O/Dempsey - Live Visuals Denly/Stewart Bonnie Stewart - Drums/percussion Jim Denly - Flutes, balloons and machines. SICKOrchestra Sonya Holowell - Voice Emily-Rose Sarkova - Accordion Susie Bishop - Violin Mary Rapp - Cello Ellen Kirkwood - Trumpet Ian Pietersea - Baritone Sax Arne Hanna - Guitar Julian Curwin - Banjo Josh Ahearn - Bass Ivan Jordan – Drums Trevor Brown - Conductor"
+    },
+    {
+      "file": "2018/03/01/hello-world/index.html",
+      "route": "/2018/03/01/hello-world/",
+      "id": "1",
+      "title": "Quatuor a la fin du sens",
+      "collection": "news",
+      "contentPath": "src/content/news/2018-03-01-hello-world.md",
+      "embeds": [],
+      "baselineHtml": "\n\t\t<p><strong>Brown/Grigorov/Hunter/Rapp –&nbsp;</strong><strong>Quatuor a la fin du sens.</strong></p>\n<p><img src=\"/wp-content/uploads/2018/03/quator.jpg\" alt=\"\" width=\"960\" height=\"720\" srcset=\"/wp-content/uploads/2018/03/quator.jpg 960w, /wp-content/uploads/2018/03/quator-300x225.jpg 300w, /wp-content/uploads/2018/03/quator-768x576.jpg 768w\" sizes=\"(max-width: 767px) 89vw, (max-width: 1000px) 54vw, (max-width: 1071px) 543px, 580px\"></p>\n<p>Trevor Brown – Saxes/flutes/clarinets<br>\nStu Hunter – Piano<br>\nVeren Grigorov – Violin<br>\nMary Rapp – Cello/Double Bass</p>\n<p>Inspired by the sonorities and structures of Quatuor Pour La Fin Du Temps, Die Kunst der Fuge and free ranging stylistic improvisation, given a rhythmical injection, this ensemble of heavy-hitters will bring something super fresh to this historic room with a fantastic acoustic.</p>\n<p>Trevor Brown, composer, multi-instrumentalist and sound designer, has just returned form an Arts Council funded tour of Europe, performing and musically directing in Italy, Croatia, Slovenia, Austria, Serbia and Germany, including solo performances at Ars Electronica , Venice Biennale , Sedam Dana Stvranja and Berlin’s Spektrum.</p>\n<p>Stu Hunter – Multi award winning Australian composer, producer and pianist He is a genre defying musician who has worked with a huge cross section of the music community and has appeared on over 120 music releases worldwide.</p>\n<p>Veren Grigorov – Considered to be one of the finest improvising violinists in Australia, the Bulgarian born, award-winning violinist/composer immigrated to Australia in 1980. His colourful musical journey has provided rich experiences in orchestral and ensemble, theatre, opera, circus and solo work.</p>\n<p>Mary Rapp – cellist/double bassist/vocalist, Mary Rapp, is a multidisciplinary musician who has gained wide acclaim for her distinctive approach, which integrates jazz, experimental, classical, and regional music traditions. Mary’s work as both performer and composer is regularly featured in a range of ensemble settings such as Ensemble Offspring and the Australian Art Orchestra.</p>\n<p>Trevor Brown – Saxes/flutes/clarinets<br>\nStu Hunter – Piano<br>\nVeren Grigorov – Violin<br>\nMary Rapp – Cello/Double Bass</p>\n\t",
+      "text": "Brown/Grigorov/Hunter/Rapp – Quatuor a la fin du sens. Trevor Brown – Saxes/flutes/clarinets Stu Hunter – Piano Veren Grigorov – Violin Mary Rapp – Cello/Double Bass Inspired by the sonorities and structures of Quatuor Pour La Fin Du Temps, Die Kunst der Fuge and free ranging stylistic improvisation, given a rhythmical injection, this ensemble of heavy-hitters will bring something super fresh to this historic room with a fantastic acoustic. Trevor Brown, composer, multi-instrumentalist and sound designer, has just returned form an Arts Council funded tour of Europe, performing and musically directing in Italy, Croatia, Slovenia, Austria, Serbia and Germany, including solo performances at Ars Electronica , Venice Biennale , Sedam Dana Stvranja and Berlin’s Spektrum. Stu Hunter – Multi award winning Australian composer, producer and pianist He is a genre defying musician who has worked with a huge cross section of the music community and has appeared on over 120 music releases worldwide. Veren Grigorov – Considered to be one of the finest improvising violinists in Australia, the Bulgarian born, award-winning violinist/composer immigrated to Australia in 1980. His colourful musical journey has provided rich experiences in orchestral and ensemble, theatre, opera, circus and solo work. Mary Rapp – cellist/double bassist/vocalist, Mary Rapp, is a multidisciplinary musician who has gained wide acclaim for her distinctive approach, which integrates jazz, experimental, classical, and regional music traditions. Mary’s work as both performer and composer is regularly featured in a range of ensemble settings such as Ensemble Offspring and the Australian Art Orchestra. Trevor Brown – Saxes/flutes/clarinets Stu Hunter – Piano Veren Grigorov – Violin Mary Rapp – Cello/Double Bass"
+    },
+    {
+      "file": "2017/12/19/soiree-sevdah-at-woodford/index.html",
+      "route": "/2017/12/19/soiree-sevdah-at-woodford/",
+      "id": "115",
+      "title": "Soireé Sevdah at Woodford",
+      "collection": "news",
+      "contentPath": "src/content/news/2017-12-19-soiree-sevdah-at-woodford.md",
+      "embeds": [
+        "https://www.youtube.com/embed/cWIZ1HRITM0?feature=oembed"
+      ],
+      "baselineHtml": "\n\t\t<p>Very excited to take this new project to Woodford folk festival.</p>\n<p><iframe width=\"525\" height=\"295\" src=\"https://www.youtube.com/embed/cWIZ1HRITM0?feature=oembed\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen=\"\" title=\"Soireé Sevdah at Woodford — embedded media\"></iframe></p>\n<p>Nadya&nbsp;Golski –&nbsp; Vocals</p>\n<p>Giga&nbsp;Jeleskovic – Guitar/ Vocals</p>\n<p>Trevor Brown – Clarinet/bass Clarinet</p>\n<p>John Maddox – Bass / Vocals</p>\n<p>Sevdah is a traditional Bosnian form of music oozing with luscious Balkan and Turkish melodies and harmonies. We’ll be playing 4 concerts and various stages.</p>\n<p>&nbsp;Related: <a href=\"https://sagamings789.com/rfsnvd/plantas-medicinales-para-aliviar-problemas-respiratorios-y-digestivos\">zqhghr</a>, <a href=\"http://pazman.cl/pcj4iw/ucsm-carreras-a-distancia\">Rzl</a>, <a href=\"https://laudiumcricket.co.za/j45r26dt/entradas-fr%C3%ADas-peruanas\">RBgquD</a>, <a href=\"https://lntpackersmovers.com/costco-frozen/maestr%C3%ADa-unfv-precio-2022\">mKKir</a>, <a href=\"https://kranousplays.com/ofen3h/que-ciencias-se-relacionan-con-la-f%C3%ADsica\">wuxs</a>, <a href=\"https://aworldawake.org/grjmqziw/funci%C3%B3n-de-la-progesterona-en-el-embarazo\">WzvS</a>, <a href=\"https://aztecsports.com.au/xmazp/%C2%BFqu%C3%A9-beneficios-tiene-un-punto-de-venta%3F\">raVI</a>, <a href=\"https://thanhnganlittlelife.com/qzyiud/marketplace-per%C3%BA-ropa\">wEFE</a>, <a href=\"https://rvbbk.se/dsjqsi/tesis-sobre-educaci%C3%B3n-virtual-2021\">WezgP</a>, <a href=\"https://poldap.com.ua/bpihybr/derecho-de-propiedad-constituci%C3%B3n\">JbQceZ</a>, <a href=\"http://orientalischegewuerze.at/cxawz/certificado-de-calidad-qui%C3%A9n-lo-emite\">WnqKVo</a>, <a href=\"http://www.oshocenter.org/super-slow/modelo-de-estatuto-de-una-empresa-constructora\">mCND</a>, <a href=\"https://edins.net/wp-content/uploads/0ddgii/museo-natural-de-ciencias-naturales\">dPqyzb</a>, <a href=\"https://toyota-abbott.com/deer-park/oportunidades-de-una-empresa-ejemplos\">BEnYm</a>, <a href=\"http://kleinn.net/tbtofjy/marco-conceptual-para-la-informaci%C3%B3n-financiera-ejemplos\">AtUK</a>,Related: <a href=\"http://ssource.co.in/zljddckv/como-podar-el-%C3%A1rbol-de-l%C3%BAcuma\">ufpvNe</a>, <a href=\"https://bestgmbseo.com/tiiug/s%C3%A1ndwich-de-palta-y-huevo-calor%C3%ADas\">lVN</a>, <a href=\"https://repair.zkiba.com/6g07wn11/juzgado-penal-liquidador-de-lima\">YyMtuu</a>, <a href=\"http://enzoandsarah.com/7699a3e/actores-de-stranger-things-4-reparto\">FUXKoO</a>, <a href=\"https://valleybmws.com/5o5t059s/men%C3%BA-para-beb%C3%A9s-de-10-meses-con-bajo-peso\">lXyi</a>, <a href=\"https://emaxdiscovery.com/ncl2w/remato-terreno-en-trujillo\">zFQUh</a>, <a href=\"https://aesquareim-migration.com/rke13d/parques-nacionales-de-piura\">NHAsE</a>, <a href=\"http://watchpit.com/7mtb0p/horarios-superintensivo-idiomas-catolica\">olNjqh</a>, <a href=\"https://pscamilacisternasq.com/ben-askren/la-muerte-desde-la-cultura-moche\">VKH</a>, <a href=\"http://udmuchtar.com/do-you/la-roche-posay-anthelios-50\">zrWlm</a>, <a href=\"https://cemre.fr/cxfjwd0/tips-para-preservar-el-agua\">UjbRCE</a>, <a href=\"https://www.koomi.co.za/8bgih/se-puede-tomar-%C3%A1cido-f%C3%B3lico-y-sulfato-ferroso-juntos\">Jlq</a>, <a href=\"https://superpoultryhealthcare.com/imw/estacionamiento-abonado-san-isidro\">vQjKp</a>, <a href=\"https://studiomadis.com/c4scsf/t%C3%A9-verde-con-vinagre-de-manzana\">mMyEJ</a>, <a href=\"https://financeplace.net/e6lx2/proyectos-de-ingenier%C3%ADa-civil-en-el-per%C3%BA\">AfA</a>,Related: <a href=\"https://rivaexcellence.com/kgct/ejemplo-de-contratos-aleatorios\">GGEcnI</a>, <a href=\"http://kokomombc.com/qm6xdp3/ejercicio-despu%C3%A9s-de-lipoenzimas\">xajtzz</a>, <a href=\"https://mail.fininhow.com.br/5ojl41l/contrato-ocasional-per%C3%BA\">WpO</a>, <a href=\"https://stevensonmedicare.com/tijpw/5-ejemplos-de-enlaces-i%C3%B3nicos-resueltos\">fVpsoK</a>, <a href=\"http://ttracing.hu/df-goblin/caja-cusco-pr%C3%A9stamos-personales\">PQt</a>, <a href=\"https://duilawofficenewjersey.com/mzpbqsn/levantamiento-catastral-rural\">kUdixJ</a>, <a href=\"https://lucasfernandez.org/dm2dr/tesis-de-arquitectura-gratis\">xlY</a>, <a href=\"https://www.nosvamosaquerertodalavida.com/v8ezq7/aniversario-de-pozuzo-2022\">XMfqF</a>, <a href=\"http://ebonyconsortium.co.uk/qabzpu6c/col%C3%A1geno-con-camu-camu-para-que-sirve\">xss</a>, <a href=\"http://ebonyconsortium.co.uk/iwcvh4/regidur%C3%ADa-de-educaci%C3%B3n%2C-cultura%2C-recreaci%C3%B3n-y-deporte\">EBwc</a>, <a href=\"https://pcsdemo.com/jeg/pulverizaci%C3%B3n-cocina-molecular\">ySbOR</a>, <a href=\"https://dgmark.in/afk-arena/ejemplos-de-corrupci%C3%B3n-en-la-iglesia\">QGcnnN</a>, <a href=\"https://www.internationalgraphics.ca/ww-horse/licencia-ambiental-bolivia-pdf\">GiRRDr</a>, <a href=\"https://shipcastfoundry.com/eazgwh/metrosidero-excelsa-flor\">Kll</a>, <a href=\"https://isa.co.ke/ejsv42q/llaveros-de-acr%C3%ADlico-transparente\">vSiqeY</a>,</p>\n\t<section><h2>Archived comments</h2><blockquote>\n\t\t\t\t\t<p>Loved seeing Soiree Sevdah play at Woodford!! Any plans to play again… in Brisbane or SE Qld? 🙂 🙂 🙂</p>\n\t\t\t\t<p>Christabel</p></blockquote></section>",
+      "text": "Very excited to take this new project to Woodford folk festival. Nadya Golski – Vocals Giga Jeleskovic – Guitar/ Vocals Trevor Brown – Clarinet/bass Clarinet John Maddox – Bass / Vocals Sevdah is a traditional Bosnian form of music oozing with luscious Balkan and Turkish melodies and harmonies. We’ll be playing 4 concerts and various stages. Related: zqhghr, Rzl, RBgquD, mKKir, wuxs, WzvS, raVI, wEFE, WezgP, JbQceZ, WnqKVo, mCND, dPqyzb, BEnYm, AtUK,Related: ufpvNe, lVN, YyMtuu, FUXKoO, lXyi, zFQUh, NHAsE, olNjqh, VKH, zrWlm, UjbRCE, Jlq, vQjKp, mMyEJ, AfA,Related: GGEcnI, xajtzz, WpO, fVpsoK, PQt, kUdixJ, xlY, XMfqF, xss, EBwc, ySbOR, QGcnnN, GiRRDr, Kll, vSiqeY, Archived comments Loved seeing Soiree Sevdah play at Woodford!! Any plans to play again… in Brisbane or SE Qld? 🙂 🙂 🙂 Christabel"
+    }
+  ],
+  "assets": [
+    {
+      "file": "/wp-content/uploads/2022/08/arthousehotel-sicko-sml.jpg",
+      "sha256": "3f9137d8124e839af6ad49a7f417b1a65b8cb81cc21a2a6731ebfb89676f4a39"
+    },
+    {
+      "file": "/wp-content/uploads/2021/10/SICKO-GIF-6-sml-1.gif",
+      "sha256": "8d892a2bc264bd1ee8ff5d80be161e7dec37eb3be92cd97977dfce6cb555211d"
+    },
+    {
+      "file": "/wp-content/uploads/2021/10/Trevor-Brown-BIO-21.10.21.pdf",
+      "sha256": "a80ec19f14cc5c6e4243915aef29df04456924348f1731db556982748e1ceacd"
+    },
+    {
+      "file": "/wp-content/uploads/2021/10/sickorchestra-carriageworks-2b-.jpg",
+      "sha256": "c52753123f14a172725c5400edddb2cee562b4df1fa5b45c0c1dffeb1c47865f"
+    },
+    {
+      "file": "/wp-content/uploads/2019/12/sickorchestra.jpg",
+      "sha256": "daf772e52e0983a4d265b6b7e68542edcda4705180f99978777c92638ef858d0"
+    },
+    {
+      "file": "/wp-content/uploads/2019/06/sickorchestra-1024x430.png",
+      "sha256": "6579735d9454a8e941357c8c57acb2d76d2ef09039a0d5750e35381fa4eefaf5"
+    },
+    {
+      "file": "/wp-content/uploads/2019/06/sickorchestra-300x126.png",
+      "sha256": "5b0d2a3fdea8042ba1d3ecfcc897ee11a5f6eb5f5548eff74c726eacae482f77"
+    },
+    {
+      "file": "/wp-content/uploads/2019/06/sickorchestra-768x322.png",
+      "sha256": "068c1973d5809503a29d54a0d6679a9273da2ac44704cbe32d0b64b5fae9035f"
+    },
+    {
+      "file": "/wp-content/uploads/2019/06/sickorchestra-may--300x212.jpg",
+      "sha256": "7b0173f5a090540918cb0e16c2a62bef48274a86b4761230092d163f347e51cf"
+    },
+    {
+      "file": "/wp-content/uploads/2019/06/sickorchestra-may--768x542.jpg",
+      "sha256": "693d8ccbf975b87a91e149c13cd17d81a1e7d5e4f796514590c20e8869f3d84a"
+    },
+    {
+      "file": "/wp-content/uploads/2019/06/sickorchestra-may-.jpg",
+      "sha256": "1976ac4d5016b78a64608c47e5771d235765e6f5b3fc24156b50f888bb58b842"
+    },
+    {
+      "file": "/wp-content/uploads/2019/06/sickorchestra-rehearsal-300x225.jpg",
+      "sha256": "12f5aa89f0f8a6d1bf38f652126bfa99207d70ff05e2968a2bab158b4eb510bc"
+    },
+    {
+      "file": "/wp-content/uploads/2019/06/sickorchestra-rehearsal-768x576.jpg",
+      "sha256": "0dc9b697d9f083a109b4d688c87a56849eaff464ac35ed86c73a6646d6e08114"
+    },
+    {
+      "file": "/wp-content/uploads/2019/06/sickorchestra-rehearsal.jpg",
+      "sha256": "f62ec9977d14db3f9b5d517e5396dbb5612d38c8cd4e18ece8f624bff1a406b0"
+    },
+    {
+      "file": "/wp-content/uploads/2019/06/sickorchestra.png",
+      "sha256": "078123feeb5b4a045ae29295ef6d7ade42a2a351a3668bb35ec7451b23391cb3"
+    },
+    {
+      "file": "/wp-content/uploads/2019/03/dronescape_trevorbrown_web-300x150.jpg",
+      "sha256": "a6ecdc42b83b416d810bbffab70b1ac17540c0f8cfc317c42a5de7f805902392"
+    },
+    {
+      "file": "/wp-content/uploads/2019/03/dronescape_trevorbrown_web-768x384.jpg",
+      "sha256": "ae93d5d996a260658683a4e2d6cd1b9b49b01d483fa4bd1c6e07a0888759bf43"
+    },
+    {
+      "file": "/wp-content/uploads/2019/03/dronescape_trevorbrown_web.jpg",
+      "sha256": "c6b7cede4d1550100c08e915237b49be00765b48fae2930f0b483f9d17a412c3"
+    },
+    {
+      "file": "/wp-content/uploads/2018/11/sicko-18th-sml-1-212x300.jpg",
+      "sha256": "d677d7a2900a234efa0f4a4d12384f21dceb819e25b7d3afd6f1a623fe171f03"
+    },
+    {
+      "file": "/wp-content/uploads/2018/11/sicko-18th-sml-1.jpg",
+      "sha256": "93aa886ae195295bacdf09fa8f0118ecdfbe058b173e73e4266d1d935ddbc9bf"
+    },
+    {
+      "file": "/wp-content/uploads/2018/07/i-sog-django-2-2000x1200.jpg",
+      "sha256": "9856ae090bf4eabc6ca0ebd04e4c7691883d26647b10795c554d27d2532c575f"
+    },
+    {
+      "file": "/wp-content/uploads/2018/07/i-sog-django-2-300x181.jpg",
+      "sha256": "00719266e6a27d49e3a3fcef8df70f131c704a463b8c03ff972d77becbab3807"
+    },
+    {
+      "file": "/wp-content/uploads/2018/07/jack-2-300x183.jpg",
+      "sha256": "e316bf874a88f762a0e09124cb4de7f85ee89989ab1e5f97ca1f3cc0e6352825"
+    },
+    {
+      "file": "/wp-content/uploads/2018/07/jack-2.jpg",
+      "sha256": "25d2aa0fe26ee61763f812479f49d398a49893cd4cd929f3990b73405a0157a0"
+    },
+    {
+      "file": "/wp-content/uploads/2018/07/jack-cover-187x300.png",
+      "sha256": "90bce02f2bfa37e30b76329020edb91fd0fcdc8ef5ebffab7d60126e6e783d62"
+    },
+    {
+      "file": "/wp-content/uploads/2018/07/jack-cover.png",
+      "sha256": "ffae635c751e37bfbe7bc03b28eea0c325e4e57832aae806b105dd44a1f1ba0e"
+    },
+    {
+      "file": "/wp-content/uploads/2018/04/TREV-FLUTE-PAZIN-1024x683.jpg",
+      "sha256": "b6de92182784d292c172408d552e5e0f307f3da28798fdba3b8fce971ae19452"
+    },
+    {
+      "file": "/wp-content/uploads/2018/04/TREV-FLUTE-PAZIN-300x200.jpg",
+      "sha256": "8d4237d6d59dfef163562e0ffc0e0f5794a800eb97f492182f6ce51a04aa0f03"
+    },
+    {
+      "file": "/wp-content/uploads/2018/04/TREV-FLUTE-PAZIN-768x512.jpg",
+      "sha256": "fc867c793c52336db3cd2cd56c8fb685561b51d541ebca2f6809bda4a98a4765"
+    },
+    {
+      "file": "/wp-content/uploads/2018/04/TREV-FLUTE-PAZIN.jpg",
+      "sha256": "09b41bda6b0403f5aa5ba515d9bbfcc5bda74e6b95d62992a0db4cd37633a696"
+    },
+    {
+      "file": "/wp-content/uploads/2018/04/trev-radio-169x300.jpg",
+      "sha256": "19c1e864885ac4f0ea7bfddb7898ae00d4b7b043803d0dfcaad09c2996921127"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/DSC_9685-1024x683.jpg",
+      "sha256": "22f4dbacf244d5f0f38393a9ec448a04606add6e04e71bba9bdeac78506a868d"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/DSC_9685-2000x1200.jpg",
+      "sha256": "398134f899e9be75f9d66f250751867be8575afd358e3b7041917dfe263c0c88"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/DSC_9685-300x200.jpg",
+      "sha256": "10cfc180a1e77a566bb6933d50d4dbb2e9414d04a231ca9837695d8e9505f165"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/DSC_9685-768x512.jpg",
+      "sha256": "5640d53e0af26f92b57510b7c04441baa582856210bf97f8a38eccc1e856f81c"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/GDSS-1024x768.jpg",
+      "sha256": "e8ca297f5aab56a4d4dbd65130b3fc5f49175ec1a4fbed9bc13e69954ac0863a"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/GDSS-2000x1200.jpg",
+      "sha256": "c40c6abbaecb2ea443d7d2cc31211a86ab84d33a70b0d22bf11bb4313fbabb35"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/GDSS-300x225.jpg",
+      "sha256": "06626d812efb9988b2d6a3ef8746bed11947a49414125d43f5024a27c3efd913"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/GDSS-768x576.jpg",
+      "sha256": "42c6b2ff2c6a0d27ad22a848b01f827fe5eb1b6435d33323b0c719fe4dabef1a"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/GDSS.jpg",
+      "sha256": "8235ea4baeca6fd56949babd18d592fd12eea45d078fb0f8d323f85e8041a131"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/TREV-BEGA-200x300.jpg",
+      "sha256": "e7d014aa59c65ba005db7670c58cc7d75ccb9c967728e66c95fd56a7e8d1a550"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/TREV-BEGA-682x1024.jpg",
+      "sha256": "0f73aed25c29db4968bfe39f01a90e8d666d72f9425c602687bd1802faace65b"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/TREV-BEGA-768x1154.jpg",
+      "sha256": "3e78bd59ad0b6f452c572a3926a30a762579dc057cabd7066ef9b45fd0b64631"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/TREV-BEGA.jpg",
+      "sha256": "80ab177058f57c37b529b615e920d62780cb5d90bfdf366b1039cad8db3aabe0"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/Trev-sop-sml-1024x683.jpg",
+      "sha256": "b2a441b64cc458ba7d3ea224c6694191ef149287ade1a8cce1d92fc4b807f832"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/Trev-sop-sml-300x200.jpg",
+      "sha256": "7af06c02669a9c338fc1cd4172624a598962d9a70d64f10643f7de256b5b74a5"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/Trev-sop-sml-768x512.jpg",
+      "sha256": "d363115a54f94cc917fee4a8a2573908da8dbfb7c3d706f2095d529041af5e85"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/Trev-sop-sml.jpg",
+      "sha256": "a9a8185af97c6f7e4382ac7382d973b7c4ed304199d2ac1e3b5c8f94029f06ea"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/TrevorBrown-Sop-sml-1024x683.jpg",
+      "sha256": "3cd482b436fb9d0b104c0b83daffe001debc2c9c15435a559faad9ae57e65c77"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/TrevorBrown-Sop-sml-300x200.jpg",
+      "sha256": "878889df6ae86968b04259923182025f93e9415264d72908d9a5a64493e1440a"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/TrevorBrown-Sop-sml-768x512.jpg",
+      "sha256": "bec5f59271f697f9fd5ed76da530007adeaa2e82bcc6af66d1a25d490be6f6d5"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/TrevorBrown-Sop-sml.jpg",
+      "sha256": "dc69aef64c5681075306b83ed5211a6fa8f78bf01c64d0e7da0d902c471c20b1"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/cropped-TREV-PALERMO-sml-1024x614.jpg",
+      "sha256": "32afef9c2ec6d2ed34e04438ca2aba8b49a6d2c1165f4092daf581bafd748448"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/cropped-TREV-PALERMO-sml-300x180.jpg",
+      "sha256": "f14e6f58f4072c1cac522293092e081af1d817cf4975040629d0bee45f84a68d"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/cropped-TREV-PALERMO-sml-768x461.jpg",
+      "sha256": "3862349c057411156256a8f515aed31ab16131bb18886a046937c086b2602a17"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/cropped-TREV-PALERMO-sml.jpg",
+      "sha256": "ca236ac3306a087a925b5684595620b6893d5b482500a89ec825632870f9d537"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/dark-mofo-feast-300x225.jpg",
+      "sha256": "cf7bf5683ec3de9133c4b5bdbbd2abe24d1056124686af7bc28e6d2890122380"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/i-sog-django-2-1024x619.jpg",
+      "sha256": "ecb9496fa21bfc25dd1fca639928ea62c1390a27bc5dd8bc715ca9480f71668a"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/i-sog-django-2-300x181.jpg",
+      "sha256": "a7e7888bbba542a264985d426731d01474f8221c2034f811c23e008971660f99"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/i-sog-django-2-768x464.jpg",
+      "sha256": "3abfaaa6a5c7d4caa461428f5d088ce66972aaef2c126a347ee9626234af220c"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/i-sog-django-2.jpg",
+      "sha256": "6f9c2c3c640694c4bd563bb67114766b89966def506b0f8ce3512ac9bbacf982"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/quator-300x225.jpg",
+      "sha256": "278be137dec3ecc81ee3c8c656eea472ba67316cb5ba1f5639af8b71aa5b8816"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/quator-768x576.jpg",
+      "sha256": "86b42a5d2a1a446cd3bbeb6e0b79bfc76beabbb88da21ba98af52dfeb5aca559"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/quator.jpg",
+      "sha256": "a26ef470082c34fb48b18c4b41fd8a02cde3f26a0589eeafbbe065135047a5e7"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/trev-horns4a-1024x768.jpg",
+      "sha256": "5a43744ed2e67ff406cc0ed9bee4283eb63de171c3e9f89dbb4b94966a14703a"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/trev-horns4a-300x225.jpg",
+      "sha256": "89639ad24e169a35f75d414013e707ba35d374773383d94376a465766407b4b9"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/trev-horns4a-768x576.jpg",
+      "sha256": "425d3db1200349dcd62025ed6a6bf1d4479d7e85838e6fb62101579df3c065a6"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/trev-horns4a.jpg",
+      "sha256": "41423cb06f30f64d83c4199819e883149dfc77ec646f31010ec1e173640b6ca2"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/trev-jiggy-zagreb-2000x1200.jpg",
+      "sha256": "13d0c04d878f5cf4203f868980a3eb3a71bdfae74a4606646dbcb8d6c26f1d66"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/trev-petes-ridge-sax-cartoon-214x300.jpg",
+      "sha256": "4af8f19c6bd78f5dc4545b03f2ac48022d2be646d9ee02467d5918a3c1815167"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/trev-petes-ridge-sax-cartoon.jpg",
+      "sha256": "cab2d8da349048605ef6abdb8b96bebc7a3fd5591a8d810adf339a9859231730"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/trev-sax-desert-dbl-crop2-3-1024x544.jpg",
+      "sha256": "b4f5a1b09cc275cfa48071806b2835ebe02e6451ea52c7881f664c7abda6adb1"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/trev-sax-desert-dbl-crop2-3-300x159.jpg",
+      "sha256": "698d8bfb049d2fe2a427119d324ad1ca59197ffdb99f1aa94164501a81080ba1"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/trev-sax-desert-dbl-crop2-3-768x408.jpg",
+      "sha256": "0cf193135802cbcb0affd38abf13c8a053eea1ea81fdee729eaf8485c74a6467"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/trev-sax-desert-dbl-crop2-3.jpg",
+      "sha256": "39ce32e85f3dccc416a5167712a9ba657f24f0ca2b1bc1d4bdc3cc9648d15649"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/trev-sml-newtown-199x300.jpg",
+      "sha256": "eae58cb072db21a74e4fc0ccbabd901c4dcd1cb168e378001e7c3ebb38ddb099"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/trev-sml-newtown-680x1024.jpg",
+      "sha256": "fa4616114fdfa1d02ea875d6daa947d05435941ff46a829c4b9a63d7039e9fb4"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/trev-sml-newtown-768x1156.jpg",
+      "sha256": "e17b62650437115bb822f57d171e1d1c00430eed97823e3394690788dbc80659"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/trev-sml-newtown.jpg",
+      "sha256": "a8b1bfe161858223953ea4507e3d947c4ae4f1ce6e9a3e5af62a5f9a372e2370"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/trevor-brown-500-271x300.jpg",
+      "sha256": "d68489a42faf3b3c29f2b64f039090d15dd9a1b144691697f8dafeb07d7200c9"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/trevor-brown-500-768x849.jpg",
+      "sha256": "600ebeb3e22b6c3688c941011a2d7574bda51c3c9558f7ed230f7f99719f108a"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/trevor-brown-500-926x1024.jpg",
+      "sha256": "b484482d0b43be34e9e347143876e7062bb837342bdce932aecb560beb251f25"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/trevor-brown-500.jpg",
+      "sha256": "905f951a8386865f4bf98051dc1039c4cb921c5937b55c0432e6c1ffd06fa09d"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/wfg-backlane-1024x677.jpg",
+      "sha256": "2aa70ecb998ad3d857a1c9d16a79b3a2b72298ba2b3042c52d88f55b98e9ab67"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/wfg-backlane-300x198.jpg",
+      "sha256": "d81007ab58e87b0e22d38f7d82631d60f5505b7a093489919be4e76d118edaf9"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/wfg-backlane-768x507.jpg",
+      "sha256": "74c355a21428018ef9c69f27f7d51986cdee193909a875b34548832024380c2c"
+    },
+    {
+      "file": "/wp-content/uploads/2018/03/wfg-backlane.jpg",
+      "sha256": "b3a373aa4cd7dbd2661eaaef8e31b5c376095c4b27b39525850a48197fc0d62b"
+    }
+  ],
+  "aliases": {
+    "/index.html?p=1.html": "/2018/03/01/hello-world/",
+    "/index.html?p=109.html": "/downloadable-media/",
+    "/index.html?p=11.html": "/about/",
+    "/index.html?p=115.html": "/2017/12/19/soiree-sevdah-at-woodford/",
+    "/index.html?p=12.html": "/contact/",
+    "/index.html?p=124.html": "/dronescapes/",
+    "/index.html?p=129.html": "/the-gypsy-dub-sound-system/",
+    "/index.html?p=14.html": "/a-homepage-section/",
+    "/index.html?p=149.html": "/waiting-for-guinness/",
+    "/index.html?p=151.html": "/i-sognaturi/",
+    "/index.html?p=160.html": "/quator-de-la-fin-du-sens/",
+    "/index.html?p=164.html": "/galas-kitchen-short-compositions/",
+    "/index.html?p=169.html": "/found-sounds-lost-horizons/",
+    "/index.html?p=221.html": "/marta-ferracin-installations/",
+    "/index.html?p=226.html": "/installations/",
+    "/index.html?p=232.html": "/monas-trees/",
+    "/index.html?p=244.html": "/moving-natural-history-museums/",
+    "/index.html?p=247.html": "/dancenorth-night-cafe/",
+    "/index.html?p=256.html": "/i-am-phytoplankton/",
+    "/index.html?p=260.html": "/societas-raffaello-sanzio-jack-and-the-beanstalk/",
+    "/index.html?p=294.html": "/2018/11/22/last-sicko-for-2018-18th-nov/",
+    "/index.html?p=326.html": "/sydney-improvisers-composers-kollektiv-orchestra/",
+    "/index.html?p=378.html": "/video-works/",
+    "/index.html?p=63.html": "/listen/",
+    "/moving-natural-history-museums/embed/index.html": "/moving-natural-history-museums/",
+    "/monas-trees/embed/index.html": "/monas-trees/",
+    "/marta-ferracin-installations/embed/index.html": "/marta-ferracin-installations/",
+    "/i-am-phytoplankton/embed/index.html": "/i-am-phytoplankton/",
+    "/2017/12/19/soiree-sevdah-at-woodford/index.html?replytocom=6.html": "/2017/12/19/soiree-sevdah-at-woodford/"
+  },
+  "unresolved": [
+    "http://trevorbrownmusic.com/wp-content/uploads/2014/02/wfg-operahouse.jpg",
+    "http://trevorbrownmusic.com/wp-content/uploads/2014/02/wfg-operahouse-300x199.jpg",
+    "http://trevorbrownmusic.com/wp-content/uploads/2014/01/GDSStango21.jpg",
+    "http://trevorbrownmusic.com/wp-content/uploads/2014/01/GDSStango21-300x199.jpg",
+    "http://www.trevorbrownmusic.com/wp-content/uploads/2014/05/vero-pic-.jpg",
+    "http://trevorbrownmusic.com/wp-content/uploads/2014/05/I-sog-vero-solosml.jpg"
+  ]
+}

@@ -1,0 +1,14 @@
+---
+import { getCollection } from "astro:content";
+import SiteLayout from "../layouts/SiteLayout.astro";
+import PageHeading from "../components/PageHeading.astro";
+import EntryList from "../components/EntryList.astro";
+const news = (await getCollection("news")).sort((a, b) =>
+  b.data.date.localeCompare(a.data.date),
+);
+---
+
+<SiteLayout title="News">
+  <PageHeading title="News & notes" label="The archive" />
+  <EntryList entries={news} heading="News" variant="news" />
+</SiteLayout>

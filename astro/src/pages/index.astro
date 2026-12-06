@@ -1,0 +1,123 @@
+---
+import { getCollection, render } from "astro:content";
+import SiteLayout from "../layouts/SiteLayout.astro";
+import EntryList from "../components/EntryList.astro";
+import { site, featuredProjects } from "../data/site";
+const pages = await getCollection("pages");
+const projects = await getCollection("projects");
+const selected = featuredProjects
+  .map((path) => projects.find((entry) => entry.data.permalink === path))
+  .filter((entry): entry is NonNullable<typeof entry> => !!entry);
+const news = (await getCollection("news"))
+  .filter((entry) => !entry.data.draft)
+  .sort((a, b) => b.data.date.localeCompare(a.data.date));
+const bio = pages.find((entry) => entry.data.permalink === "/");
+if (!bio) throw new Error("Missing biography");
+const { Content: Bio } = await render(bio);
+---
+
+<SiteLayout home>
+  <section class="home-hero">
+    <div class="hero-copy">
+      <p class="eyebrow">
+        <span class="status-dot" aria-hidden="true"></span> Music without
+        boundaries
+      </p>
+      <h1>
+        Trevor
+        <br />
+        <span>Brown</span>
+        <span class="hero-period">.</span>
+      </h1>
+      <p class="hero-description">
+        Multi-instrumentalist. Composer.
+        <br />
+        Sound designer. Musical director.
+      </p>
+      <div class="hero-actions">
+        <a class="button button--accent" href="/projects/">
+          Explore the work <span aria-hidden="true">↗</span>
+        </a>
+        <a class="text-link" href="/listen/">
+          Listen & watch <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <div class="hero-caption">
+        <span>Performance / Composition / Collaboration</span>
+        <span aria-hidden="true">↓</span>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img
+        src={site.hero}
+        alt="Trevor Brown performing on saxophone among an array of large horns"
+        fetchpriority="high"
+      />
+      <div class="hero-image-label">
+        <span>Sound in motion</span>
+        <span aria-hidden="true">↗</span>
+      </div>
+    </div>
+  </section>
+  <section class="selected-section section-space">
+    <div class="section-top container">
+      <div>
+        <p class="eyebrow">Explore</p>
+        <h2>
+          Selected work<span class="accent">.</span>
+        </h2>
+      </div>
+      <a class="text-link" href="/projects/">
+        All projects <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <EntryList entries={selected} heading="Selected work" />
+  </section>
+  <section class="about-section section-space" id="biography">
+    <div class="about-grid container">
+      <div class="about-image">
+        <img src={site.portrait} alt="Trevor Brown performing" loading="lazy" />
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">Across instruments. Across disciplines.</p>
+        <h2>
+          A life
+          <br />
+          in sound<span class="accent">.</span>
+        </h2>
+        <p class="intro-text">
+          From symphony orchestra to outback circus to festival director.
+        </p>
+        <p>
+          Performance, improvisation, composition and sound design — across
+          Australia and Europe.
+        </p>
+        <a class="text-link" href="/biography/">
+          About Trevor <span aria-hidden="true">↗</span>
+        </a>
+        <details class="biography-details">
+          <summary>
+            Read the full biography <span aria-hidden="true">+</span>
+          </summary>
+          <div class="prose">
+            <Bio />
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section class="news-section section-space">
+    <div class="section-top container">
+      <div>
+        <p class="eyebrow">Updates & archive</p>
+        <h2>
+          News & notes<span class="accent">.</span>
+        </h2>
+      </div>
+      <a class="text-link" href="/blog/">
+        All news <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <EntryList entries={news.slice(0, 3)} heading="News" variant="news" />
+  </section>
+</SiteLayout>

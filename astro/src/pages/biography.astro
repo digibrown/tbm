@@ -1,0 +1,28 @@
+---
+import { getCollection, render } from "astro:content";
+import SiteLayout from "../layouts/SiteLayout.astro";
+import PageHeading from "../components/PageHeading.astro";
+import { site } from "../data/site";
+const bio = (await getCollection("pages")).find(
+  (entry) => entry.data.permalink === "/",
+);
+if (!bio) throw new Error("Missing biography");
+const { Content } = await render(bio);
+---
+
+<SiteLayout title="About Trevor">
+  <PageHeading
+    title="About Trevor"
+    label="Music & sound"
+    description={site.tagline}
+  />
+  <div class="biography-layout container">
+    <img src={site.portrait} alt="Trevor Brown performing" />
+    <div class="prose">
+      <Content />
+      <a class="button button--dark" href="/contact/">
+        Get in touch <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </div>
+</SiteLayout>

@@ -1,0 +1,44 @@
+---
+import social from "../data/social.json";
+import { site } from "../data/site";
+---
+
+<footer class="site-footer">
+  <div class="footer-top container">
+    <div>
+      <p class="eyebrow">Get in touch</p>
+      <h2>
+        Start a<br />
+        conversation<span class="accent">.</span>
+      </h2>
+      <a class="footer-email" href={`mailto:${site.email}`}>
+        {site.email}
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <div class="footer-links">
+      <nav aria-label="Explore">
+        <p class="eyebrow">Explore</p>
+        <a href="/projects/">Projects</a>
+        <a href="/about/">Composition & sound design</a>
+        <a href="/installations/">Installations</a>
+        <a href="/found-sounds-lost-horizons/">Radio</a>
+        <a href="/downloadable-media/">Downloads & press</a>
+      </nav>
+      <nav aria-label="Social links">
+        <p class="eyebrow">Elsewhere</p>
+        {social.map((link) => (
+          <a href={link.href} target="_blank" rel="noopener noreferrer">
+            {link.label}
+            <span aria-hidden="true">↗</span>
+          </a>
+        ))}
+      </nav>
+    </div>
+  </div>
+  <div class="footer-bottom container">
+    <a href="/">Trevor Brown</a>
+    <span>Music · Sound · Collaboration</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>

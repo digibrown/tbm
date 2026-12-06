@@ -1,0 +1,27 @@
+/* Trevor + Codex: start here for site-wide visual changes.
+   Components and page composition remain fully editable in src/components and src/pages. */
+:root {
+  color-scheme: light;
+  --color-background: #f7f6f2;
+  --color-surface: #eeede7;
+  --color-card: #fff;
+  --color-text: #484d48;
+  --color-heading: #1d2722;
+  --color-muted: #6d746d;
+  --color-accent: #5c6c42;
+  --color-lime: #d5ed86;
+  --color-dark: #17241d;
+  --color-dark-text: #f3f4ec;
+  --color-border: #d8dcd2;
+  --font-body: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: var(--font-body);
+  --font-size-body: 1.0625rem;
+  --line-height-body: 1.8;
+  --page-width: 1280px;
+  --reading-width: 760px;
+  --space-page: clamp(1.25rem, 5vw, 5rem);
+  --space-section: clamp(4.5rem, 9vw, 8.5rem);
+  --image-radius: 3px;
+  --heading-weight: 500;
+  --hero-image-position: center center;
+}

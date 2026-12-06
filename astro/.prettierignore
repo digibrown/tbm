@@ -1,0 +1,5 @@
+src/content/
+migration/
+public/
+dist/
+package-lock.json

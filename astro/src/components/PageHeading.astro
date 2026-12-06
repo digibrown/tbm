@@ -1,0 +1,30 @@
+---
+interface Props {
+  title: string;
+  label?: string;
+  description?: string;
+  date?: string;
+}
+const { title, label, description, date } = Astro.props;
+---
+
+<header class="page-heading container">
+  <div class="page-heading-meta">
+    {label && <span class="eyebrow">{label}</span>}
+    {date && (
+      <time datetime={date}>
+        {new Date(date + "T12:00:00Z").toLocaleDateString("en-AU", {
+          day: "numeric",
+          month: "long",
+          year: "numeric",
+          timeZone: "UTC",
+        })}
+      </time>
+    )}
+  </div>
+  <h1>
+    {title}
+    <span class="accent">.</span>
+  </h1>
+  {description && <p>{description}</p>}
+</header>
