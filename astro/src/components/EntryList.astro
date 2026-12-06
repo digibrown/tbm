@@ -1,7 +1,9 @@
 ---
+import ArrowIcon from "./ArrowIcon.astro";
 import type { CollectionEntry } from "astro:content";
 import { projectCategory, projectImage } from "../data/site";
 import ProjectArtwork from "./ProjectArtwork.astro";
+import BrandMark from "./BrandMark.astro";
 type Entry =
   | CollectionEntry<"pages">
   | CollectionEntry<"projects">
@@ -55,7 +57,7 @@ const formatDate = (date: string) =>
             href={entry.data.permalink}
             aria-label={`Read ${entry.data.title}`}
           >
-            <span aria-hidden="true">↗</span>
+            <ArrowIcon />
           </a>
         </article>
       ))}
@@ -75,9 +77,7 @@ const formatDate = (date: string) =>
               category={projectCategory(entry)}
               title={entry.data.title}
             />
-            <span class="project-open" aria-hidden="true">
-              ↗
-            </span>
+            <BrandMark class="project-open" />
           </a>
           <div class="project-meta">
             <span>{projectCategory(entry)}</span>

@@ -1,4 +1,5 @@
 ---
+import ArrowIcon from "./ArrowIcon.astro";
 import social from "../data/social.json";
 import { site } from "../data/site";
 ---
@@ -13,7 +14,7 @@ import { site } from "../data/site";
       </h2>
       <a class="footer-email" href={`mailto:${site.email}`}>
         {site.email}
-        <span aria-hidden="true">↗</span>
+        <ArrowIcon />
       </a>
     </div>
     <div class="footer-links">
@@ -30,7 +31,7 @@ import { site } from "../data/site";
         {social.map((link) => (
           <a href={link.href} target="_blank" rel="noopener noreferrer">
             {link.label}
-            <span aria-hidden="true">↗</span>
+            <ArrowIcon />
           </a>
         ))}
       </nav>
@@ -39,6 +40,8 @@ import { site } from "../data/site";
   <div class="footer-bottom container">
     <a href="/">Trevor Brown</a>
     <span>Music · Sound · Collaboration</span>
-    <a href="#top">Back to top ↑</a>
+    <a href="#top">
+      Back to top <ArrowIcon direction="up" />
+    </a>
   </div>
 </footer>

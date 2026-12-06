@@ -1,6 +1,8 @@
 ---
+import ArrowIcon from "../components/ArrowIcon.astro";
 import { getCollection, render } from "astro:content";
 import SiteLayout from "../layouts/SiteLayout.astro";
+import BrandMark from "../components/BrandMark.astro";
 import EntryList from "../components/EntryList.astro";
 import { site, featuredProjects } from "../data/site";
 const pages = await getCollection("pages");
@@ -36,15 +38,15 @@ const { Content: Bio } = await render(bio);
       </p>
       <div class="hero-actions">
         <a class="button button--accent" href="/projects/">
-          Explore the work <span aria-hidden="true">↗</span>
+          Explore the work <ArrowIcon />
         </a>
         <a class="text-link" href="/listen/">
-          Listen & watch <span aria-hidden="true">↗</span>
+          Listen & watch <ArrowIcon />
         </a>
       </div>
       <div class="hero-caption">
         <span>Performance / Composition / Collaboration</span>
-        <span aria-hidden="true">↓</span>
+        <ArrowIcon direction="down" />
       </div>
     </div>
     <div class="hero-art">
@@ -55,7 +57,7 @@ const { Content: Bio } = await render(bio);
       />
       <div class="hero-image-label">
         <span>Sound in motion</span>
-        <span aria-hidden="true">↗</span>
+        <BrandMark class="photo-logo" />
       </div>
     </div>
   </section>
@@ -68,7 +70,7 @@ const { Content: Bio } = await render(bio);
         </h2>
       </div>
       <a class="text-link" href="/projects/">
-        All projects <span aria-hidden="true">↗</span>
+        All projects <ArrowIcon />
       </a>
     </div>
     <EntryList entries={selected} heading="Selected work" />
@@ -93,7 +95,7 @@ const { Content: Bio } = await render(bio);
           Australia and Europe.
         </p>
         <a class="text-link" href="/biography/">
-          About Trevor <span aria-hidden="true">↗</span>
+          About Trevor <ArrowIcon />
         </a>
         <details class="biography-details">
           <summary>
@@ -115,7 +117,7 @@ const { Content: Bio } = await render(bio);
         </h2>
       </div>
       <a class="text-link" href="/blog/">
-        All news <span aria-hidden="true">↗</span>
+        All news <ArrowIcon />
       </a>
     </div>
     <EntryList entries={news.slice(0, 3)} heading="News" variant="news" />

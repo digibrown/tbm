@@ -92,12 +92,22 @@ img {
   border-bottom: 1px solid currentColor;
   padding-block: 0.5rem;
 }
-.text-link span {
-  font-size: 1.2rem;
+.link-arrow {
+  display: inline-block;
+  width: 1.15rem;
+  height: 1.15rem;
+  flex-shrink: 0;
+  vertical-align: middle;
   transition: transform 0.2s ease;
 }
-.text-link:hover span {
+.text-link:hover .link-arrow {
   transform: translate(2px, -2px);
+}
+.text-link:hover .link-arrow--left {
+  transform: translate(-2px, 0);
+}
+.text-link:hover .link-arrow--down {
+  transform: translate(0, 2px);
 }
 .button {
   display: inline-flex;
@@ -126,8 +136,9 @@ img {
   background: var(--color-dark);
   color: var(--color-dark-text);
 }
-.button span {
-  font-size: 1.25rem;
+.button .link-arrow {
+  width: 1.25rem;
+  height: 1.25rem;
 }
 .skip-link {
   position: fixed;
@@ -167,23 +178,20 @@ img {
   flex-shrink: 0;
 }
 .brand-mark {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 0.2rem;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 3.5rem;
+  height: 3.5rem;
+  padding: 0;
+  border-radius: 50%;
   background: var(--color-dark);
   color: var(--color-lime);
-  font-size: 1.9rem;
+  font-size: 1.5rem;
   font-weight: 600;
-  letter-spacing: -0.15em;
+  letter-spacing: -0.08em;
   line-height: 1;
-  padding: 0.65rem 0.7rem 0.75rem 0.55rem;
-  border-radius: 3px;
-}
-.brand-mark > span {
-  font-size: 1rem;
-  letter-spacing: -0.1em;
-  padding-left: 0.25rem;
-  align-self: flex-start;
 }
 .brand-name {
   font-size: 0.95rem;
@@ -354,8 +362,13 @@ img {
   letter-spacing: 0.15em;
   color: #fff;
 }
-.hero-image-label > span:last-child {
-  font-size: 1.5rem;
+.hero-image-label .photo-logo {
+  width: 2.75rem;
+  height: 2.75rem;
+  font-size: 1rem;
+  text-transform: none;
+  background: var(--color-lime);
+  color: var(--color-dark);
 }
 .section-top {
   display: flex;
@@ -400,14 +413,14 @@ img {
   position: absolute;
   bottom: 1rem;
   right: 1rem;
-  width: 38px;
-  height: 38px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: var(--color-background);
-  color: var(--color-heading);
-  font-size: 1.2rem;
+  background: var(--color-lime);
+  color: var(--color-dark);
+  font-size: 1rem;
 }
 .project-meta {
   display: flex;
@@ -833,7 +846,9 @@ img {
     gap: 1rem;
   }
   .brand-mark {
-    font-size: 1.5rem;
+    width: 3rem;
+    height: 3rem;
+    font-size: 1.3rem;
   }
   .brand-name {
     font-size: 0.85rem;
@@ -937,11 +952,11 @@ img {
     display: none;
   }
   .project-open {
-    height: 30px;
-    width: 30px;
+    height: 36px;
+    width: 36px;
     right: 0.6rem;
     bottom: 0.6rem;
-    font-size: 1rem;
+    font-size: 0.9rem;
   }
   .about-grid {
     grid-template-columns: 1fr;
@@ -1197,4 +1212,10 @@ img {
   .contact-link {
     font-size: 1.3rem;
   }
+}
+
+.footer-bottom a:last-child {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
 }

@@ -1,4 +1,5 @@
 ---
+import ArrowIcon from "../components/ArrowIcon.astro";
 import { getCollection, render } from "astro:content";
 import SiteLayout from "../layouts/SiteLayout.astro";
 import PageHeading from "../components/PageHeading.astro";
@@ -21,7 +22,7 @@ const { Content } = await render(bio);
     <div class="prose">
       <Content />
       <a class="button button--dark" href="/contact/">
-        Get in touch <span aria-hidden="true">↗</span>
+        Get in touch <ArrowIcon />
       </a>
     </div>
   </div>

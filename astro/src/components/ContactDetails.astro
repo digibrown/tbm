@@ -1,4 +1,5 @@
 ---
+import ArrowIcon from "./ArrowIcon.astro";
 import { site } from "../data/site";
 ---
 
@@ -7,13 +8,14 @@ import { site } from "../data/site";
     <p class="eyebrow">Email</p>
     <a class="contact-link" href={`mailto:${site.email}`}>
       {site.email}
-      <span aria-hidden="true">↗</span>
+      <ArrowIcon />
     </a>
   </div>
   <div>
     <p class="eyebrow">Phone</p>
     <a class="contact-link" href="tel:+61408511899">
-      +61 408 511 899<span aria-hidden="true">↗</span>
+      +61 408 511 899
+      <ArrowIcon />
     </a>
   </div>
   <div>
@@ -22,10 +24,10 @@ import { site } from "../data/site";
       class="text-link"
       href="/wp-content/uploads/2021/10/Trevor-Brown-BIO-21.10.21.pdf"
     >
-      Download biography <span aria-hidden="true">↓</span>
+      Download biography <ArrowIcon direction="down" />
     </a>
     <a class="text-link" href="/downloadable-media/">
-      Photos & downloads <span aria-hidden="true">↗</span>
+      Photos & downloads <ArrowIcon />
     </a>
   </div>
 </section>
