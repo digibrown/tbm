@@ -3,6 +3,7 @@ import { resolve } from "node:path";
 import { createHash } from "node:crypto";
 import assert from "node:assert/strict";
 import { load } from "cheerio";
+import { stripKnownArchiveInjection } from "./archive-script-safety.mjs";
 const docs = resolve(process.argv[2] || "");
 assert.ok(docs.endsWith("/docs"), "Supply the staged CHECKOUT/docs directory");
 const archive = JSON.parse(
@@ -42,6 +43,7 @@ for (const file of archive.files) {
   const path = resolve(docs, "archive", file.file);
   const bytes = await readFile(path);
   assert.equal(hash(bytes), file.archiveSha256, file.file);
+  assert.equal(stripKnownArchiveInjection(bytes, file.file), bytes, "Unsafe archive script: " + file.file);
   requests.add(
     "/archive/" + file.file.split("/").map(encodeURIComponent).join("/"),
   );

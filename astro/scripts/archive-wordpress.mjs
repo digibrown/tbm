@@ -4,6 +4,7 @@ import { readFile, writeFile, readdir, mkdir, access } from "node:fs/promises";
 import { resolve, dirname } from "node:path";
 import { createHash } from "node:crypto";
 import { load } from "cheerio";
+import { stripKnownArchiveInjection } from "./archive-script-safety.mjs";
 const [sourceArg, targetArg, manifestArg] = process.argv.slice(2);
 if (!sourceArg || !targetArg || !manifestArg)
   throw Error("Supply source, archive destination and manifest paths.");
@@ -81,8 +82,8 @@ const manifest = {
 for (const file of files) {
   if (file === "CNAME") continue; // Keep domain configuration solely at the live docs root.
   const original = await readFile(resolve(source, file));
-  let output = original;
-  const html = original.toString("utf8");
+  let output = stripKnownArchiveInjection(original, file);
+  const html = output.toString("utf8");
   const isPage = /^\s*<!doctype html|^\s*<html[\s>]/i.test(html);
   let expectedText, expectedPlayers;
   if (isPage) {
