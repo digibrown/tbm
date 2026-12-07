@@ -5,6 +5,7 @@ import assert from "node:assert/strict";
 import { load } from "cheerio";
 import { stripKnownArchiveInjection } from "./archive-script-safety.mjs";
 const docs = resolve(process.argv[2] || "");
+const retiredArchive = process.argv.includes("--retired-archive");
 assert.ok(docs.endsWith("/docs"), "Supply the staged CHECKOUT/docs directory");
 const archive = JSON.parse(
   await readFile("migration/wordpress-archive-manifest.json", "utf8"),
@@ -20,7 +21,8 @@ const missing = new Set([
   ...inventory.unresolved.map((url) => new URL(url).pathname),
 ]);
 const hash = (bytes) => createHash("sha256").update(bytes).digest("hex");
-const requests = new Set(["/", "/archive/", "/new/"]);
+const requests = new Set(["/", "/new/"]);
+if (!retiredArchive) requests.add("/archive/");
 for (const file of await readdir("dist", {
   recursive: true,
   withFileTypes: true,
@@ -39,7 +41,12 @@ assert.equal(
   (await readFile(resolve(docs, "CNAME"), "utf8")).trim(),
   "trevorbrownmusic.com",
 );
-for (const file of archive.files) {
+if (retiredArchive) {
+  await assert.rejects(access(resolve(docs, "archive")), { code: "ENOENT" });
+  const robots = await readFile(resolve(docs, "robots.txt"), "utf8");
+  assert.doesNotMatch(robots, /^\s*Disallow:\s*\/archive(?:\/|\s|$)/im);
+}
+for (const file of retiredArchive ? [] : archive.files) {
   const path = resolve(docs, "archive", file.file);
   const bytes = await readFile(path);
   assert.equal(hash(bytes), file.archiveSha256, file.file);
@@ -70,7 +77,7 @@ for (const redirect of redirects) {
 }
 for (const [root, prefix] of [
   [docs, ""],
-  [resolve(docs, "archive"), "/archive"],
+  ...(retiredArchive ? [] : [[resolve(docs, "archive"), "/archive"]]),
 ]) {
   const entries = await readdir(root, { recursive: true, withFileTypes: true });
   for (const entry of entries.filter(
@@ -108,6 +115,7 @@ for (const [root, prefix] of [
           !path.startsWith("/new/"),
           "Production still points to preview: " + raw,
         );
+      if (retiredArchive) assert.ok(!/^\/archive(?:\/|$)/.test(path), "Link to retired archive: " + raw);
       const original = path.replace(/^\/archive(?=\/)/, "");
       if (missing.has(original + url.search) || missing.has(original)) continue;
       const destination = path.endsWith("/") ? path + "index.html" : path;
@@ -134,5 +142,5 @@ await import("node:fs/promises").then((fs) =>
   ),
 );
 console.log(
-  `Cutover verified: ${archive.files.length} archive files, ${redirects.length} preview redirects, unchanged deployment domain, all production files and ${requests.size} resolvable URLs.`,
+  `Cutover verified: ${retiredArchive ? "archive offline" : archive.files.length + " archive files"}, ${redirects.length} preview redirects, unchanged deployment domain, all production files and ${requests.size} resolvable URLs.`,
 );
