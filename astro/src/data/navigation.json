@@ -1,7 +1,26 @@
 [
-  { "label": "Work", "href": "/projects/" },
-  { "label": "Listen", "href": "/listen/" },
-  { "label": "News", "href": "/blog/" },
-  { "label": "About", "href": "/biography/" },
-  { "label": "Contact", "href": "/contact/" }
+  {
+    "label": "Work",
+    "href": "/projects/"
+  },
+  {
+    "label": "Listen",
+    "href": "/listen/"
+  },
+  {
+    "label": "News",
+    "href": "/blog/"
+  },
+  {
+    "label": "Teaching",
+    "href": "/teaching/"
+  },
+  {
+    "label": "About",
+    "href": "/biography/"
+  },
+  {
+    "label": "Contact",
+    "href": "/contact/"
+  }
 ]

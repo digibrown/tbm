@@ -1,4 +1,5 @@
 ---
+import TeachingSection from "../components/TeachingSection.astro";
 import InstagramMosaic from "../components/InstagramMosaic.astro";
 import ArrowIcon from "../components/ArrowIcon.astro";
 import { getCollection, render } from "astro:content";
@@ -109,6 +110,7 @@ const { Content: Bio } = await render(bio);
       </div>
     </div>
   </section>
+  <TeachingSection />
   <section class="news-section section-space">
     <div class="section-top container">
       <div>

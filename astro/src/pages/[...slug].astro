@@ -36,6 +36,7 @@ const { Content } = await render(entry);
 const directory = entry.data.permalink === "/a-homepage-section/";
 const contact = entry.data.permalink === "/contact/";
 const label =
+  entry.data.permalink === "/teaching/" ? "Teaching" :
   entry.collection === "news"
     ? "News"
     : entry.collection === "projects"
@@ -62,7 +63,7 @@ const label =
     <>
       {contact && <ContactDetails />}
       {entry.data.image && !contact && (
-        <div class="page-art container">
+        <div class:list={["page-art", "container", { "teaching-page-art": entry.data.permalink === "/teaching/" }]}>
           <img src={entry.data.image} alt="" />
         </div>
       )}

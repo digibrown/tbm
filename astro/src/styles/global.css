@@ -1223,3 +1223,6 @@ img {
 .entry-list--news-cards {
   padding-bottom: var(--space-section);
 }
+
+/* Keep Trevor’s face visible in the wide teaching-page photograph. */
+.teaching-page-art img { object-position: center 20%; }
