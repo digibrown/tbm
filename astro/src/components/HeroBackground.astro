@@ -1,0 +1,51 @@
+<div class="hero-background" aria-hidden="true">
+  <img src="/media/homepage-background.jpg" alt="" fetchpriority="high" width="1440" height="782" />
+  <video id="hero-video" muted loop playsinline preload="none" poster="/media/homepage-background.jpg" tabindex="-1" data-src="/media/homepage-background.mp4"></video>
+</div>
+<button class="hero-motion-toggle" type="button" aria-controls="hero-video" hidden>Play background</button>
+<script>
+  const video = document.querySelector<HTMLVideoElement>('#hero-video');
+  const toggle = document.querySelector<HTMLButtonElement>('.hero-motion-toggle');
+  if (video && toggle) {
+    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const connection = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+    let userPaused = motion.matches || !!connection?.saveData;
+    const update = () => { toggle.textContent = video.paused ? 'Play background' : 'Pause background'; };
+    const play = async () => {
+      if (!video.src) video.src = video.dataset.src || '';
+      video.muted = true;
+      video.defaultPlaybackRate = 0.1;
+      video.playbackRate = 0.1;
+      try { await video.play(); } catch { /* Keep the poster if autoplay is unavailable. */ }
+      update();
+    };
+    toggle.hidden = false;
+    toggle.addEventListener('click', () => {
+      userPaused = !video.paused;
+      if (userPaused) video.pause(); else void play();
+      update();
+    });
+    video.addEventListener('play', update);
+    video.addEventListener('pause', update);
+    motion.addEventListener('change', () => {
+      if (motion.matches) { userPaused = true; video.pause(); }
+    });
+    new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting && !userPaused && !document.hidden) void play();
+      else video.pause();
+    }, { threshold: .05 }).observe(video);
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) video.pause();
+      else if (!userPaused && video.getBoundingClientRect().bottom > 0) void play();
+    });
+  }
+</script>
+<style>
+  .hero-background { position: absolute; inset: 0; pointer-events: none; }
+  .hero-background img, .hero-background video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .hero-background::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,22,16,.88) 0%, rgba(10,22,16,.58) 48%, rgba(10,22,16,.2) 100%); }
+  .hero-motion-toggle { position: absolute; z-index: 2; right: var(--space-page); bottom: 1.75rem; border: 1px solid #ffffff70; border-radius: 2rem; padding: .65rem 1rem; background: #17241dcc; color: #fff; font: inherit; font-size: .75rem; cursor: pointer; }
+  .hero-motion-toggle[hidden] { display: none; }
+  .hero-motion-toggle:focus-visible { outline: 3px solid var(--color-lime); outline-offset: 4px; }
+  @media (max-width: 760px) { .hero-background::after { background: rgba(10,22,16,.68); } }
+</style>

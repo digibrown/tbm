@@ -1226,3 +1226,29 @@ img {
 
 /* Keep Trevor’s face visible in the wide teaching-page photograph. */
 .teaching-page-art img { object-position: center 20%; }
+
+/* Full-width moving artwork behind the home introduction. */
+.home-hero--video { position: relative; isolation: isolate; display: block; min-height: min(840px, calc(100svh - 95px)); }
+.home-hero--video .hero-copy { position: relative; z-index: 1; max-width: 1000px; min-height: inherit; padding-bottom: 5.5rem; }
+.home-hero--video .hero-copy h1 { color: var(--color-dark-text); }
+.home-hero--video .hero-copy .hero-period { color: var(--color-lime); }
+.home-hero--video .hero-caption { margin-top: 3rem; }
+@media (max-width: 760px) {
+  .home-hero--video { min-height: 700px; }
+  .home-hero--video .hero-copy { padding-bottom: 6rem; }
+  .home-hero--video .hero-caption { max-width: 75%; }
+}
+
+/* Warm translucent accents echo the homepage video's red and violet tones. */
+.is-home { --color-lime: #efb69d; }
+.is-home .home-header .brand-mark,
+.is-home .home-hero--video .button--accent {
+  background: rgba(239, 182, 157, .82);
+  color: #17241d;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 226, 211, .5);
+}
+.is-home .home-hero--video .button--accent:hover {
+  background: rgba(239, 182, 157, .95);
+}

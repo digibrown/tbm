@@ -4,7 +4,7 @@ import InstagramMosaic from "../components/InstagramMosaic.astro";
 import ArrowIcon from "../components/ArrowIcon.astro";
 import { getCollection, render } from "astro:content";
 import SiteLayout from "../layouts/SiteLayout.astro";
-import BrandMark from "../components/BrandMark.astro";
+import HeroBackground from "../components/HeroBackground.astro";
 import EntryList from "../components/EntryList.astro";
 import { site, featuredProjects } from "../data/site";
 const pages = await getCollection("pages");
@@ -21,7 +21,8 @@ const { Content: Bio } = await render(bio);
 ---
 
 <SiteLayout home>
-  <section class="home-hero">
+  <section class="home-hero home-hero--video">
+    <HeroBackground />
     <div class="hero-copy">
       <p class="eyebrow">
         <span class="status-dot" aria-hidden="true"></span> Music without
@@ -31,7 +32,6 @@ const { Content: Bio } = await render(bio);
         Trevor
         <br />
         <span>Brown</span>
-        <span class="hero-period">.</span>
       </h1>
       <p class="hero-description">
         Multi-instrumentalist. Composer.
@@ -51,17 +51,7 @@ const { Content: Bio } = await render(bio);
         <ArrowIcon direction="down" />
       </div>
     </div>
-    <div class="hero-art">
-      <img
-        src={site.hero}
-        alt="Trevor Brown performing on saxophone among an array of large horns"
-        fetchpriority="high"
-      />
-      <div class="hero-image-label">
-        <span>Sound in motion</span>
-        <BrandMark class="photo-logo" />
-      </div>
-    </div>
+
   </section>
   <section class="selected-section section-space">
     <div class="section-top container">
