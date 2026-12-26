@@ -1293,3 +1293,13 @@ img {
   background: rgba(255, 255, 255, .12);
   border-color: rgba(255, 255, 255, .8);
 }
+
+/* Article media keeps each supplied photograph and clip fully visible. */
+.velo-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin-block: 2rem; align-items: start; }
+.velo-gallery figure, .velo-clips figure { margin: 0; min-width: 0; }
+.velo-gallery__wide { grid-column: 1 / -1; }
+.velo-gallery img, .velo-clips video { display: block; width: 100%; height: auto; border-radius: .35rem; }
+.velo-gallery figcaption, .velo-clips figcaption { font-size: .85rem; line-height: 1.5; opacity: .75; margin-top: .6rem; }
+.velo-clips { display: grid; gap: 2rem; margin-block: 2rem; }
+.velo-clips video { max-height: 70vh; background: #15221c; }
+@media (max-width: 600px) { .velo-gallery { grid-template-columns: 1fr; } }
