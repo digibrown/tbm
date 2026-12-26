@@ -4,6 +4,7 @@ permalink: "/news/le-velo-de-disco/"
 date: "2026-12-26"
 description: "Global beats, electronica and retro Euro pop from Trevor’s disco-lit sound-system bike at The Rocks Square."
 image: "/media/le-velo-de-disco-vivid.jpg"
+thumbnail: "/media/le-velo-de-disco/trevor-at-the-decks.jpg"
 draft: false
 ---
 
