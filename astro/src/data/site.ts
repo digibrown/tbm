@@ -10,6 +10,7 @@ export const site = {
 };
 
 export const featuredProjects = [
+  "/szinata/",
   "/dronescapes/",
   "/sydney-improvisers-composers-kollektiv-orchestra/",
   "/i-sognaturi/",

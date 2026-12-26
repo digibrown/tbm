@@ -1,4 +1,5 @@
 ---
+import { formatNewsDate } from "../utils/news-date";
 import ArrowIcon from "./ArrowIcon.astro";
 import type { CollectionEntry } from "astro:content";
 import { projectCategory, projectImage } from "../data/site";
@@ -32,13 +33,8 @@ const newsImage = (entry: Entry) =>
   entry.body?.match(/<img\b[^>]*\bsrc=["']([^"']+)["']/i)?.[1] ||
   entry.body?.match(/!\[[^\]]*\]\(([^\s)]+)(?:\s+[^)]*)?\)/)?.[1];
 
-const formatDate = (date: string) =>
-  new Date(date + "T12:00:00Z").toLocaleDateString("en-AU", {
-    day: "numeric",
-    month: "short",
-    year: "numeric",
-    timeZone: "UTC",
-  });
+const formatDate = formatNewsDate;
+
 ---
 
 <section
@@ -53,9 +49,9 @@ const formatDate = (date: string) =>
     <div class="news-list">
       {visible.map((entry) => (
         <article class="news-row">
-          <time datetime={entry.data.date}>
+          <span class="news-date">
             {formatDate(entry.data.date || "")}
-          </time>
+          </span>
           <h3>
             <a href={entry.data.permalink}>{entry.data.title}</a>
           </h3>
@@ -102,9 +98,9 @@ const formatDate = (date: string) =>
           </a>
           <div class="project-meta">
             {variant === "news-cards" ? (
-              <time datetime={entry.data.date}>
+              <span class="news-date">
                 {formatDate(entry.data.date || "")}
-              </time>
+              </span>
             ) : (
               <>
                 <span>{projectCategory(entry)}</span>

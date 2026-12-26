@@ -548,7 +548,7 @@ img {
 .news-row:last-child {
   border-bottom: 1px solid var(--color-border);
 }
-.news-row time {
+.news-row .news-date {
   font-size: 0.73rem;
   color: var(--color-muted);
 }
@@ -593,7 +593,7 @@ img {
 .page-heading-meta .eyebrow {
   margin: 0;
 }
-.page-heading-meta time {
+.page-heading-meta .news-date {
   font-size: 0.75rem;
   color: var(--color-muted);
 }
@@ -982,7 +982,7 @@ img {
     gap: 0.5rem 1rem;
     padding-block: 1.5rem;
   }
-  .news-row time {
+  .news-row .news-date {
     grid-column: 1;
     font-size: 0.65rem;
   }

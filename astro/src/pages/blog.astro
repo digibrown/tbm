@@ -9,6 +9,6 @@ const news = (await getCollection("news")).sort((a, b) =>
 ---
 
 <SiteLayout title="News">
-  <PageHeading title="News & notes" label="The archive" />
+  <PageHeading title="News & notes" label="Updates & archive" />
   <EntryList entries={news} heading="News" variant="news-cards" />
 </SiteLayout>
