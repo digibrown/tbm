@@ -1,7 +1,7 @@
 ---
 title: "Cello and moving images: Repercussions & Undamped"
 permalink: "/news/cello-and-moving-images/"
-date: "2026-12-26"
+date: "2026-09-26"
 description: "Trevor’s sound-responsive visual treatments for two cello pieces by Mary Rapp."
 image: "/media/instagram/Ddv1_VeP_fF.jpg"
 draft: false

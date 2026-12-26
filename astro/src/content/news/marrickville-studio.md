@@ -1,7 +1,7 @@
 ---
 title: "From the Marrickville studio"
 permalink: "/news/marrickville-studio/"
-date: "2026-12-26"
+date: "2026-11-06"
 description: "Soprano saxophone and a glimpse inside Trevor’s studio at Addison Road."
 image: "/media/instagram/DfY0PFASFrl.jpg"
 draft: false
