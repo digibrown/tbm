@@ -2,7 +2,7 @@
 title: "Le Velo de Disco"
 permalink: "/le-velo-de-disco/"
 description: "DJ Peter Le Fue’s mobile disco: global beats, electronica and retro Euro pop from a sound-system bike."
-image: "/media/le-velo-de-disco/trevor-at-the-decks.jpg"
+image: "/media/le-velo-de-disco-vivid.jpg"
 category: "Live projects"
 draft: false
 ---

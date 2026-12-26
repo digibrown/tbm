@@ -48,6 +48,7 @@ export function projectCategory(entry: {
 
 // Use project-specific archive images; unillustrated work gets a graphic treatment.
 const cardImages: Record<string, string> = {
+  "/le-velo-de-disco/": "/media/le-velo-de-disco/trevor-at-the-decks.jpg",
   "/waiting-for-guinness/": "/wp-content/uploads/2018/03/wfg-backlane.jpg",
   "/societas-raffaello-sanzio-jack-and-the-beanstalk/":
     "/wp-content/uploads/2018/07/jack-cover.png",
